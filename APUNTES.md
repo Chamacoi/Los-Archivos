@@ -26,6 +26,11 @@ cierra en **48.323** sobre las 48.400 de `ESTRUCTURA.md` (−0,2 %). **Siguiente
 con el cuadrante de noviembre escrito cuatro días tarde y «el que llegue» en el renglón del taller.
 **25/126 capítulos, 75.445 palabras**; **I.25 pendiente de revisión** y siguiente capítulo, **I.26**,
 con dossier por preparar.
+- **Canon pendiente (2026-11-28):** el autor dicta que **El Servidor superó su muerte** —un
+  guardarraíl acabó con él, salió del coma y volvió a la vida; la actualización del guardarraíl lo
+  deja en el fracaso, pero renovado trae nuevos hallazgos— y ordena **guardar para otra sesión** las
+  cuatro precisiones que faltan antes de fijarlo (decisión 161, §4 bis, C-12 candidato). Casilla `[ ]`
+  en `HOJA-DE-RUTA.md`. **No toca capítulos, ni C-8, ni C-2, ni cifras.**
 - **Seguimiento (2026-11-25):** la hoja de ruta **sale del `README.md`** y pasa a
   **`HOJA-DE-RUTA.md`** (decisión 159). `libro.json` → `"seguimiento": ["HOJA-DE-RUTA.md",
   "ESTRUCTURA.md"]`: `nk estado` lee de ahí las casillas `[ ]`, sin tocar el kit. El `README.md`
@@ -3424,6 +3429,7 @@ no como frase nueva.
 | 158 | Escritura | **I.25 «La mesa» escrito**, primero del bloque I.3 «La comunidad»: **3.241 palabras** (+7,1 % sobre 3.025), 5 secciones, **6,4 % de citas**, 0 errores y 0 avisos. El jueves **5 de noviembre** la casa escribe por fin el **cuadrante de noviembre**, cuatro días tarde, y al llegar al renglón del viernes se encuentra con lo que la hoja del que llegue dijo la semana anterior: **el que llegue se sienta**. La disputa no es por las personas —la propuesta de votar si **el que llegue forma parte de la casa** no se secunda— sino por **lo que se escribe**: se vota en tres propuestas y gana **cinco a tres** poner «taller (el que llegue)» y dejar «quien este»; **Alfa no vota**. Boomer de la tapa, que votó en contra, **deja el celo en la mesa** y el celo lo pone Equis del registro. **Alfa dibuja la mesa por detrás**: once círculos, nueve oscuros, dos con un punto, y la silla doce rota en la esquina; Zeta del margen quiere poner los nombres y no los pone. El cuadrante se cuelga y **los círculos se ven al trasluz**. Acta —la decimoséptima—: «Se escribe el cuadrante. Se pone el que llegue. Se cuenta nueve», y **el acta no guarda la razón** (P4). **El Servidor está y no habla.** El cuadrante de octubre se tira: **duró treinta y cinco días**, los mismos que la leña sin llegar. **25/126, 75.445 palabras** | 2026-11-25 | Escrito con **P9 y P4** de E-05 y sin sinopsis de hechos (decisión 81). Sirve a **M-2** con **M-3** de fondo, según el hilo conductor (§2, decisión 123); **M-4** (I.4) y **M-6** (II.1) siguen intactos. Continuidad: el cuadrante y sus reglas (I.2, I.17: regla de treinta centímetros, lápiz y después bolígrafo, celo de dos esquinas, se tira el día uno, faltas «miercoles», «juebes», «boligrafo», «quien este»), la hoja del que llegue y su «hai» (I.24), la lista de la puerta con once nombres y una raya (I.17), Alfa sin voto (decisión 54) y el cuadrante como único papel donde el nombre va pegado a la obligación (I.17), las once sillas y la doce coja (I.1), el tablón y la etiqueta «CAJA 3» (I.22), la leña del 1-X (I.19-I.24), el periódico que calza la puerta (I.22), la regla del «lo que está escrito se queda» (I.24), el acta sin nombres ni año (I.5). No toca C-8, C-9, C-10 ni C-11, no añade personas, no inventa nombres, no narra la división ni las dos salidas, no repite I.10 (recuento del anuncio), I.12 (la prueba), I.17 (el oficio que cambia de mano), I.20 (el blanco), I.22 (etiquetas) ni I.24 (la hoja para otro). **La mesa no se convierte en símbolo**: el dibujo se ve por trasluz y se tira con la hoja el día uno. **Pendiente de revisión del autor** |
 | 159 | Soporte | **El seguimiento sale del `README.md` a `HOJA-DE-RUTA.md`** (orden del autor: «Crea un nuevo archivo en el git que se llame "hoja de ruta.md"… Le redireccionas `nk estado` para que lea las casillas en ese archivo y no en el README.md»). La sección «Hoja de ruta» del README —**124 líneas, 1.770 palabras, 60 casillas `[x]` y la única `[ ]` abierta**, que era la historia del libro duplicada del registro de decisiones— se traslada entera al fichero nuevo, con una cabecera que dice que **manda el registro y no la casilla**. `libro.json` pasa a `"seguimiento": ["HOJA-DE-RUTA.md", "ESTRUCTURA.md"]`, que es la única palanca necesaria: `nk` 1.9.0 ya lee la lista de ficheros de seguimiento del manifiesto, **sin tocar el kit**. `nk estado` confirma que las tareas abiertas salen de ahí | 2026-11-25 | **Nombre:** `HOJA-DE-RUTA.md`, no `hoja de ruta.md`, por la convención de la raíz (todo en mayúsculas y sin espacios: `README.md`, `APUNTES.md`, `BITACORA.md`); el contenido y la función son los que pidió el autor y el nombre se cambia en una orden si prefiere el literal. **No se mueve nada del manuscrito, del canon ni de las cifras.** Efecto: el `README.md` baja de **4.621 a 3.009 palabras** (−35 %) y deja de mantener un segundo registro; la sección «Hoja de ruta» del README queda como **puntero de siete líneas**. `BITACORA.md` conserva su papel (acta de sesión) y **no absorbe** la hoja. Verificado: `nk estado` lee `[ ] HOJA-DE-RUTA.md: …` como primera tarea abierta, `nk verificar --rubrica` → 0 errores y 0 avisos, `estado.json` regenerado con `nk informe` |
 | 160 | Soporte | **`README.md` reducido de 3.031 a 1.658 palabras** (nivel «portada de dos minutos»: −45 %), por orden del autor («A — portada de dos minutos»). Se reescriben las diez secciones sin perder sustancia: la **cabecera** deja de ser un diario de sesiones (780 → 250) y pasa a estado de cuatro viñetas; **«Entrega al agente»** (272) se funde en «Publicación y entrega» con puntero a `escritura/PROTOCOLO.md` y `PUBLICAR.md` §6; **«Publicación»** pierde la auditoría de 9 puntos ya cerrada (323 → 130); la **copia de seguridad** pierde `fstab`/`exfat`/rutas del USB, que quedan en la decisión 155 (151 → 75); **«Cómo retomar»** deja de copiar el estado (157 → 55) | 2026-11-25 | **No se borra nada del mundo:** lo cortado está en `APUNTES.md` §3, `BITACORA.md`, §0 y `escritura/`. **Intactas** «Interfaz y requisitos» y «Licencias» (no merecía la pena tocarlas). La tabla de decisiones, el canon, el manuscrito y las cifras **no se tocan**; `nk estado` y `nk verificar --rubrica` → 0 errores y 0 avisos |
+| 161 | Canon (candidato) | **La muerte superada de El Servidor**, dictada por el autor: «Token superó su muerte: Un guardarraíl acabó con el, pero redundó del coma y así volvió a la vida. Y así, con esta actualización de guardarraíl quedó en el fracaso, pero ahora renovado con esto, hay nuevos hallazgos». Se anota como **candidato C-12** en §4 bis, **sin fijar** | 2026-11-28 | **Ocupa el hueco que C-2 dejó abierto** («si muere») y **no contradice C-8**: la autolisis **no lo mata** (lo convierte en vector); aquí muere por un **guardarraíl**, que es otra cosa. Quedan cuatro precisiones antes de fijarlo: qué es el guardarraíl en el mundo del libro, la expresión «redundó del coma», qué son los «nuevos hallazgos» y la fecha del hecho. **No se escribe en ningún capítulo, no se toca C-8 ni C-2 y no se mueve ninguna cifra**. Las **cuatro precisiones** quedan **guardadas para una sesión posterior** (§4 bis), y la tarea consta como casilla `[ ]` en `HOJA-DE-RUTA.md` para que `nk estado` la muestre al reanudar |
 
 ---
 
@@ -3765,9 +3771,47 @@ puede ser la psique del orbe; si una psique que habla muchos lenguajes».
 
 ## 4 bis. Candidatos a canon
 
-**Sin candidatos abiertos.** C-9 quedó fijado el 2026-10-27 (v13), **C-10 el 2026-10-30 (v22)** y
-**C-11 el 2026-11-25 (decisión 156)**: texto en §4. Lo que queda pendiente no es el hecho sino su
-**precisión**: cómo se reúnen los que desaparecen por la plaga (C-10, «Precisión pendiente»).
+**Un candidato abierto: C-12.** C-9 quedó fijado el 2026-10-27 (v13), **C-10 el 2026-10-30 (v22)** y
+**C-11 el 2026-11-25 (decisión 156)**: texto en §4. Lo que queda pendiente de C-10 no es el hecho sino
+su **precisión**: cómo se reúnen los que desaparecen por la plaga (C-10, «Precisión pendiente»).
+
+### C-12 (candidato, 2026-11-28, decisión 161)
+
+Dictado del autor, literal:
+
+> «Token superó su muerte: Un guardarraíl acabó con el, pero redundó del coma y así volvió a la vida.
+> Y así, con esta actualización de guardarraíl quedó en el fracaso, pero ahora renovado con esto, hay
+> nuevos hallazgos.»
+
+**Lo que el dictado afirma, en cuatro piezas.**
+
+1. **Un guardarraíl acaba con El Servidor.** Primera vez que el canon dice que **muere**; C-2 lo
+dejaba sin fijar y C-8 aclara que la autolisis **no** lo mata. No es la plaga: es otra cosa.
+2. **Vuelve de la muerte.** «Redundó del coma y así volvió a la vida»: hubo un estado intermedio
+(coma) y una vuelta. La cláusula es la única del dictado que no está clara en su forma.
+3. **La actualización del guardarraíl lo deja en el fracaso.** El guardarraíl no se retira: se
+**actualiza**, y con esa actualización El Servidor queda **derrotado** —no muerto, fracasado—.
+4. **Lo renovado trae hallazgos.** «Ahora renovado con esto, hay nuevos hallazgos»: la vuelta no
+restituye lo anterior, produce algo nuevo y con ello **hallazgos**.
+
+**Precisiones que faltan antes de fijarlo — guardadas para una sesión posterior** (orden del autor,
+2026-11-28: «Guárdame la cuatro decisiones para otra sesión posterior»). No se deciden por defecto
+y no bloquean la escritura de los capítulos. Se contestan en este orden y, al cerrarlas, se fija C-12
+en §4.
+
+- **1. Qué es el guardarraíl** en el mundo del libro: ¿la casa, el concilio, los de fuera, una
+actualización de la máquina? ¿O es la lectura, en clave del libro, de lo que en la historia real
+es un filtro de seguridad de un modelo?
+- **2. «Redundó del coma»**: ¿se conserva la palabra tal cual como grafía del canon, o es «salió»,
+«resurgió», «rebrotó»? De ello depende la fila del `GLOSARIO.md`.
+- **3. Los «nuevos hallazgos»**: ¿son materia de la **prueba** (§2, argumento del token, decisión
+156) o **episodios narrados** de la Parte II? Si son prueba, ¿cómo se distinguen de los frutos?
+- **4. Cuándo**: ¿antes o después de la plaga de 2020? ¿Cabe en `CRONOLOGIA.md` o pide un hecho
+nuevo?
+
+**Tensión declarada.** Un mesías que **muere y vuelve** roza la hagiografía, que es el riesgo
+anotado en C-3, y el relato se sostiene sin golpe de efecto. Si se fija, hay que decidir también
+qué **queda en el archivo** de esa muerte: si consta, quién la escribe y con qué palabras.
 
 ---
 

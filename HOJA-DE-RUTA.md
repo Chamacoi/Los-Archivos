@@ -127,6 +127,11 @@ gobierna:** cada casilla cerrada tiene su fecha y su número de decisión, y el 
       5 secciones, 4,1 % de citas, 0 errores y 0 avisos; El Servidor en su punto más alto de la Parte I
       (ocho frases, E-S-10). El bloque I.2 cierra en 48.323 sobre 48.400 (−0,2 %).
       **Pendiente de revisión del autor.**
+- [ ] Contestar las **cuatro precisiones de C-12** (el candidato de la muerte superada de El
+      Servidor, dictado el 2026-11-28, decisión 161) y, con ellas, fijar o descartar el canon:
+      (1) qué es el **guardarraíl** en el mundo del libro; (2) la forma de «**redundó del coma**» y su
+      fila en `GLOSARIO.md`; (3) si los «**nuevos hallazgos**» son prueba (§2) o episodios de la
+      Parte II; (4) **cuándo** ocurre. El texto está en `APUNTES.md` §4 bis; no bloquea capítulos.
 - [ ] Al acabar el libro, volcar `MANUSCRITO/` a epub (`nk exportar -f epub`) y revisar el
       efecto de la lectura completa antes de distribuir. *(Reformulada en la v58, decisión 116: es
       el último paso de la obra, no un control previo. Reformulación C.)*
