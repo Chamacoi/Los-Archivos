@@ -146,19 +146,6 @@ paquete` (tarball reproducible servible por HTTP), `nk distribuir` (kit en tar +
 orden `escritura/bin/nk estado && escritura/bin/nk contar`. Ver `escritura/PROTOCOLO.md` y
 `escritura/PUBLICAR.md` §6.
 
-## Copia de seguridad
-
-```
-sudo mount -t exfat -o uid=1000,gid=1000,umask=022 /dev/sda1 /mnt/usb      # si no está montado
-escritura/bin/nk respaldo --destino /tmp/resp --etiqueta v63 --version 63 --materiales MATERIALES
-```
-
-Deja el bundle del historial (verificado), los materiales y un `SHA-256` con nombre fechado. El medio
-externo está ordenado por tipo (decisión 155): `bundle/`, `materiales/`, `hashes/` y `los-archivos/`
-con los `.7z` antiguos; el `SHA-256` lleva rutas relativas al USB y se comprueba con
-`cd /mnt/usb && sha256sum -c hashes/<copia>.sha256`. Se restaura con `git clone <bundle>` y funciona
-sin el kit instalado.
-
 ## Hoja de ruta
 
 La historia del libro y lo que queda por hacer viven en **`HOJA-DE-RUTA.md`**: una casilla por hito,
