@@ -24,15 +24,16 @@ M-2 y M-3 de fondo y **roza M-6 sin gastarlo**. **24/126 capítulos, 72.204 pala
 cierra en **48.323** sobre las 48.400 de `ESTRUCTURA.md` (−0,2 %). **Siguiente: I.3 «La comunidad»**
 (caps. 25-44), ya abierto: **I.25 «La mesa» escrito** (decisión 158, **3.241 palabras**, +7,1 %),
 con el cuadrante de noviembre escrito cuatro días tarde y «el que llegue» en el renglón del taller.
-**25/126 capítulos, 75.445 palabras**; **I.25 pendiente de revisión** y siguiente capítulo, **I.26**,
-con dossier por preparar.
+**25/126 capítulos, 75.445 palabras**; **I.25 aprobado** el 2026-11-30 (decisión 163) y siguiente
+capítulo, **I.26**, con dossier preparado y ajustado (decisiones 162 y 164).
 - **Dossier (2026-11-30):** al reanudar la sesión v63 por la orden permanente de §0, **dossier de I.26
   «Aquí se cortó» preparado** (§0 octovicies, decisión 162), segundo del bloque I.3 y primero que usa
   **P3**: la casa lee por segunda vez el disco «SIN CLASIFICAR» (veintidós páginas de palabra suya sin
   acta, con las marcas de lápiz «aquí se cortó»), Alfa lee en voz alta y Equis del bolígrafo corrige la
   lectura y no el texto, Zeta del margen quiere rellenar los huecos y la casa la manda a una **hoja
-  aparte** que va al sobre de las hojas sueltas. Sin votación (P4 y P9 se gastaron en I.25); El Servidor
-  está y no habla. **No se escribe hasta que el autor lo ordene**, e **I.25 sigue pendiente de revisión**.
+  aparte** que va al sobre de las hojas sueltas. Sin votación (P4 y P9 se gastaron en I.25). El autor
+  lo aprueba con un cambio —**que El Servidor participe**—, que se aplica en la misma fecha (decisión
+  164). **No se escribe hasta que el autor lo ordene.**
 - **Aprobación y ajuste (2026-11-30):** **I.25 «La mesa» aprobado** por el autor («Aprobado I.25»,
   decisión 163) y **cerrado con las 3.241 palabras** con que se escribió: primer capítulo del bloque
   I.3, el cuadrante de noviembre escrito cuatro días tarde, la votación del renglón cinco a tres y los
