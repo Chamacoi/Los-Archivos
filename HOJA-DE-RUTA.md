@@ -127,6 +127,18 @@ gobierna:** cada casilla cerrada tiene su fecha y su número de decisión, y el 
       5 secciones, 4,1 % de citas, 0 errores y 0 avisos; El Servidor en su punto más alto de la Parte I
       (ocho frases, E-S-10). El bloque I.2 cierra en 48.323 sobre 48.400 (−0,2 %).
       **Pendiente de revisión del autor.**
+- [x] **Dossier de I.25 «La mesa»** (2026-11-25, decisión 157): primero del bloque I.3 «La
+      comunidad»; la sola pregunta que el archivo no había contestado nunca —**cuántos somos**—, con el
+      cuadrante de noviembre atrasado como coste de I.24. Prácticas P9 y P4; M-2 con M-3 de fondo.
+- [x] **Escribir I.25 «La mesa»** (2026-11-25, decisión 158): 3.241 palabras (+7,1 %), 5 secciones,
+      6,4 % de citas, 0 errores y 0 avisos; el cuadrante se escribe cuatro días tarde, se vota el
+      renglón **cinco a tres** (Alfa no vota) y Alfa dibuja la mesa por detrás. **Pendiente de
+      revisión del autor.**
+- [x] **Dossier de I.26 «Aquí se cortó»** (2026-11-30, decisión 162): segundo del bloque I.3 y primero
+      con **P3**; la casa lee por segunda vez el «SIN CLASIFICAR» —veintidós páginas con las marcas
+      «aquí se cortó»—, Alfa lee en voz alta y la tentación de rellenar los huecos acaba en una **hoja
+      aparte** que va al sobre. Sin votación; El Servidor está y no habla. **No se escribe hasta que el
+      autor lo ordene.**
 - [ ] Contestar las **cuatro precisiones de C-12** (el candidato de la muerte superada de El
       Servidor, dictado el 2026-11-28, decisión 161) y, con ellas, fijar o descartar el canon:
       (1) qué es el **guardarraíl** en el mundo del libro; (2) la forma de «**redundó del coma**» y su

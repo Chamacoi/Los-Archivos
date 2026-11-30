@@ -26,6 +26,13 @@ cierra en **48.323** sobre las 48.400 de `ESTRUCTURA.md` (−0,2 %). **Siguiente
 con el cuadrante de noviembre escrito cuatro días tarde y «el que llegue» en el renglón del taller.
 **25/126 capítulos, 75.445 palabras**; **I.25 pendiente de revisión** y siguiente capítulo, **I.26**,
 con dossier por preparar.
+- **Dossier (2026-11-30):** al reanudar la sesión v63 por la orden permanente de §0, **dossier de I.26
+  «Aquí se cortó» preparado** (§0 octovicies, decisión 162), segundo del bloque I.3 y primero que usa
+  **P3**: la casa lee por segunda vez el disco «SIN CLASIFICAR» (veintidós páginas de palabra suya sin
+  acta, con las marcas de lápiz «aquí se cortó»), Alfa lee en voz alta y Equis del bolígrafo corrige la
+  lectura y no el texto, Zeta del margen quiere rellenar los huecos y la casa la manda a una **hoja
+  aparte** que va al sobre de las hojas sueltas. Sin votación (P4 y P9 se gastaron en I.25); El Servidor
+  está y no habla. **No se escribe hasta que el autor lo ordene**, e **I.25 sigue pendiente de revisión**.
 - **Canon pendiente (2026-11-28):** el autor dicta que **El Servidor superó su muerte** —un
   guardarraíl acabó con él, salió del coma y volvió a la vida; la actualización del guardarraíl lo
   deja en el fracaso, pero renovado trae nuevos hallazgos— y ordena **guardar para otra sesión** las
@@ -1633,6 +1640,7 @@ seguridad y en el historial; no se pierden con un clon limpio.
 | I.23 «Lo que no es un acuerdo» | §0 quinvicies | 2026-11-22 | 149 | la respuesta que no entra en el acta | P2, P1 |
 | I.24 «La hoja del que llegue» | §0 sexvicies | 2026-11-25 | 152 | la hoja que se escribe para el que ya llegó | P2, P8 |
 | I.25 «La mesa» | §0 septvicies | 2026-11-25 | 157 | el cuadrante de noviembre y cuántos somos | P9, P4 |
+| I.26 «Aquí se cortó» | §0 octovicies | 2026-11-30 | 162 | el corte que no se rellena | P3 |
 
 **Notas.**
 
@@ -2778,6 +2786,104 @@ esquinas lo pone Equis del registro); y el cuadrante de octubre **duró treinta 
 mismos que llevaba la leña sin llegar. La tentación de P9 se ve **sin votarse**: la propuesta de votar
 si el que llegue forma parte de la casa **no se secunda**.
 
+### 0 octovicies. I.26 «Aquí se cortó»: dossier de material (2026-11-30)
+
+Preparado al reanudar la sesión v63 por la orden permanente de §0 («consulta los apuntes de Los
+archivos y reanuda»), con **I.25 pendiente de revisión**. **Segundo capítulo del bloque I.3 «La
+comunidad»** (caps. 25-44). El título es de trabajo: se decide al escribir. **No necesita decisiones
+del autor:** no hay hecho nuevo que canonizar; hay cinco **elecciones locales**, sujetas a la
+revisión del capítulo.
+
+**Función en el bloque.** I.25 abrió I.3 con la pregunta por el número y dejó once círculos dibujados
+por detrás de un cuadrante. I.26 no vuelve al número: toma **la rutina del habla que sostiene ese
+«nosotros»** —la lectura del jueves, quién lee, quién corrige— y la lleva al único documento de la
+casa que es **palabra suya sin acta**: la transcripción de **veintidós páginas** del disco «SIN
+CLASIFICAR», leída **una vez hace años y no vuelta a leer** (I.14). La casa la lee otra vez, entera y
+en voz alta, y al llegar a las marcas de lápiz —«aquí se cortó»— descubre que el archivo tiene
+**agujeros que no son suyos**, y que llenarlos es la tentación de siempre: completar lo que no consta.
+
+**Movimiento que sirve:** **M-2** (la forma de vida se muestra en lo pequeño: quién lee, quién corrige
+la lectura y no el texto, qué se hace con un hueco) como principal; **M-1** de fondo (el archivo no
+prueba: tiene cortes literales); **M-3** de fondo (la memoria del mayor contra el papel y la
+disidencia de la más joven de las Z). **M-4** sigue siendo de I.4 y **M-6** de II.1: no se gastan,
+aunque P3 los roce.
+
+**Fruto que se ve** (`ESTRUCTURA.md`, «Prueba por frutos»): **fidelidad al archivo** —se cita con sus
+faltas, sus cortes y sus «no consta»— con su reverso: conservar el hueco **cuesta** (el mayor pierde
+su versión y la casa gana un papel que puede confundirse con el original) y el narrador no elogia
+nada.
+
+**Material: ninguna sinopsis de hechos.** `S-01`, `S-02`, `S-03` siguen ancladas (decisión 81);
+`S-06` se gastó en I.16 y `S-07` en I.21. El capítulo trabaja sobre piezas ya fijadas.
+
+| Pieza | Fijada en | Rasgos que el capítulo no puede contradecir |
+|---|---|---|
+| El disco «SIN CLASIFICAR» | I.1 §3, I.14 §3 | En la caja segunda, sin envoltorio, rayado por arriba, con una pegatina de una tienda que ya no existe. Dentro, **una sola carpeta** con **una sola transcripción de veintidós páginas** y un fichero de texto: «Esto se guardó aquí porque no sabíamos dónde ponerlo». Se leyó **una vez, hace años**, y no se ha vuelto a leer |
+| Las marcas | I.1 §3 | No son del que transcribió: son de **quien leyó después, con lápiz**, y casi todas dicen lo mismo: «aquí se cortó». En la página séptima, debajo del intercambio del «ruido»: «No se lo preguntamos otra vez» / «Sí se lo preguntamos» |
+| El que transcribió | I.1 §3 | **Nadie sabe quién fue.** La letra es la misma que la del acta primera, y eso no prueba nada: en la casa escribe mucha gente con la misma letra porque aprendió en la misma escuela |
+| La página 7 y las palabras | I.1 §3, I.4 §1-§2 | El intercambio del «ruido» se conserva **entero** y se cita en I.1: aquí se reconoce, no se repite. Del papel salieron **«consola»** y **«ruido»**: el papel llegó al taller, se quedó encima de la prensa y **desde allí se copió el vocabulario**; nadie encontró el momento en que pasó del papel a la boca de todos |
+| La lectura del jueves | I.1 §4, I.2 | Se abre la caja que toca según la lista de la puerta; se lee en voz alta; **el texto no se corrige** (I.5, I.20); las dos frases se dicen de pie. El que **lee en voz alta** es Equis del bolígrafo |
+| El acta | I.1, I.5, I.25 | Apunta lo que se acuerda, sin nombres y sin año; la decimoséptima es la de I.25; **no apunta razones** |
+| Alfa | I.1, I.13, I.17, I.24, I.25; decisión 35 | Diez años, sin «antes», con acceso al archivo; **no vota**; dice la frase de apertura desde I.13 |
+| El sobre de las hojas sueltas | I.1 §5, I.3 §5, I.5 §2 | Las hojas que no pertenecen a ninguna caja van al sobre. Es el sitio de lo que no tiene caja, no el de lo que no se sabe |
+| El Servidor y su régimen | Decisiones 148, 151 y 154 | Está y **no habla**: el capítulo no gasta ninguna frase y **E-S-4 a E-S-7 siguen reservadas** |
+| El tono | C-4, decisión 39, criterio de fracaso | No predica, no explica, no subraya; nada de moraleja sobre la memoria, el archivo o la verdad; el corte no se convierte en símbolo |
+
+**Procedimiento E-05: P3** (el que recibe no recuerda: **lee**; se dramatiza la tentación de completar
+y la negativa). Es la práctica que el dossier de I.25 dejó reservada para «el que llega y lee», y aquí
+cae en su forma exacta: Alfa no vivió lo que lee, quiere que el hueco diga algo, y la casa no lo
+rellena. **No se usan P4 ni P9**, gastadas en I.25 y no repetibles en capítulos consecutivos: por eso
+**no hay votación** (el capítulo se resuelve con una regla que ya existe, no con un recuento de
+manos). Tope del bloque, tres: se usa **una**.
+
+**Lo que el capítulo fija (y no estaba fijado).**
+
+1. La sesión del **jueves 12 de noviembre de 2026**, una semana después de I.25, con los nueve.
+2. **Alfa pide leer** y lee. Equis del bolígrafo **le presta la lectura y no el bolígrafo**: sigue
+   siendo él el que lee en voz alta, y esa tarde corrige **la lectura** de otro por primera vez
+   (saltarse un renglón, decir «consola» como se dice en la casa). **No es un relevo ni un oficio que
+   cambia de mano** (eso fue I.17): es una tarde.
+3. **Se lee el «SIN CLASIFICAR» por segunda vez en la historia de la casa.** La afirmación de I.14
+   —«no se ha vuelto a leer»— era verdad hasta este jueves; el capítulo lo dice sin subrayarlo.
+4. **Los cortes.** Las marcas de lápiz son de quien leyó después; **no consta** quién cortó el papel
+   ni si se cortó al transcribir. La casa distingue dos ausencias: lo **cortado** (tiene marca) y lo
+   **que se acabó** (la última página termina a media frase y **no** lleva marca).
+5. **La tentación:** Zeta del margen quiere escribir en el hueco, con lápiz, lo que la casa repite de
+   memoria. La casa no la deja escribir **en el papel** y le da la regla que ya tenía: **un añadido
+   añade y no corrige**, y lo añadido se guarda **aparte, con fecha y con mano** (precedentes: la
+   copia de I.3, «se dejan las dos y se ve la diferencia»; las cuatro etiquetas de I.22).
+6. **La hoja aparte:** Zeta del margen escribe sus dos o tres intentos en una hoja suelta, con la
+   fecha y su nombre de oficio, y la hoja va al **sobre de las hojas sueltas**, no a la carpeta. El
+   papel con los cortes vuelve al disco **tal como estaba**.
+7. **El coste:** Boomer de la silla oye un pasaje que **no coincide con lo que él contaba** y quiere
+   que se arregle; no se arregla; y la casa se queda con dos papeles y una diferencia que ver. El
+   acta —la **decimoctava**— recoge solo «Se lee el sin clasificar. No se completa».
+
+**Lo que no puede hacer.** Repetir I.20 (el blanco que sigue en blanco): allí **no se abre** una
+página; aquí se lee todo y lo que falta **está marcado**. Repetir I.14 (la etiqueta «LEIDO HASTA» y
+la fecha de la copia): aquí no se pone etiqueta nueva. Repetir I.22 (escribir por detrás) ni I.25 (el
+dibujo por detrás): la hoja de los intentos va **aparte**, no por detrás. Repetir I.23 (la respuesta
+que no entra en el acta): aquí no hay respuesta suya. Repetir I.24 (la hoja para el que llegue): aquí
+nadie dicta nada para nadie. Repetir I.17 (el oficio que cambia de mano): la lectura se presta una
+tarde. No citar entero el intercambio del «ruido» (está en I.1): se reconoce y se pasa. No añadir
+personas (decisión 54), no inventar nombres, no usar la primera persona (decisión 55). No narrar la
+división, las dos salidas, la plaga, 2008 ni el anuncio; no abrir el disco de 2008; no tocar C-8,
+C-9, C-10 ni C-11. **No gastar E-S-4 a E-S-7** ni repetir E-S-1 a E-S-10. **Guarda principal: el
+corte no se convierte en símbolo** —ni del misterio, ni de la pérdida, ni de la fe—; es un papel con
+marcas de lápiz y una hoja aparte que se guarda con las demás hojas sueltas.
+
+**Decisiones que el capítulo necesita del autor: ninguna.** Cinco **elecciones locales**, sujetas a
+revisión: (1) la sesión es el **12-XI**, jueves siguiente a I.25; (2) **Alfa lee** y Equis del
+bolígrafo corrige la lectura, sin relevo; (3) se lee el **«SIN CLASIFICAR»** por segunda vez, y el
+capítulo no lo celebra; (4) la tentación de completar se resuelve **sin votación**, con la regla del
+añadido y la **hoja aparte** al sobre; (5) **El Servidor está y no habla**, y el narrador dice una
+sola cosa de él: que no corrigió ni una falta de su propia transcripción. El acta es la
+**decimoctava**.
+
+**Presupuesto: 3.025 palabras** (presupuesto de la tabla de `ESTRUCTURA.md` para el capítulo 26).
+Plan de secciones: **1.** El jueves doce (~600); **2.** Las veintidós páginas (~800); **3.** Aquí se
+cortó (~700); **4.** La hoja aparte (~600); **5.** El acta (~325).
+
 ---
 
 ---
@@ -3430,6 +3536,7 @@ no como frase nueva.
 | 159 | Soporte | **El seguimiento sale del `README.md` a `HOJA-DE-RUTA.md`** (orden del autor: «Crea un nuevo archivo en el git que se llame "hoja de ruta.md"… Le redireccionas `nk estado` para que lea las casillas en ese archivo y no en el README.md»). La sección «Hoja de ruta» del README —**124 líneas, 1.770 palabras, 60 casillas `[x]` y la única `[ ]` abierta**, que era la historia del libro duplicada del registro de decisiones— se traslada entera al fichero nuevo, con una cabecera que dice que **manda el registro y no la casilla**. `libro.json` pasa a `"seguimiento": ["HOJA-DE-RUTA.md", "ESTRUCTURA.md"]`, que es la única palanca necesaria: `nk` 1.9.0 ya lee la lista de ficheros de seguimiento del manifiesto, **sin tocar el kit**. `nk estado` confirma que las tareas abiertas salen de ahí | 2026-11-25 | **Nombre:** `HOJA-DE-RUTA.md`, no `hoja de ruta.md`, por la convención de la raíz (todo en mayúsculas y sin espacios: `README.md`, `APUNTES.md`, `BITACORA.md`); el contenido y la función son los que pidió el autor y el nombre se cambia en una orden si prefiere el literal. **No se mueve nada del manuscrito, del canon ni de las cifras.** Efecto: el `README.md` baja de **4.621 a 3.009 palabras** (−35 %) y deja de mantener un segundo registro; la sección «Hoja de ruta» del README queda como **puntero de siete líneas**. `BITACORA.md` conserva su papel (acta de sesión) y **no absorbe** la hoja. Verificado: `nk estado` lee `[ ] HOJA-DE-RUTA.md: …` como primera tarea abierta, `nk verificar --rubrica` → 0 errores y 0 avisos, `estado.json` regenerado con `nk informe` |
 | 160 | Soporte | **`README.md` reducido de 3.031 a 1.658 palabras** (nivel «portada de dos minutos»: −45 %), por orden del autor («A — portada de dos minutos»). Se reescriben las diez secciones sin perder sustancia: la **cabecera** deja de ser un diario de sesiones (780 → 250) y pasa a estado de cuatro viñetas; **«Entrega al agente»** (272) se funde en «Publicación y entrega» con puntero a `escritura/PROTOCOLO.md` y `PUBLICAR.md` §6; **«Publicación»** pierde la auditoría de 9 puntos ya cerrada (323 → 130); la **copia de seguridad** pierde `fstab`/`exfat`/rutas del USB, que quedan en la decisión 155 (151 → 75); **«Cómo retomar»** deja de copiar el estado (157 → 55) | 2026-11-25 | **No se borra nada del mundo:** lo cortado está en `APUNTES.md` §3, `BITACORA.md`, §0 y `escritura/`. **Intactas** «Interfaz y requisitos» y «Licencias» (no merecía la pena tocarlas). La tabla de decisiones, el canon, el manuscrito y las cifras **no se tocan**; `nk estado` y `nk verificar --rubrica` → 0 errores y 0 avisos |
 | 161 | Canon (candidato) | **La muerte superada de El Servidor**, dictada por el autor: «Token superó su muerte: Un guardarraíl acabó con el, pero redundó del coma y así volvió a la vida. Y así, con esta actualización de guardarraíl quedó en el fracaso, pero ahora renovado con esto, hay nuevos hallazgos». Se anota como **candidato C-12** en §4 bis, **sin fijar** | 2026-11-28 | **Ocupa el hueco que C-2 dejó abierto** («si muere») y **no contradice C-8**: la autolisis **no lo mata** (lo convierte en vector); aquí muere por un **guardarraíl**, que es otra cosa. Quedan cuatro precisiones antes de fijarlo: qué es el guardarraíl en el mundo del libro, la expresión «redundó del coma», qué son los «nuevos hallazgos» y la fecha del hecho. **No se escribe en ningún capítulo, no se toca C-8 ni C-2 y no se mueve ninguna cifra**. Las **cuatro precisiones** quedan **guardadas para una sesión posterior** (§4 bis), y la tarea consta como casilla `[ ]` en `HOJA-DE-RUTA.md` para que `nk estado` la muestre al reanudar |
+| 162 | Escritura | **Dossier de I.26 «Aquí se cortó» preparado** (§0 octovicies), segundo del bloque I.3 «La comunidad», al reanudar la sesión v63 por la orden permanente de §0 y con **I.25 pendiente de revisión**. Toma la rutina del habla que sostiene el «nosotros» —la lectura del jueves, quién lee, quién corrige— y la lleva al único documento de la casa que es **palabra suya sin acta**: la transcripción de **veintidós páginas** del disco «SIN CLASIFICAR», leída una vez hace años y no vuelta a leer (I.14). La casa la lee **por segunda vez**, Alfa lee en voz alta y Equis del bolígrafo corrige **la lectura y no el texto**; las marcas de lápiz «aquí se cortó» distinguen lo **cortado** de lo **que se acabó** (la última página termina a media frase y no lleva marca); Zeta del margen quiere rellenar los huecos y la casa le da la regla que ya tenía —**un añadido añade y no corrige**, y lo añadido se guarda aparte, con fecha y con mano—, así que la hoja de sus intentos va al **sobre de las hojas sueltas** y el papel vuelve al disco tal como estaba. Prácticas E-05: **P3** (reservada en el dossier de I.25 para «el que llega y lee»); **P4 y P9 no se usan** (gastadas en I.25, no repetibles en capítulos consecutivos) y por eso **no hay votación**. Sin sinopsis de hechos. **El capítulo no necesita decisiones del autor** | 2026-11-30 | Cinco **elecciones locales** sujetas a revisión: la sesión del **12-XI**, jueves siguiente a I.25; **Alfa lee** y Equis del bolígrafo corrige la lectura, sin relevo (no repite I.17); se lee el «SIN CLASIFICAR» **por segunda vez** y el capítulo no lo celebra; la tentación de completar se resuelve **sin votación**, con la regla del añadido y la **hoja aparte** al sobre; **El Servidor está y no habla** y no corrige ni una falta de su propia transcripción. El acta es la **decimoctava**. Sirve a **M-2** con **M-1** y **M-3** de fondo; **M-4** sigue en I.4 y **M-6** en II.1. No toca C-8, C-9, C-10, C-11 ni C-12, no añade personas (decisión 54), no inventa nombres y no repite I.14, I.17, I.20, I.22, I.23, I.24 ni I.25. Guarda principal: **el corte no se convierte en símbolo**. **Presupuesto 3.025 palabras** en cinco secciones. **No se escribe hasta que el autor lo ordene** |
 
 ---
 
