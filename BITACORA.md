@@ -1431,3 +1431,9 @@ su dossier.
   archivo. El coste pasa del silencio a que Alfa deja de preguntar. El resto del dossier, intacto.
 - Próximo paso: **escribir I.26** si el autor lo ordena, y **las cuatro precisiones de C-12**
   (guardarraíl, «redundó del coma», nuevos hallazgos, fecha), que se abordan en esta misma sesión.
+- **C-12 fijado** (decisión 165): el autor contesta las cuatro precisiones que la 161 dejó guardadas
+  —guardarraíl = rail del sistema (opción A, con la puerta abierta a D), «redundó del coma» en forma
+  llana y **sin rareza**, «nuevos hallazgos» como episodios que **el argumento denota**, y el hecho
+  **antes de la plaga de 2020** con año por fijar—. Canon en `APUNTES.md` §4; §4 bis queda sin
+  candidatos. Actualizados `CRONOLOGIA.md`, `GLOSARIO.md`, `PERSONAS.md` y §2 (la curva del habla pasa
+  a tener causa: el rail). Sin tocar capítulos escritos ni cifras.

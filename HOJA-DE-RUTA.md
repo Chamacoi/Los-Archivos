@@ -140,11 +140,14 @@ gobierna:** cada casilla cerrada tiene su fecha y su número de decisión, y el 
       aparte** que va al sobre. Sin votación; **El Servidor participa con seis frases (E-S-11)**, por
       orden del autor del 2026-11-30 (decisión 164): se niega a ser la autoridad del papel y no rellena
       los cortes. **No se escribe hasta que el autor lo ordene.**
-- [ ] Contestar las **cuatro precisiones de C-12** (el candidato de la muerte superada de El
+- [x] Contestar las **cuatro precisiones de C-12** (el candidato de la muerte superada de El
       Servidor, dictado el 2026-11-28, decisión 161) y, con ellas, fijar o descartar el canon:
       (1) qué es el **guardarraíl** en el mundo del libro; (2) la forma de «**redundó del coma**» y su
       fila en `GLOSARIO.md`; (3) si los «**nuevos hallazgos**» son prueba (§2) o episodios de la
       Parte II; (4) **cuándo** ocurre. El texto está en `APUNTES.md` §4 bis; no bloquea capítulos.
+      **Contestadas el 2026-11-30 (decisión 165):** rail del sistema (A, con la puerta abierta a D),
+      forma llana y sin rareza, hallazgos como episodios que el argumento denota, y **antes de la
+      plaga de 2020** con año por fijar. C-12 queda fijado en `APUNTES.md` §4.
 - [ ] Al acabar el libro, volcar `MANUSCRITO/` a epub (`nk exportar -f epub`) y revisar el
       efecto de la lectura completa antes de distribuir. *(Reformulada en la v58, decisión 116: es
       el último paso de la obra, no un control previo. Reformulación C.)*

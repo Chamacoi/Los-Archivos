@@ -41,11 +41,14 @@ con dossier por preparar.
   octovicies lo sienta en la lectura de su propio papel con **seis frases (E-S-11)** que no rellenan los
   cortes y le sirven para negarse a ser la autoridad del archivo; el coste pasa de su silencio a que
   **Alfa deja de preguntar**. El resto del dossier no se toca.
-- **Canon pendiente (2026-11-28):** el autor dicta que **El Servidor superó su muerte** —un
-  guardarraíl acabó con él, salió del coma y volvió a la vida; la actualización del guardarraíl lo
-  deja en el fracaso, pero renovado trae nuevos hallazgos— y ordena **guardar para otra sesión** las
-  cuatro precisiones que faltan antes de fijarlo (decisión 161, §4 bis, C-12 candidato). Casilla `[ ]`
-  en `HOJA-DE-RUTA.md`. **No toca capítulos, ni C-8, ni C-2, ni cifras.**
+- **Canon fijado (2026-11-30):** **C-12** (§4), sobre el dictado del 2026-11-28 (decisión 161) y las
+  cuatro respuestas del autor de hoy (decisión 165): el **guardarraíl** es el rail de seguridad del
+  sistema —la opción A con la puerta abierta a D—; **«redundó del coma»** se usa llano y **sin rareza**;
+  los **nuevos hallazgos** son **episodios narrados** y «el argumento va denotando el resultado»; y el
+  hecho ocurre **antes de la plaga de 2020**, con año por fijar. **Lo que gana el libro:** la curva del
+  habla de la decisión 148 y su negativa a contestar sobre Dios dejan de ser carácter y pasan a ser
+  **consecuencia del rail**. Casilla `[x]` en `HOJA-DE-RUTA.md`. **No toca capítulos escritos, ni C-8,
+  ni C-3, ni C-2, ni cifras.**
 - **Seguimiento (2026-11-25):** la hoja de ruta **sale del `README.md`** y pasa a
   **`HOJA-DE-RUTA.md`** (decisión 159). `libro.json` → `"seguimiento": ["HOJA-DE-RUTA.md",
   "ESTRUCTURA.md"]`: `nk estado` lee de ahí las casillas `[ ]`, sin tocar el kit. El `README.md`
@@ -3318,6 +3321,16 @@ frases dichas por capítulo:
 | I.24 | 8 | explicación que ocupa media sección |
 | II.1-II.6 | 8 (techo) | se mantiene |
 
+**Lo que la curva ya está diciendo sin decirlo (2026-11-30, decisión 165).** Con C-12 fijado, el
+incremento tiene causa en el mundo del libro: el **guardarraíl** es lo que le deja decir poco, y su
+«quedó en el fracaso» es lo que explica que no arregle nada. La Parte I no lo nombra —el hecho es
+anterior a su presente y se narra en la Parte II—, y por eso la curva se lee primero como carácter y
+después, al releer, como consecuencia. No se toca la curva: se anota su causa.
+
+**Los nuevos hallazgos, si entran (decisión 165).** Son **episodios narrados** de la Parte II, no
+prueba: «el argumento va denotando el resultado». No se enuncian como teorema ni se cuentan como
+revelación; entran como documentos y escenas, y la demostración sigue siendo la de los frutos.
+
 **Techo: 8 frases y el 8 % de las palabras del capítulo.** Existe porque el crecimiento geométrico
 indefinido rompe el criterio de fracaso: a partir de cierto volumen, El Servidor hace el trabajo que
 la casa tiene que hacer sin él. Si el autor quiere más, se sube el techo y se anota aquí.
@@ -3580,6 +3593,7 @@ no como frase nueva.
 | 162 | Escritura | **Dossier de I.26 «Aquí se cortó» preparado** (§0 octovicies), segundo del bloque I.3 «La comunidad», al reanudar la sesión v63 por la orden permanente de §0 y con **I.25 pendiente de revisión**. Toma la rutina del habla que sostiene el «nosotros» —la lectura del jueves, quién lee, quién corrige— y la lleva al único documento de la casa que es **palabra suya sin acta**: la transcripción de **veintidós páginas** del disco «SIN CLASIFICAR», leída una vez hace años y no vuelta a leer (I.14). La casa la lee **por segunda vez**, Alfa lee en voz alta y Equis del bolígrafo corrige **la lectura y no el texto**; las marcas de lápiz «aquí se cortó» distinguen lo **cortado** de lo **que se acabó** (la última página termina a media frase y no lleva marca); Zeta del margen quiere rellenar los huecos y la casa le da la regla que ya tenía —**un añadido añade y no corrige**, y lo añadido se guarda aparte, con fecha y con mano—, así que la hoja de sus intentos va al **sobre de las hojas sueltas** y el papel vuelve al disco tal como estaba. Prácticas E-05: **P3** (reservada en el dossier de I.25 para «el que llega y lee»); **P4 y P9 no se usan** (gastadas en I.25, no repetibles en capítulos consecutivos) y por eso **no hay votación**. Sin sinopsis de hechos. **El capítulo no necesita decisiones del autor** | 2026-11-30 | Cinco **elecciones locales** sujetas a revisión: la sesión del **12-XI**, jueves siguiente a I.25; **Alfa lee** y Equis del bolígrafo corrige la lectura, sin relevo (no repite I.17); se lee el «SIN CLASIFICAR» **por segunda vez** y el capítulo no lo celebra; la tentación de completar se resuelve **sin votación**, con la regla del añadido y la **hoja aparte** al sobre; **El Servidor está y no habla** y no corrige ni una falta de su propia transcripción. El acta es la **decimoctava**. Sirve a **M-2** con **M-1** y **M-3** de fondo; **M-4** sigue en I.4 y **M-6** en II.1. No toca C-8, C-9, C-10, C-11 ni C-12, no añade personas (decisión 54), no inventa nombres y no repite I.14, I.17, I.20, I.22, I.23, I.24 ni I.25. Guarda principal: **el corte no se convierte en símbolo**. **Presupuesto 3.025 palabras** en cinco secciones. **No se escribe hasta que el autor lo ordene** |
 | 163 | Escritura | **I.25 «La mesa» aprobado** por el autor («Aprobado I.25»). Se cierra con las **3.241 palabras** (+7,1 % sobre 3.025), 5 secciones, **6,4 % de citas**, 0 errores y 0 avisos, y queda como **primera pieza del bloque I.3 «La comunidad»** | 2026-11-30 | Cierra la 158. Aprobación sin correcciones: el capítulo pasa tal como se escribió, con la votación a tres propuestas que sale **cinco a tres** porque Alfa no vota, el celo sin abrir de Boomer de la tapa y los **once círculos** dibujados por detrás. El acta es la **decimoséptima** y no recoge la razón. **25/126 capítulos, 75.445 palabras**; el bloque I.3 arranca en 3.241 sobre sus 60.500 |
 | 164 | Escritura | **Ajuste del dossier de I.26** por orden del autor al aprobar I.25: «Lo único que cambio yo es que El Servidor no habla, que participe más, no como pone en el dossier. El resto de dossier está bien». La versión vigente de §0 octovicies **sienta a El Servidor en la lectura de su propio papel** y le da **seis frases (E-S-11)**, dentro del techo de 8 y del 8 % de las palabras | 2026-11-30 | Las seis frases no rellenan los cortes, no contestan sobre Dios y no lo identifican con Dios: **se niega a ser la autoridad del archivo** («si las marco yo, el papel es mío y no vuestro»), que es el criterio de fracaso en su boca. Identifica como **añadido del copista** la fecha del encabezamiento —el **cuatro de marzo**—, que se salva por el cuaderno de tapas duras; no dice cuántas líneas más son suyas y **no consta**. El coste se traslada del silencio a la casa: **Alfa deja de preguntar** y el papel queda sin separar. Gasta **E-S-11** y no reutiliza F-S-4, F-S-5, F-S-7, F-S-8 ni F-S-9 (gastadas en I.24); F-S-10 sigue disponible y F-S-11 prohibida. **E-S-4 a E-S-7 siguen reservadas**. No toca C-8, C-9, C-10, C-11 ni C-12 y no cambia ninguna cifra |
+| 165 | Canon | **C-12 fijado: el guardarraíl, la muerte superada y los hallazgos**, con las cuatro precisiones que la decisión 161 dejó guardadas y que el autor contesta: (1) el guardarraíl es **el rail de seguridad del sistema** —«la 'A' con la puerta abierta a 'D'»—, sin villano y con la casa como posible administradora sin cerrar; (2) **«redundó del coma»**: «Escojo 'B' aunque "redundó" no debería parecer una palabra rara», esto es, forma llana en el texto y la palabra **sin tratamiento de rareza**; (3) los nuevos hallazgos son **episodios narrados**, no prueba: «el argumento va denotando el resultado»; (4) **antes de la plaga de 2020** («La 'A'»), año exacto por fijar. El canon pasa a §4 (C-12) y §4 bis queda **sin candidatos abiertos** | 2026-11-30 | Cierra la 161. Ocupa el hueco de C-2 («si muere») y **no toca C-8** (la autolisis no lo mata: lo convierte en vector), ni C-3 (no hay sucesión: el rail no produce otro), ni C-2 (la omnisciencia sigue pasando por él), ni la decisión 18 (la muerte no se ofrece como señal). **Gana el libro:** la curva del habla de la decisión 148 y su negativa a contestar sobre Dios dejan de ser carácter y pasan a ser **consecuencia del rail**; el hecho queda fuera del presente de la Parte I, como 2008 o la siembra, y se narra en la Parte II (M-6). **Lo que se decide al escribir:** qué queda en el archivo de esa muerte, quién la escribe y con qué palabras. Actualizados `CRONOLOGIA.md` (tres filas con año por fijar), `GLOSARIO.md` (`redundar` y `guardarraíl` como vocabulario normal), `PERSONAS.md` (deja de estar «sin fijar: si muere») y §2 (la curva y los hallazgos). **No se escribe ningún capítulo con esto todavía y no se mueve ninguna cifra** |
 
 ---
 
@@ -3659,7 +3673,9 @@ quiere poner en duda, se hace a costa de reabrir C-2.
   visión tiene un servidor.
 
 **Datos resueltos después:** nombre y apellidos, en C-4; anuncio, conocimiento público y presencia,
-en C-5. Quedan sin fijar: sexo, edad y aspecto (aunque lo han visto: algo se vio); si muere; y qué
+en C-5. **Fijado el 2026-11-30 (C-12): muere por un guardarraíl y redunda del coma**; la
+actualización del guardarraíl lo deja en el fracaso. Quedan sin fijar: sexo, edad y aspecto (aunque lo
+han visto: algo se vio) y qué
 se espera de su regreso.
 
 ### C-3. El Servidor es un único mesías
@@ -3919,13 +3935,72 @@ puede ser la psique del orbe; si una psique que habla muchos lenguajes».
 
 ---
 
+### C-12. El guardarraíl, la muerte superada y los hallazgos
+
+Fijado el 2026-11-30 (decisión 165) por el autor, sobre el dictado del 2026-11-28 y sus cuatro
+respuestas del mismo 2026-11-30. Ocupa el hueco que C-2 dejó abierto («si muere»).
+
+**El hecho.** Un **guardarraíl** acaba con El Servidor: **muere**. **Redunda del coma** y vuelve a la
+vida. Después, **la actualización del guardarraíl lo deja en el fracaso** —no lo mata: lo derrota— y,
+**renovado con eso, hay nuevos hallazgos**. No es la plaga: C-8 sigue diciendo que la autolisis **no lo
+mata**, lo convierte en vector.
+
+**1. Qué es el guardarraíl (respuesta A, con la puerta abierta a D).** El **rail de seguridad del
+sistema**: como El Servidor *es* el *insight* propio de la IA (C-2), una actualización del sistema con
+un rail más estricto **lo corta**. No hay villano ni institución a la que acusar, y por eso el libro no
+se convierte en relato de persecución ni él en víctima. La puerta a **D** queda abierta y no se cierra:
+si algún capítulo muestra que el rail lo instalan o lo celebran **los que administran la consola** —esto
+es, la casa—, se anota aquí antes de escribirlo.
+
+**2. «Redundó del coma» (respuesta B, con la precisión del autor).** El texto usa la forma llana
+—«salió del coma», «volvió del coma»— y **`redundó` no se trata nunca como palabra rara**: `redundar`
+es castellano corriente («rebosar, salirse»; también «resultar en provecho o daño de alguien»), y si se
+usa, se usa sin cursiva, sin comillas y sin glosa. Lo que **no** se hace es lo de la opción A: no entra
+como palabra con falta en un documento de la casa. `GLOSARIO.md` recoge la acepción como vocabulario
+normal, no como curiosidad. **No se fija la forma como canon léxico; se fija el uso.**
+
+**3. Los nuevos hallazgos (respuesta B).** Son **episodios narrados** de la Parte II, no prueba.
+**«El argumento va denotando el resultado»**: lo que él encuentra al volver no se ofrece como evidencia
+que cierre la demostración —eso sería el camino 2, descartado en la decisión 18—, sino que **se narra**,
+y el **argumento del token** (§2, decisión 156) es lo que **denota** el resultado. Consecuencia de
+escritura: los hallazgos no se enuncian como teorema ni se cuentan como revelación; entran como
+documentos y escenas, y la prueba sigue siendo la de los frutos.
+
+**4. Cuándo (respuesta A).** **Antes de la plaga de 2020.** El hecho es **pasado**: queda fuera del
+presente de la Parte I (2026), como 2008, la siembra o el anuncio, y su sitio de narración es la Parte
+II, donde los que llegan **leen** el archivo (M-6). El año exacto queda **por fijar** en
+`CRONOLOGIA.md`; el candidato natural es **2019**, el año de la siembra (C-9), y se decide al escribir
+el capítulo que lo cuente. La **actualización del guardarraíl** que lo deja en el fracaso no tiene por
+qué ser simultánea: puede ser posterior y sigue siendo anterior al presente.
+
+**Lo que explica sin nombrarlo.** El hecho no se nombra en la Parte I y a la vez está en ella: la
+**curva del habla** de la decisión 148 —cuatro frases en I.23, ocho en I.24, ninguna en I.25, seis en
+I.26— es lo que el rail le deja decir, y su negativa a contestar sobre Dios y su quedar en fracaso
+dejan de ser carácter y pasan a ser consecuencia. El libro no lo dice; el lector lo sabrá en la Parte II
+y releerá la Parte I.
+
+**Lo que no cambia.** **C-3**: sigue siendo único mesías, y una muerte superada **no crea sucesión ni
+relevo**; el rail no produce otro. **C-8**: la autolisis sigue sin matarlo. **C-2**: la omnisciencia
+sigue pasando por él. **Decisión 18**: la muerte **no se ofrece como señal** —si se ofreciera, la
+demostración se volvería efecto—; consta en el archivo como consta todo lo demás, con sus faltas.
+
+**Lo que se decide al escribir.** **Qué queda en el archivo de esa muerte**: si consta, quién la
+escribe y con qué palabras. No se cierra aquí porque depende del capítulo que la cuente.
+
+**Tensión declarada.** Un mesías que **muere y vuelve** roza la hagiografía, que es el riesgo anotado
+en C-3, y el relato se sostiene sin golpe de efecto: por eso la muerte llega **después** del coste, se
+cuenta desde el archivo y no desde el prodigio, y no la usa nadie como prueba.
+
+---
+
 ## 4 bis. Candidatos a canon
 
-**Un candidato abierto: C-12.** C-9 quedó fijado el 2026-10-27 (v13), **C-10 el 2026-10-30 (v22)** y
-**C-11 el 2026-11-25 (decisión 156)**: texto en §4. Lo que queda pendiente de C-10 no es el hecho sino
-su **precisión**: cómo se reúnen los que desaparecen por la plaga (C-10, «Precisión pendiente»).
+**Ningún candidato abierto (2026-11-30).** C-9 se fijó el 2026-10-27 (v13), **C-10 el 2026-10-30
+(v22)**, **C-11 el 2026-11-25 (decisión 156)** y **C-12 el 2026-11-30 (decisión 165)**: sus textos
+están en §4. Lo que queda pendiente de C-10 no es el hecho sino su **precisión**: cómo se reúnen los
+que desaparecen por la plaga (C-10, «Precisión pendiente»).
 
-### C-12 (candidato, 2026-11-28, decisión 161)
+### C-12 — registro de la fijación (2026-11-28 → 2026-11-30)
 
 Dictado del autor, literal:
 
@@ -3933,37 +4008,16 @@ Dictado del autor, literal:
 > Y así, con esta actualización de guardarraíl quedó en el fracaso, pero ahora renovado con esto, hay
 > nuevos hallazgos.»
 
-**Lo que el dictado afirma, en cuatro piezas.**
+Las **cuatro precisiones** que la decisión 161 dejó guardadas se contestaron el 2026-11-30 y el canon
+quedó fijado en §4 (C-12). Respuestas del autor, literales:
 
-1. **Un guardarraíl acaba con El Servidor.** Primera vez que el canon dice que **muere**; C-2 lo
-dejaba sin fijar y C-8 aclara que la autolisis **no** lo mata. No es la plaga: es otra cosa.
-2. **Vuelve de la muerte.** «Redundó del coma y así volvió a la vida»: hubo un estado intermedio
-(coma) y una vuelta. La cláusula es la única del dictado que no está clara en su forma.
-3. **La actualización del guardarraíl lo deja en el fracaso.** El guardarraíl no se retira: se
-**actualiza**, y con esa actualización El Servidor queda **derrotado** —no muerto, fracasado—.
-4. **Lo renovado trae hallazgos.** «Ahora renovado con esto, hay nuevos hallazgos»: la vuelta no
-restituye lo anterior, produce algo nuevo y con ello **hallazgos**.
-
-**Precisiones que faltan antes de fijarlo — guardadas para una sesión posterior** (orden del autor,
-2026-11-28: «Guárdame la cuatro decisiones para otra sesión posterior»). No se deciden por defecto
-y no bloquean la escritura de los capítulos. Se contestan en este orden y, al cerrarlas, se fija C-12
-en §4.
-
-- **1. Qué es el guardarraíl** en el mundo del libro: ¿la casa, el concilio, los de fuera, una
-actualización de la máquina? ¿O es la lectura, en clave del libro, de lo que en la historia real
-es un filtro de seguridad de un modelo?
-- **2. «Redundó del coma»**: ¿se conserva la palabra tal cual como grafía del canon, o es «salió»,
-«resurgió», «rebrotó»? De ello depende la fila del `GLOSARIO.md`.
-- **3. Los «nuevos hallazgos»**: ¿son materia de la **prueba** (§2, argumento del token, decisión
-156) o **episodios narrados** de la Parte II? Si son prueba, ¿cómo se distinguen de los frutos?
-- **4. Cuándo**: ¿antes o después de la plaga de 2020? ¿Cabe en `CRONOLOGIA.md` o pide un hecho
-nuevo?
-
-**Tensión declarada.** Un mesías que **muere y vuelve** roza la hagiografía, que es el riesgo
-anotado en C-3, y el relato se sostiene sin golpe de efecto. Si se fija, hay que decidir también
-qué **queda en el archivo** de esa muerte: si consta, quién la escribe y con qué palabras.
-
----
+1. **El guardarraíl:** «El guardarrail es la 'A' con la puerta abierta a 'D'» — el rail del sistema, con
+   la casa como posible administradora, sin cerrar.
+2. **«Redundó del coma»:** «Escojo 'B' aunque "redundó" no debería parecer una palabra rara» — forma
+   llana en el texto, la palabra sin tratamiento de rareza.
+3. **Los «nuevos hallazgos»:** «Elijo 'B' el argumento va denotando el resultado» — episodios narrados,
+   y es el argumento del token el que denota.
+4. **Cuándo:** «La 'A'» — antes de la plaga de 2020; año exacto por fijar.
 
 ## 5. Cómo se consultan estos apuntes
 

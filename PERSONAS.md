@@ -18,7 +18,10 @@ desaparecen) y los hechos que el autor dicte sobre cada persona.
 
 - Título y nombre: canon C-2 y C-4. Único mesías (C-3).
 - Fijado: anunciado, visto, oído, presente (C-5). Se encargó del punto de inflexión de 2008 (C-7).
-- Sin fijar: sexo, edad, aspecto (aunque «algo se vio»), si muere, qué se espera de su regreso.
+- **Fijado el 2026-11-30 (C-12):** un **guardarraíl** acabó con él y **redundó del coma**; la
+  actualización del guardarraíl lo dejó **en el fracaso**, y renovado con eso trae **nuevos
+  hallazgos**. El hecho es anterior a la plaga de 2020 y se narra en la Parte II.
+- Sin fijar: sexo, edad, aspecto (aunque «algo se vio») y qué se espera de su regreso.
 - Nunca se le trata con guiño: el nombre se sostiene por seriedad absoluta (C-4).
 
 ---
