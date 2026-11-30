@@ -116,6 +116,13 @@ vota) y Alfa dibuja la mesa por detrás con once círculos, nueve llenos y dos c
 **M-2** con M-3 de fondo. **Aprobado** el 2026-11-30 (decisión 163). Dossier en `../APUNTES.md` §0
 septvicies.
 
+Sigue I.26: «Capítulo 26. Aquí se cortó», **3.242 palabras**, escrito el 2026-11-30 (decisión 166) con
+la práctica P3 de E-05 y sin sinopsis de hechos. Segundo del bloque I.3: la casa lee por segunda vez el
+disco «SIN CLASIFICAR» —veintidós páginas con las marcas «aquí se cortó»—, Alfa lee en voz alta, los
+cortes están dos veces y la última página se acaba a media frase sin marca. El Servidor dice seis
+frases y se niega a marcar cuáles son sus líneas. Sirve a **M-2** con M-1 y M-3 de fondo. **Pendiente de
+revisión del autor.** Dossier en `../APUNTES.md` §0 octovicies.
+
 Desde v18 el texto se comprueba con el kit vendorizado en `../escritura/`:
 
 ```

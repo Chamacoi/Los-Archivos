@@ -4,8 +4,8 @@
   "objetivo_palabras": 381104,
   "objetivo_tipo": "referencia",
   "capitulos": 126,
-  "escritos": 25,
-  "palabras": 75445,
+  "escritos": 26,
+  "palabras": 78687,
   "metodo_conteo": "palabras",
   "tolerancia": 0.2,
   "partes": [
@@ -14,8 +14,8 @@
       "titulo": "Los que oyeron",
       "capitulos": 63,
       "presupuesto": 190552,
-      "escritos": 25,
-      "palabras": 75445
+      "escritos": 26,
+      "palabras": 78687
     },
     {
       "id": "II",
@@ -279,11 +279,11 @@
     },
     {
       "id": "I.26",
-      "titulo": "",
-      "escrito": false,
-      "palabras": 0,
+      "titulo": "Aquí se cortó",
+      "escrito": true,
+      "palabras": 3242,
       "presupuesto": 3025,
-      "desviacion": -1.0,
+      "desviacion": 0.0717,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/26-capitulo.md"
     },

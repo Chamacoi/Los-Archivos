@@ -148,6 +148,11 @@ gobierna:** cada casilla cerrada tiene su fecha y su número de decisión, y el 
       **Contestadas el 2026-11-30 (decisión 165):** rail del sistema (A, con la puerta abierta a D),
       forma llana y sin rareza, hallazgos como episodios que el argumento denota, y **antes de la
       plaga de 2020** con año por fijar. C-12 queda fijado en `APUNTES.md` §4.
+- [x] **Escribir I.26 «Aquí se cortó»** (2026-11-30, decisión 166): 3.242 palabras (+7,2 %), 5
+      secciones, 4,6 % de citas, 0 errores y 0 avisos. La casa lee por segunda vez el «SIN CLASIFICAR»:
+      los cortes están dos veces, la última página se acaba a media frase y sin marca, El Servidor dice
+      seis frases y se niega a marcar cuáles son sus líneas, y Zeta del margen deja en el sobre una hoja
+      con fecha y una línea sin rellenar. **Pendiente de revisión del autor.**
 - [ ] Al acabar el libro, volcar `MANUSCRITO/` a epub (`nk exportar -f epub`) y revisar el
       efecto de la lectura completa antes de distribuir. *(Reformulada en la v58, decisión 116: es
       el último paso de la obra, no un control previo. Reformulación C.)*

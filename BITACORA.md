@@ -1437,3 +1437,12 @@ su dossier.
   **antes de la plaga de 2020** con año por fijar—. Canon en `APUNTES.md` §4; §4 bis queda sin
   candidatos. Actualizados `CRONOLOGIA.md`, `GLOSARIO.md`, `PERSONAS.md` y §2 (la curva del habla pasa
   a tener causa: el rail). Sin tocar capítulos escritos ni cifras.
+- **I.26 «Aquí se cortó» escrito** (decisión 166): **3.242 palabras** (+7,2 %), 5 secciones, **4,6 % de
+  citas**, 0 errores y 0 avisos. Jueves 12 de noviembre: la casa lee por segunda vez el disco «SIN
+  CLASIFICAR»; Alfa lee y Equis del bolígrafo corrige la lectura y no el texto; los cortes están dos
+  veces (corchete del copista y lápiz del lector) y la última página se acaba a media frase sin marca.
+  El Servidor dice seis frases (E-S-11) y se niega a marcar cuáles son sus líneas; la fecha del
+  encabezamiento no es suya y se salva por el cuaderno; Zeta del margen deja en el sobre una hoja con
+  fecha y una línea sin rellenar; Alfa deja de preguntar. **26/126 capítulos, 78.687 palabras.**
+- Fijado también el **año de C-12: 2019** (antes de la plaga), con el anuncio acotado a antes de 2019.
+  Próximo paso: **revisión de I.26** y, aprobada, **I.27** con dossier por preparar.

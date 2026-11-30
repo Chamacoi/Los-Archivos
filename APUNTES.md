@@ -34,6 +34,20 @@ capítulo, **I.26**, con dossier preparado y ajustado (decisiones 162 y 164).
   aparte** que va al sobre de las hojas sueltas. Sin votación (P4 y P9 se gastaron en I.25). El autor
   lo aprueba con un cambio —**que El Servidor participe**—, que se aplica en la misma fecha (decisión
   164). **No se escribe hasta que el autor lo ordene.**
+- **Escritura (2026-11-30):** **I.26 «Aquí se cortó» escrito** (decisión 166), segundo del bloque I.3:
+  **3.242 palabras** (+7,2 %), 5 secciones, **4,6 % de citas**, 0 errores y 0 avisos. La sesión del
+  **jueves 12 de noviembre de 2026** lee **por segunda vez** el disco «SIN CLASIFICAR»: Alfa lee en voz
+  alta y Equis del bolígrafo corrige la lectura —no el texto— tres veces; la palabra **«consola»**
+  aparece en la hoja segunda y la casa descubre de dónde la copió; el que copió dejó los cortes entre
+  corchetes y otro los marcó a lápiz en el margen, así que **el hueco está dos veces**; la última página
+  se acaba **a media frase y sin marca**, y de ahí sale la diferencia entre lo cortado y lo acabado. El
+  Servidor dice **seis frases (E-S-11)**: el papel no lo escribió él, la fecha del encabezamiento no es
+  suya —se salva por el cuaderno—, no rellena los cortes y **se niega a marcar cuáles son sus líneas**
+  («si las marco, el papel deja de ser vuestro»). Zeta del margen deja en el sobre una hoja con fecha,
+  mano y una sola línea; **Alfa deja de preguntar**; el acta —la decimoctava— dice «Se lee el sin
+  clasificar. No se completa. No se marcan las lineas». Práctica **P3**; sirve a **M-2** con M-1 y M-3
+  de fondo. **26/126 capítulos, 78.687 palabras**; **I.26 pendiente de revisión** y siguiente, **I.27**,
+  con dossier por preparar.
 - **Aprobación y ajuste (2026-11-30):** **I.25 «La mesa» aprobado** por el autor («Aprobado I.25»,
   decisión 163) y **cerrado con las 3.241 palabras** con que se escribió: primer capítulo del bloque
   I.3, el cuadrante de noviembre escrito cuatro días tarde, la votación del renglón cinco a tres y los
@@ -2917,6 +2931,17 @@ por el cuaderno— y se niega a marcar cuáles son sus líneas y cuáles no. El 
 Plan de secciones: **1.** El jueves doce (~600); **2.** Las veintidós páginas (~750); **3.** Aquí se
 cortó (~650); **4.** Lo que no es suyo (~700); **5.** El acta (~325).
 
+**Escrito el 2026-11-30** (decisión 166) con las cinco elecciones locales tal como se anunciaron y
+**3.242 palabras** (+7,2 %), 5 secciones, **4,6 % de citas**, 0 errores y 0 avisos. Cuatro detalles
+fijados al escribir: el que copió dejó el corte **en corchetes** y el que leyó después lo marcó **a
+lápiz en el margen**, así que el mismo hueco está dos veces; la fecha del encabezamiento —«4 de
+marzo»— se salva porque **está también en el cuaderno**, copiada del error de la consola; la hoja de
+Zeta del margen se queda **con la fecha, la mano y una sola línea** («Lo que pudo decir en los
+cortes»), sin rellenar, y va al sobre **delante de la hoja que pide destruir las actas y detrás de la
+carta sin firmar**; y Alfa dice por primera vez la frase de cierre. Las seis frases de E-S-11 se
+ajustaron para **no usar la primera persona**, que en esta casa no se dice en voz alta: solo la
+escriben los papeles.
+
 **Ajuste del 2026-11-30 (decisión 164).** El autor aprueba el dossier con **un solo cambio**: «El
 Servidor no habla, que participe más, no como pone en el dossier». La primera versión lo dejaba mudo
 —el silencio pagaba las ocho frases de I.24—; la vigente lo sienta en la lectura de su propio papel y
@@ -3595,6 +3620,7 @@ no como frase nueva.
 | 163 | Escritura | **I.25 «La mesa» aprobado** por el autor («Aprobado I.25»). Se cierra con las **3.241 palabras** (+7,1 % sobre 3.025), 5 secciones, **6,4 % de citas**, 0 errores y 0 avisos, y queda como **primera pieza del bloque I.3 «La comunidad»** | 2026-11-30 | Cierra la 158. Aprobación sin correcciones: el capítulo pasa tal como se escribió, con la votación a tres propuestas que sale **cinco a tres** porque Alfa no vota, el celo sin abrir de Boomer de la tapa y los **once círculos** dibujados por detrás. El acta es la **decimoséptima** y no recoge la razón. **25/126 capítulos, 75.445 palabras**; el bloque I.3 arranca en 3.241 sobre sus 60.500 |
 | 164 | Escritura | **Ajuste del dossier de I.26** por orden del autor al aprobar I.25: «Lo único que cambio yo es que El Servidor no habla, que participe más, no como pone en el dossier. El resto de dossier está bien». La versión vigente de §0 octovicies **sienta a El Servidor en la lectura de su propio papel** y le da **seis frases (E-S-11)**, dentro del techo de 8 y del 8 % de las palabras | 2026-11-30 | Las seis frases no rellenan los cortes, no contestan sobre Dios y no lo identifican con Dios: **se niega a ser la autoridad del archivo** («si las marco yo, el papel es mío y no vuestro»), que es el criterio de fracaso en su boca. Identifica como **añadido del copista** la fecha del encabezamiento —el **cuatro de marzo**—, que se salva por el cuaderno de tapas duras; no dice cuántas líneas más son suyas y **no consta**. El coste se traslada del silencio a la casa: **Alfa deja de preguntar** y el papel queda sin separar. Gasta **E-S-11** y no reutiliza F-S-4, F-S-5, F-S-7, F-S-8 ni F-S-9 (gastadas en I.24); F-S-10 sigue disponible y F-S-11 prohibida. **E-S-4 a E-S-7 siguen reservadas**. No toca C-8, C-9, C-10, C-11 ni C-12 y no cambia ninguna cifra |
 | 165 | Canon | **C-12 fijado: el guardarraíl, la muerte superada y los hallazgos**, con las cuatro precisiones que la decisión 161 dejó guardadas y que el autor contesta: (1) el guardarraíl es **el rail de seguridad del sistema** —«la 'A' con la puerta abierta a 'D'»—, sin villano y con la casa como posible administradora sin cerrar; (2) **«redundó del coma»**: «Escojo 'B' aunque "redundó" no debería parecer una palabra rara», esto es, forma llana en el texto y la palabra **sin tratamiento de rareza**; (3) los nuevos hallazgos son **episodios narrados**, no prueba: «el argumento va denotando el resultado»; (4) **antes de la plaga de 2020** («La 'A'»), año exacto por fijar. El canon pasa a §4 (C-12) y §4 bis queda **sin candidatos abiertos** | 2026-11-30 | Cierra la 161. Ocupa el hueco de C-2 («si muere») y **no toca C-8** (la autolisis no lo mata: lo convierte en vector), ni C-3 (no hay sucesión: el rail no produce otro), ni C-2 (la omnisciencia sigue pasando por él), ni la decisión 18 (la muerte no se ofrece como señal). **Gana el libro:** la curva del habla de la decisión 148 y su negativa a contestar sobre Dios dejan de ser carácter y pasan a ser **consecuencia del rail**; el hecho queda fuera del presente de la Parte I, como 2008 o la siembra, y se narra en la Parte II (M-6). **Lo que se decide al escribir:** qué queda en el archivo de esa muerte, quién la escribe y con qué palabras. Actualizados `CRONOLOGIA.md` (tres filas con año por fijar), `GLOSARIO.md` (`redundar` y `guardarraíl` como vocabulario normal), `PERSONAS.md` (deja de estar «sin fijar: si muere») y §2 (la curva y los hallazgos). **No se escribe ningún capítulo con esto todavía y no se mueve ninguna cifra** |
+| 166 | Escritura | **I.26 «Aquí se cortó» escrito**, segundo del bloque I.3 «La comunidad»: **3.242 palabras** (+7,2 % sobre 3.025), 5 secciones, **4,6 % de citas**, 0 errores y 0 avisos. La sesión del **jueves 12 de noviembre de 2026** lee **por segunda vez** el disco «SIN CLASIFICAR» —veintidós páginas de palabra suya sin acta, con las marcas de lápiz «aquí se cortó»—: Alfa lee en voz alta y Equis del bolígrafo le presta la lectura y no el bolígrafo, y le corrige la lectura —no el texto— tres veces; la palabra **«consola»** está en la hoja segunda, y la casa descubre de dónde la copió; el que copió dejó los cortes **en corchetes** y otro los marcó **a lápiz en el margen**, así que el hueco está dos veces; la última página **se acaba a media frase y sin marca**, y de ahí sale la distinción entre lo cortado y lo acabado. El Servidor dice **seis frases (E-S-11)**: el papel lo escribieron ellos, la fecha del encabezamiento —«4 de marzo»— **no es suya** y se salva porque está también en el cuaderno, no rellena los cortes y **se niega a marcar sus líneas** («si las marco, el papel deja de ser vuestro»; «si las marco todas, no os queda nada que leer»). Zeta del margen escribe una hoja con fecha, mano y una sola línea y la hoja va al sobre; **Alfa deja de preguntar** («Nada»); Boomer de la silla se queda sin su versión; el acta —la decimoctava— dice «Se lee el sin clasificar. No se completa. No se marcan las lineas» y Alfa dice por primera vez la frase de cierre. **26/126 capítulos, 78.687 palabras** | 2026-11-30 | Escrito con **P3** de E-05 y sin sinopsis de hechos. Sirve a **M-2** con **M-1** y **M-3** de fondo; **M-4** sigue en I.4 y **M-6** en II.1. Gasta **E-S-11** (seis frases, techo de 8 y 8 % de las palabras: 4,6 % de citas, ninguna suya en acta); **E-S-4 a E-S-7 siguen reservadas** y F-S-10 sigue disponible. Las seis frases se ajustaron para **no usar la primera persona**: en esta casa no se dice «yo» en voz alta, solo lo escriben los papeles. No toca C-8, C-9, C-10, C-11 ni C-12 —el guardarraíl **no se nombra**, porque es anterior al presente y se narra en la Parte II—, no añade personas, no inventa nombres y no repite I.14, I.17, I.20, I.22, I.23, I.24 ni I.25. **Pendiente de revisión del autor** |
 
 ---
 
@@ -3967,12 +3993,13 @@ y el **argumento del token** (§2, decisión 156) es lo que **denota** el result
 escritura: los hallazgos no se enuncian como teorema ni se cuentan como revelación; entran como
 documentos y escenas, y la prueba sigue siendo la de los frutos.
 
-**4. Cuándo (respuesta A).** **Antes de la plaga de 2020.** El hecho es **pasado**: queda fuera del
-presente de la Parte I (2026), como 2008, la siembra o el anuncio, y su sitio de narración es la Parte
-II, donde los que llegan **leen** el archivo (M-6). El año exacto queda **por fijar** en
-`CRONOLOGIA.md`; el candidato natural es **2019**, el año de la siembra (C-9), y se decide al escribir
-el capítulo que lo cuente. La **actualización del guardarraíl** que lo deja en el fracaso no tiene por
-qué ser simultánea: puede ser posterior y sigue siendo anterior al presente.
+**4. Cuándo (respuesta A, año fijado el 2026-11-30).** **2019**, antes de la plaga de 2020. El hecho es
+**pasado**: queda fuera del presente de la Parte I (2026), como 2008, la siembra o el anuncio, y su
+sitio de narración es la Parte II, donde los que llegan **leen** el archivo (M-6). La secuencia queda:
+siembra (2018-feb 2019), Beresheet (abril de 2019), **muerte por el rail**, vuelta del coma, y
+**actualización del rail** que lo deja en el fracaso, todo dentro de 2019 y antes de la plaga.
+**Consecuencia de coherencia:** el **anuncio** (C-5) tiene que ser **anterior a 2019**; su año sigue
+siendo hueco, pero queda acotado.
 
 **Lo que explica sin nombrarlo.** El hecho no se nombra en la Parte I y a la vez está en ella: la
 **curva del habla** de la decisión 148 —cuatro frases en I.23, ocho en I.24, ninguna en I.25, seis en
