@@ -1419,3 +1419,15 @@ su dossier.
   El `SHA-256` de los cuatro lleva **rutas relativas al USB** y está comprobado con `sha256sum -c`
   desde `/mnt/usb`. Clon `/mnt/usb/los-archivos-repo` puesto en `20d9fa5`. Actualizados también el
   puntero `~/.pi/agent/AGENTS.md` y la sección «Copia de seguridad y USB» de `README.md`.
+
+## v63 — continuación (2026-11-30): I.25 aprobado y dossier de I.26 ajustado
+
+- **I.25 «La mesa» aprobado** por el autor («Aprobado I.25», decisión 163): se cierra con **3.241
+  palabras** (+7,1 %), 5 secciones, 6,4 % de citas, 0 errores y 0 avisos, como primera pieza del
+  bloque I.3 «La comunidad». **25/126 capítulos, 75.445 palabras.**
+- **Dossier de I.26 «Aquí se cortó» ajustado** (decisión 164): el autor pide que **El Servidor
+  participe** y no que calle; el capítulo del 12-XI lo sienta en la lectura de su propio papel con
+  **seis frases (E-S-11)** que no rellenan los cortes y le sirven para negarse a ser la autoridad del
+  archivo. El coste pasa del silencio a que Alfa deja de preguntar. El resto del dossier, intacto.
+- Próximo paso: **escribir I.26** si el autor lo ordena, y **las cuatro precisiones de C-12**
+  (guardarraíl, «redundó del coma», nuevos hallazgos, fecha), que se abordan en esta misma sesión.

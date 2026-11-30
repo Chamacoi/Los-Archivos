@@ -100,7 +100,7 @@ Sigue I.23: «Capítulo 23. Lo que no es un acuerdo», **3.251 palabras**, escri
 (decisión 150) con las prácticas P2 y P1 de E-05 y sin sinopsis de hechos. Primer capítulo del
 régimen de la decisión 148: la casa le pregunta al que está sentado por el papel de fuera y él contesta
 cuatro frases que **no se apuntan**, porque el acta apunta acuerdos. Sirve a **M-1** del hilo
-conductor. **Pendiente de revisión del autor.** Dossier en `../APUNTES.md` §0 quinvicies.
+conductor. **Aprobado** el 2026-11-25 (decisión 153). Dossier en `../APUNTES.md` §0 quinvicies.
 
 Sigue I.24: «Capítulo 24. La hoja del que llegue», **3.537 palabras**, escrito el 2026-11-25
 (decisión 154) con las prácticas P2 y P8 de E-05 y sin sinopsis de hechos. Segundo capítulo del régimen
@@ -108,6 +108,13 @@ de la decisión 148 y punto más alto de la Parte I: la casa escribe una hoja de
 llegue —la escribe Zeta del margen, la dicta Alfa— y El Servidor dice **ocho frases** que no cambian ni un
 renglón. Cierra el bloque I.2. **Pendiente de revisión del autor.** Dossier en `../APUNTES.md` §0
 sexvicies.
+
+Sigue I.25: «Capítulo 25. La mesa», **3.241 palabras**, escrito el 2026-11-25 (decisión 158) con las
+prácticas P9 y P4 de E-05 y sin sinopsis de hechos. Primero del bloque I.3 «La comunidad»: el cuadrante
+de noviembre se escribe cuatro días tarde, la casa vota el renglón del taller **cinco a tres** (Alfa no
+vota) y Alfa dibuja la mesa por detrás con once círculos, nueve llenos y dos con un punto. Sirve a
+**M-2** con M-3 de fondo. **Aprobado** el 2026-11-30 (decisión 163). Dossier en `../APUNTES.md` §0
+septvicies.
 
 Desde v18 el texto se comprueba con el kit vendorizado en `../escritura/`:
 
