@@ -8,7 +8,7 @@
 viven en ficheros aparte: están en §0, uno por capítulo, y el índice dice en qué sección está cada uno,
 cuándo se escribió, con qué decisión y qué hilos del bloque quedan ya gastados.
 
-- **Sesión actual:** 2026-11-25 (**v63, abierta**). Reanudada por la orden de §0 («consulta los apuntes
+- **Sesión actual:** 2026-11-25 (**v63, cerrada el 2026-12-01**, decisión 167). Reanudada por la orden de §0 («consulta los apuntes
 de Los archivos y reanuda») y continuada con la orden del autor («Lo pendiente»): **I.23 «Lo que no es
 un acuerdo» aprobado** (decisión 153), con las **3.251 palabras** con que se escribió, y **I.24 «La
 hoja del que llegue» escrito** (decisión 154), decimosexto y último del bloque I.2: **3.537 palabras**
