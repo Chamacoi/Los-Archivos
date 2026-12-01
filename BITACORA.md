@@ -1446,3 +1446,14 @@ su dossier.
   fecha y una línea sin rellenar; Alfa deja de preguntar. **26/126 capítulos, 78.687 palabras.**
 - Fijado también el **año de C-12: 2019** (antes de la plaga), con el anuncio acotado a antes de 2019.
   Próximo paso: **revisión de I.26** y, aprobada, **I.27** con dossier por preparar.
+
+## v63 — cierre (2026-12-01): sesión cerrada con I.26 pendiente de revisión
+
+- **Cerrada por orden del autor** («cerramos la sesión del git, porque me falta leer el I.26»,
+  decisión 167), con **I.26 «Aquí se cortó» pendiente de revisión**. No se hace copia nueva al USB.
+- **Lo que faltaba era el `push`:** los 7 commits de la sesión se empujan tras **mergear 8 commits del
+  remoto** hechos desde la web (`index.html`, `para-agentes.html`, `CODE_OF_CONDUCT.md` y ediciones del
+  `README.md`), sin conflictos. Antes de subir: **26/126, 78.687 palabras, 0 errores y 0 avisos**.
+  Push `16d43b6..551d583`.
+- Próximo arranque: **revisión de I.26** y, aprobada, **dossier de I.27** (tercero del bloque I.3,
+  sin prácticas E-05 disponibles: P3, P4 y P9 gastadas en I.25 e I.26).
