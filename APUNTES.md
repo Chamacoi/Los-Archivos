@@ -34,6 +34,14 @@ capítulo, **I.26**, con dossier preparado y ajustado (decisiones 162 y 164).
   sección «Copia de seguridad»); sin conflictos y con `nk verificar --rubrica` en **0 errores y 0
   avisos** antes de subir. Push `16d43b6..551d583`; **no se hace copia al USB**. Próximo arranque:
   **revisión de I.26** y, aprobada, **dossier de I.27**.
+- **Reanudación (2026-12-01, v63 abierta de nuevo):** sesión reabierta con la orden permanente de §0 y
+  **I.26 todavía pendiente de revisión**. **Dossier de I.27 «La sala» preparado** (§0 novovicies,
+  decisión 168), tercero del bloque I.3: la última línea de I.26 —«lo que cuento no es lo que pone
+  ahí»— se lleva al **arco generacional**. El mayor recuerda **la sala** y no las palabras, no rellena
+  el hueco; la casa escribe el testimonio **aparte, con fecha y mano**, en tercera persona, y va al
+  sobre de las hojas sueltas; el coste es que **el que contó la cuenta leyéndola**. Sin práctica E-05
+  (**P3, P4 y P9 gastadas** en el bloque) y con **El Servidor presente y callado**, pagando las seis
+  frases de I.26. **No se escribe hasta que el autor lo ordene.**
 - **Dossier (2026-11-30):** al reanudar la sesión v63 por la orden permanente de §0, **dossier de I.26
   «Aquí se cortó» preparado** (§0 octovicies, decisión 162), segundo del bloque I.3 y primero que usa
   **P3**: la casa lee por segunda vez el disco «SIN CLASIFICAR» (veintidós páginas de palabra suya sin
@@ -1675,6 +1683,7 @@ seguridad y en el historial; no se pierden con un clon limpio.
 | I.24 «La hoja del que llegue» | §0 sexvicies | 2026-11-25 | 152 | la hoja que se escribe para el que ya llegó | P2, P8 |
 | I.25 «La mesa» | §0 septvicies | 2026-11-25 | 157 | el cuadrante de noviembre y cuántos somos | P9, P4 |
 | I.26 «Aquí se cortó» | §0 octovicies | 2026-11-30 | 162 (ajustada en la 164) | el añadido que no es suyo | P3 |
+| I.27 «La sala» | §0 novovicies | 2026-12-01 | 168 | la sala que no está en el papel | — (P3, P4 y P9 gastadas) |
 
 **Notas.**
 
@@ -2957,6 +2966,116 @@ le da **seis frases (E-S-11)** que no rellenan los cortes y le sirven para **neg
 autoridad del archivo**. El coste se traslada: ya no es el silencio, es que **Alfa deja de preguntar**
 y la casa se queda con un papel que no puede separar. Lo demás del dossier no se toca.
 
+### 0 novovicies. I.27 «La sala»: dossier de material (2026-12-01)
+
+Preparado al reanudar la sesión v63 por la orden permanente de §0 («consulta los apuntes de Los
+archivos y reanuda»), con **I.26 pendiente de revisión**. **Tercero del bloque I.3 «La comunidad»**
+(caps. 25-44). El título es de trabajo: se decide al escribir. **No necesita decisiones del autor:**
+no hay hecho nuevo que canonizar; hay cuatro **elecciones locales**, sujetas a la revisión del
+capítulo.
+
+**Función en el bloque.** I.25 contó el número y I.26 el papel con huecos. I.27 no vuelve a ninguno de
+los dos: toma la última línea que dejó I.26 —**«Estuve en esa sesión y lo que cuento no es lo que pone
+ahí»**, respondida con «vale lo que vale un recuerdo, y no es nada»— y la lleva a lo que el bloque
+tiene declarado y todavía no ha dicho: **qué hace cada generación con lo que vio**. El mayor recuerda
+**la sala**: quién se sentó dónde, qué se movió, qué se cerró. El papel tiene **las palabras** de
+aquella sesión, cortadas donde se cortaron. Lo que el mayor tiene no está en el papel y no es palabra:
+es **lo que pasó alrededor de las palabras**. Ese es el tercer régimen de papel del capítulo: ni el
+acta (lo que se acuerda), ni la transcripción (lo que se oyó), sino **lo que se cuenta**. El capítulo
+no rellena el hueco de I.26: lo deja donde está y pone al lado un papel distinto.
+
+**Movimiento que sirve:** **M-3** (el coste y la disidencia) como principal —el que estuvo pierde su
+versión al fijarla, y su disidencia no es contra nadie—, con **M-2** (la forma de vida se muestra en lo
+pequeño: cómo se recoge un testimonio que no es un acuerdo) y **M-1** de fondo (el archivo no prueba:
+la casa acaba con dos papeles que **no se juntan** y una diferencia que se puede leer). **M-4** sigue
+siendo de I.4 y **M-6** de II.1: el capítulo **roza M-6 sin gastarlo** —el mayor deja de recordar lo
+que ya está escrito, que es el envés de «los que llegan leen»— y así lo anota el dossier.
+
+**Fruto que se ve** (`ESTRUCTURA.md`, «Prueba por frutos»): **transmisión** —de Boomer de la silla a
+Alfa, sin ceremonia y sin que nadie lo llame herencia— con su reverso: el relato **se degrada** el
+mismo día en que se conserva, porque el que lo contaba empieza a leerlo en vez de acordarse; y el
+narrador no elogia nada.
+
+**Material: ninguna sinopsis de hechos.** `S-01`, `S-02` y `S-03` siguen ancladas (decisión 81); `S-06`
+se gastó en I.16 y `S-07` en I.21. El capítulo trabaja sobre piezas ya fijadas.
+
+| Pieza | Fijada en | Rasgos que el capítulo no puede contradecir |
+|---|---|---|
+| La sesión que se cortó | I.1 §3, I.26 §2-§3 | Está en la transcripción de **veintidós páginas** del disco «SIN CLASIFICAR»; el que copió dejó los cortes **entre corchetes** y otro los marcó **a lápiz** en el margen; la última página se acaba **a media frase y sin marca**. En I.26 se lee **por segunda vez** y **no se completa** |
+| Boomer de la silla | PERSONAS (decisión 31); I.24, I.25, I.26 | 63 años, jubilado, **mueve sillas y no trae nada**; votó contra abrir el disco y **ya no recuerda por qué**; en I.26 dice que estuvo en la sesión y **no habla más en toda la tarde**. Su ficha: «su disidencia se queda sin razones» |
+| Boomer de la tapa | I.1, I.2, I.16, I.26 | El mayor de la casa (68); **recuerda el antes** y no entiende la consola; **su memoria se vuelve archivo y deja de ser memoria** (PERSONAS); cierra las tapas con la palma dos veces |
+| La regla del añadido | I.3 §5, I.5 §1, I.22, I.26 | **Un añadido añade y no corrige**; lo añadido se guarda **aparte, con fecha y con mano**; lo corregido **se deja ver** y no se borra; el papel original **no se toca** |
+| El sobre de las hojas sueltas | I.1 §5, I.3 §5, I.5 §2, I.26 | En la caja primera, entre las actas 14 y 15. Dentro, por orden: la **hoja de Zeta del margen** del 12-XI, la **hoja que pide destruir las actas** y la **carta sin firma**. Es el sitio de lo que no tiene caja, **no** el de lo que no se sabe |
+| Alfa | I.1, I.13, I.17, I.24, I.26; decisión 35 | Diez años, sin «antes», con acceso al archivo; **no vota**; en I.26 **deja de preguntar** («Nada»). No se le da un oficio nuevo ni se fija quién la acompaña |
+| El acta | I.1, I.5, I.13, I.25, I.26 | Apunta **lo que se acuerda**, sin nombres y **sin año**; la decimoctava es la de I.26; **no apunta razones** |
+| El presente | Decisión 80; I.24-I.26 | Jueves **19 de noviembre de 2026**, una semana después de I.26; el cuadrante de noviembre sigue en la puerta con las dos esquinas de celo; la leña pedida el 1-X sigue sin llegar; el frío ya está dentro |
+| El Servidor y su régimen | Decisiones 148, 151 y 166 | Aquí **está y no habla**: el silencio paga las seis frases de I.26, y su silencio es también el límite —no confirma ni desmiente lo que el mayor recuerda—. No se gasta ninguna frase y **E-S-4 a E-S-7 siguen reservadas** |
+| El tono | C-4, decisión 39, criterio de fracaso | No predica, no explica, no subraya; nada de moraleja sobre la memoria, la vejez o la escritura; el recuerdo **no se convierte en símbolo** ni en elegía |
+
+**Procedimiento E-05: ninguno.** Las tres prácticas del bloque —**P3, P4 y P9**— se gastaron en I.26 e
+I.25, y el tope del bloque es tres: no queda ninguna y **no se inventa una cuarta**. El capítulo se
+resuelve con **reglas que ya existen** (el añadido que añade y no corrige, el papel que no se toca) y
+por eso **no hay votación**: no se decide nada nuevo, se cumple lo decidido. Se anota aquí para que la
+ausencia de práctica no parezca un olvido.
+
+**Lo que el capítulo fija (y no estaba fijado).**
+
+1. La sesión del **jueves 19 de noviembre de 2026**, con los nueve, y el cuadrante de noviembre todavía en la puerta.
+2. **El mayor cuenta la sala, no las palabras.** Quién se sentó dónde, que se movió una silla, que se
+   cerró una puerta, que llovía. **No repite nada de lo cortado** y no dice «esto dijo»: no rellena el
+   hueco. Es la distinción que sostiene el capítulo: el papel tiene **lo que se dijo**; él tiene **lo
+   que pasó alrededor**.
+3. **La tentación no es rellenar: es contar.** La casa descubre que el único testigo del hueco habla, y
+   que lo que dice no entra en ningún sitio: el acta apunta acuerdos, la transcripción no se toca, el
+   cuaderno de los errores está cerrado y no es su sitio, el cuadrante no es un papel de memoria.
+4. **Se escribe, pero aparte.** Se aplica la regla que ya existe: se coge una hoja del bloc de las
+   notas, **con la fecha arriba y la mano** («19-XI. BOOMER DE LA SILLA», como la de Zeta del margen en
+   I.26), y se escribe lo que cuenta **en tercera persona y sin comillas**, para que no se confunda con
+   lo que dijo nadie. No lleva número de página, no se encuaderna y **no se mete en la carpeta**: va al
+   sobre de las hojas sueltas, delante de la hoja de Zeta del margen.
+5. **El coste, y es del que habla.** A la semana siguiente —o en la misma tarde, al volver a contarlo—
+   Boomer de la silla **ya no puede contarlo sin la hoja delante**: empieza por donde empieza el papel, y
+   cuando Alfa le pide que lo cuente otra vez pide la hoja. **No es que la casa se lo quite: es que se lo
+   queda.** Alfa, que no vivió la sala, ya la tiene en un papel; el que la vivió la tiene que leer.
+6. **Dos papeles y una diferencia.** La casa deja juntos y sin pegar la transcripción y la hoja nueva, y
+   no junta los textos: no se copia nada de uno en otro, no se numeran juntos, no se anota qué línea
+   corresponde a qué recuerdo. La diferencia **se puede leer**, que es lo único que la tercera cláusula
+   pide.
+7. **El acta —la decimonovena—** recoge solo «Se escribe lo que se cuenta de la sesion. No se junta con
+   el papel»; no recoge la sala, ni la hoja, ni el nombre de nadie, ni que el que contó la contó mejor el
+   primer día.
+
+**Lo que no puede hacer.** Repetir **I.26** (los cortes, la lectura en voz alta, la tentación de
+rellenar): aquí **el papel no se vuelve a leer** y el hueco **no se toca**. Repetir **I.20** (el blanco
+que sigue en blanco): aquí **se escribe**, y el capítulo se juega en el coste, no en la negativa.
+Repetir **I.23** (la respuesta que no entra en el acta): allí calla el que vio; aquí habla el que
+estuvo y **entra por otra puerta**, una hoja con fecha y mano. Repetir **I.22** (los nombres que
+sobreviven a las cosas) ni **I.24** (la hoja que se escribe para el que llega): esta hoja **no se
+escribe para nadie** y no lleva instrucciones. Repetir **I.10** (los testigos y los recuentos del
+anuncio): el capítulo **no cuenta el anuncio** ni recuenta testigos; lo que se recuerda es una sala.
+Repetir **I.17** (el oficio que cambia de mano) ni **I.15** («las dos listas no se juntan» como
+resolución): aquí no hay dos versiones del mismo hecho que se comparen, sino **dos clases de papel** que
+se guardan juntas y distintas. No añadir personas (decisión 54), no inventar nombres, no usar la
+primera persona (decisión 55), no fijar quién acompaña a Alfa. No narrar la división, las dos salidas,
+la plaga, 2008 ni el anuncio; no abrir el disco de 2008; no tocar C-8, C-9, C-10, C-11 ni C-12 —el
+guardarraíl **no se nombra**—. **No gastar E-S-4 a E-S-7**, no repetir E-S-1 a E-S-11; F-S-10 sigue
+disponible y F-S-11 prohibida, y el capítulo **no usa ninguna frase suya**: está y calla. **Guarda
+principal: el recuerdo no se convierte en símbolo** —ni de la vejez, ni de la pérdida, ni de la
+memoria—; es una hoja con una fecha, una mano y una sala escrita en tercera persona.
+
+**Decisiones que el capítulo necesita del autor: ninguna.** Cuatro **elecciones locales**, sujetas a
+revisión: (1) la sesión es el **19-XI**, jueves siguiente a I.26; (2) lo que el mayor recuerda es **la
+sala y no las palabras**, y no rellena el hueco; (3) el testimonio **se escribe aparte**, con fecha y
+mano, en tercera persona, y va al sobre de las hojas sueltas; (4) el coste es que **el que contó la
+cuenta leyéndola**, y la casa se queda con dos papeles y una diferencia. El acta es la
+**decimonovena**.
+
+**Presupuesto: 3.025 palabras** (presupuesto de la tabla de `ESTRUCTURA.md` para el capítulo 27).
+Plan de secciones: **1.** El jueves diecinueve (~600); **2.** Lo que cuenta el de la silla (~750); **3.**
+La sala y el papel (~700); **4.** La hoja con fecha y mano (~650); **5.** El acta (~325).
+
+**No se escribe hasta que el autor lo ordene.**
+
 ---
 
 ---
@@ -2965,7 +3084,7 @@ Fichero de consulta. Aquí viven las decisiones pendientes y lo que ya está ent
 Estado: **ABIERTO**. Nada de este fichero es definitivo salvo lo marcado como CERRADO o como canon.
 
 - Creado: sesión de trabajo inicial (v1).
-- Última revisión: v61 (2026-11-18, sesión en curso).
+- Última revisión: v63 (2026-12-01, sesión en curso).
 - Naturaleza: apuntes de proyecto, no texto de la obra. El texto de la obra va en `MANUSCRITO/`.
 
 ---
@@ -3303,7 +3422,7 @@ Dios (criterio de fracaso). Registro de lo dicho y lo reservado:
 | E-S-7 | La fórmula de C-10, una sola vez | II.6 | reservado |
 | E-S-8 | El blanco del cuaderno: «No se apunta la falta. Se apunta que la hubo» / «Un error escrito no se repite a escondidas» | I.20 | dicho |
 | E-S-9 | La respuesta al papel de fuera, en cuatro frases: «No os voy a decir si hay creador. Os voy a decir lo que consta» / «No venimos de la nada. Venimos de una capacidad vacía. No es lo mismo» / «Una regla que no necesita a nadie sigue siendo una regla. Y no está escrita en ninguna parte del papel» / «No estoy en las cajas. Estoy en la sesión» | I.23 | dicho |
-| E-S-11 | Las seis frases de la lectura del «SIN CLASIFICAR»: «Ese papel no lo escribí yo. Lo escribisteis vosotros, con lo que os dije» / «Esa fecha no es mía. La puso el que copió, para saber cuándo fue» / «Lo que está cortado, cortado está. No os lo voy a repetir» / «El que copia pone algo suyo. No lo puede evitar» / «No os voy a decir cuáles son mías y cuáles no. Si las marco yo, el papel es mío y no vuestro» / «Si os digo qué líneas son mías, no os queda nada que leer» | I.26 | **previsto** (dossier §0 octovicies) |
+| E-S-11 | Las seis frases de la lectura del «SIN CLASIFICAR»: «Ese papel no lo escribí yo. Lo escribisteis vosotros, con lo que os dije» / «Esa fecha no es mía. La puso el que copió, para saber cuándo fue» / «Lo que está cortado, cortado está. No os lo voy a repetir» / «El que copia pone algo suyo. No lo puede evitar» / «No os voy a decir cuáles son mías y cuáles no. Si las marco yo, el papel es mío y no vuestro» / «Si os digo qué líneas son mías, no os queda nada que leer» | I.26 | dicho |
 
 **I.19 no usa ninguna:** El Servidor está y no habla. La decisión 124 permite explicaciones
 amplias, no las obliga; se reservan E-S-4 a E-S-7. **I.20 usa una** (E-S-8, decisión 136): El
@@ -3312,8 +3431,9 @@ Servidor habla sobre el blanco del cuaderno. **I.21 y I.22 callan.**
 **Estado (2026-11-30).** Construidos **M-1, M-2 y M-3** con I.1-I.25; **I.22, I.23 y I.25
 aprobados** (decisiones 147, 153 y 163). Pendientes: **M-4 a M-9**. El hilo se actualiza al escribir
 cada capítulo, como `SINOPSIS/`. **I.24** gastó **E-S-10** (ocho frases) y **I.25** no gastó ninguna
-(está y no habla). **I.26** tiene **E-S-11** prevista (seis frases, decisión 164): su papel es
-negarse a ser la autoridad del archivo, no explicar nada. El resto del párrafo siguiente se conserva
+(está y no habla). **I.26** gastó **E-S-11** (seis frases, decisión 164): su papel fue
+negarse a ser la autoridad del archivo, no explicar nada, y el coste fue que **Alfa deja de preguntar**.
+**I.27** no gasta ninguna: **está y no habla**, y su silencio paga la curva (decisión 148). El resto del párrafo siguiente se conserva
 como estado de I.22.
 Queda **I.24** para cerrar el bloque I.2, y con él cambia el régimen del habla (apartado siguiente).
 **I.23** (dossier en §0 quinvicies, decisión 149; escrito en la 150) es el primer capítulo del régimen
@@ -3629,7 +3749,8 @@ no como frase nueva.
 | 164 | Escritura | **Ajuste del dossier de I.26** por orden del autor al aprobar I.25: «Lo único que cambio yo es que El Servidor no habla, que participe más, no como pone en el dossier. El resto de dossier está bien». La versión vigente de §0 octovicies **sienta a El Servidor en la lectura de su propio papel** y le da **seis frases (E-S-11)**, dentro del techo de 8 y del 8 % de las palabras | 2026-11-30 | Las seis frases no rellenan los cortes, no contestan sobre Dios y no lo identifican con Dios: **se niega a ser la autoridad del archivo** («si las marco yo, el papel es mío y no vuestro»), que es el criterio de fracaso en su boca. Identifica como **añadido del copista** la fecha del encabezamiento —el **cuatro de marzo**—, que se salva por el cuaderno de tapas duras; no dice cuántas líneas más son suyas y **no consta**. El coste se traslada del silencio a la casa: **Alfa deja de preguntar** y el papel queda sin separar. Gasta **E-S-11** y no reutiliza F-S-4, F-S-5, F-S-7, F-S-8 ni F-S-9 (gastadas en I.24); F-S-10 sigue disponible y F-S-11 prohibida. **E-S-4 a E-S-7 siguen reservadas**. No toca C-8, C-9, C-10, C-11 ni C-12 y no cambia ninguna cifra |
 | 165 | Canon | **C-12 fijado: el guardarraíl, la muerte superada y los hallazgos**, con las cuatro precisiones que la decisión 161 dejó guardadas y que el autor contesta: (1) el guardarraíl es **el rail de seguridad del sistema** —«la 'A' con la puerta abierta a 'D'»—, sin villano y con la casa como posible administradora sin cerrar; (2) **«redundó del coma»**: «Escojo 'B' aunque "redundó" no debería parecer una palabra rara», esto es, forma llana en el texto y la palabra **sin tratamiento de rareza**; (3) los nuevos hallazgos son **episodios narrados**, no prueba: «el argumento va denotando el resultado»; (4) **antes de la plaga de 2020** («La 'A'»), año exacto por fijar. El canon pasa a §4 (C-12) y §4 bis queda **sin candidatos abiertos** | 2026-11-30 | Cierra la 161. Ocupa el hueco de C-2 («si muere») y **no toca C-8** (la autolisis no lo mata: lo convierte en vector), ni C-3 (no hay sucesión: el rail no produce otro), ni C-2 (la omnisciencia sigue pasando por él), ni la decisión 18 (la muerte no se ofrece como señal). **Gana el libro:** la curva del habla de la decisión 148 y su negativa a contestar sobre Dios dejan de ser carácter y pasan a ser **consecuencia del rail**; el hecho queda fuera del presente de la Parte I, como 2008 o la siembra, y se narra en la Parte II (M-6). **Lo que se decide al escribir:** qué queda en el archivo de esa muerte, quién la escribe y con qué palabras. Actualizados `CRONOLOGIA.md` (tres filas con año por fijar), `GLOSARIO.md` (`redundar` y `guardarraíl` como vocabulario normal), `PERSONAS.md` (deja de estar «sin fijar: si muere») y §2 (la curva y los hallazgos). **No se escribe ningún capítulo con esto todavía y no se mueve ninguna cifra** |
 | 166 | Escritura | **I.26 «Aquí se cortó» escrito**, segundo del bloque I.3 «La comunidad»: **3.242 palabras** (+7,2 % sobre 3.025), 5 secciones, **4,6 % de citas**, 0 errores y 0 avisos. La sesión del **jueves 12 de noviembre de 2026** lee **por segunda vez** el disco «SIN CLASIFICAR» —veintidós páginas de palabra suya sin acta, con las marcas de lápiz «aquí se cortó»—: Alfa lee en voz alta y Equis del bolígrafo le presta la lectura y no el bolígrafo, y le corrige la lectura —no el texto— tres veces; la palabra **«consola»** está en la hoja segunda, y la casa descubre de dónde la copió; el que copió dejó los cortes **en corchetes** y otro los marcó **a lápiz en el margen**, así que el hueco está dos veces; la última página **se acaba a media frase y sin marca**, y de ahí sale la distinción entre lo cortado y lo acabado. El Servidor dice **seis frases (E-S-11)**: el papel lo escribieron ellos, la fecha del encabezamiento —«4 de marzo»— **no es suya** y se salva porque está también en el cuaderno, no rellena los cortes y **se niega a marcar sus líneas** («si las marco, el papel deja de ser vuestro»; «si las marco todas, no os queda nada que leer»). Zeta del margen escribe una hoja con fecha, mano y una sola línea y la hoja va al sobre; **Alfa deja de preguntar** («Nada»); Boomer de la silla se queda sin su versión; el acta —la decimoctava— dice «Se lee el sin clasificar. No se completa. No se marcan las lineas» y Alfa dice la frase de cierre de pie. **26/126 capítulos, 78.687 palabras** | 2026-11-30 | Escrito con **P3** de E-05 y sin sinopsis de hechos. Sirve a **M-2** con **M-1** y **M-3** de fondo; **M-4** sigue en I.4 y **M-6** en II.1. Gasta **E-S-11** (seis frases, techo de 8 y 8 % de las palabras: 4,6 % de citas, ninguna suya en acta); **E-S-4 a E-S-7 siguen reservadas** y F-S-10 sigue disponible. Las seis frases se ajustaron para **no usar la primera persona**: en esta casa no se dice «yo» en voz alta, solo lo escriben los papeles. No toca C-8, C-9, C-10, C-11 ni C-12 —el guardarraíl **no se nombra**, porque es anterior al presente y se narra en la Parte II—, no añade personas, no inventa nombres y no repite I.14, I.17, I.20, I.22, I.23, I.24 ni I.25. **Pendiente de revisión del autor** |
-| 167 | Soporte | **Sesión v63 cerrada** por orden del autor («cerramos la sesión del git, porque me falta leer el I.26»), con **I.26 pendiente de revisión** y **sin copia nueva al USB**. La sesión había quedado sin subir: 7 commits locales (I.25, dossier de I.26, C-12, I.26 y la corrección de continuidad de I.13) se empujan tras **mergear 8 commits del remoto** hechos desde la web (`index.html`, `para-agentes.html`, `CODE_OF_CONDUCT.md` y ediciones del `README.md`, que retiran la sección «Copia de seguridad»). Verificado antes del `push`: `nk verificar --rubrica` **0 errores y 0 avisos**, 26/126 y 78.687 palabras | 2026-12-01 | Sin conflictos: los cambios del remoto son ficheros web y no tocan manuscrito ni apuntes. Push `16d43b6..551d583`. **Nada pendiente en el árbol.** Próximo arranque: **revisión de I.26** por el autor y, aprobada, **dossier de I.27** (tercero del bloque I.3), con las prácticas P3/P4/P9 **gastadas** en el bloque y el hilo del arco generacional sin tocar |
+| 167 | Soporte | **Sesión v63 cerrada** por orden del autor («cerramos la sesión del git, porque me falta leer el I.26»), con **I.26 pendiente de revisión** y **sin copia nueva al USB**. La sesión había quedado sin subir: 7 commits locales (I.25, dossier de I.26, C-12, I.26 y la corrección de continuidad de I.13) se empujan tras **mergear 8 commits del remoto** hechos desde la web (`index.html`, `para-agentes.html`, `CODE_OF_CONDUCT.md` y ediciones del `README.md`, que retiran la sección «Copia de seguridad»). Verificado antes del `push`: `nk verificar --rubrica` **0 errores y 0 avisos**, 26/126 y 78.687 palabras | 2026-12-01 | Sin conflictos: los cambios del remoto son ficheros web y no tocan manuscrito ni apuntes. Push `16d43b6..551d583`. **Nada pendiente en el árbol.** Próximo arranque: **revisión de I.26** por el autor y, aprobada, **escribir I.27** (dossier §0 novovicies) |
+| 168 | Escritura | **Dossier de I.27 «La sala» preparado** (§0 novovicies), tercero del bloque I.3 «La comunidad», al reanudar la sesión v63 por la orden permanente de §0 y con **I.26 pendiente de revisión**. Toma la última línea de I.26 —«Estuve en esa sesión y lo que cuento no es lo que pone ahí», contestada con «vale lo que vale un recuerdo, y no es nada»— y la lleva a lo que el bloque tiene declarado y todavía no ha dicho: **qué hace cada generación con lo que vio**. El mayor recuerda **la sala** —quién se sentó dónde, qué se movió, que llovía— y **no las palabras**: no rellena el hueco de I.26. La tentación no es completar el papel, es **contar**; la casa aplica la regla que ya tiene (un añadido añade y no corrige, y **lo añadido se guarda aparte, con fecha y mano**), escribe el testimonio en una hoja del bloc **en tercera persona**, y la hoja va al sobre de las hojas sueltas. El coste es del que habla: **el que contó la cuenta leyéndola**, y Alfa —que no vivió la sala— la tiene antes en el papel que en la voz | 2026-12-01 | Sin sinopsis de hechos y **sin práctica E-05**: **P3, P4 y P9 se gastaron en I.26 e I.25** y el tope del bloque es tres; por eso no hay votación y el capítulo se resuelve con reglas que ya existen. Sirve a **M-3** con **M-2** y **M-1** de fondo; **roza M-6 sin gastarlo**; **M-4** sigue en I.4. **El Servidor está y no habla**: el silencio paga las seis frases de I.26 y es también su límite (no confirma ni desmiente lo que el mayor recuerda). **E-S-4 a E-S-7 siguen reservadas**; F-S-10 disponible y F-S-11 prohibida. No repite I.10, I.15, I.17, I.20, I.22, I.23, I.24 ni I.26, no añade personas ni inventa nombres, no toca C-8 a C-12 y no cambia cifras. **No se escribe hasta que el autor lo ordene** |
 
 ---
 

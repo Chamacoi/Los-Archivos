@@ -1457,3 +1457,17 @@ su dossier.
   Push `16d43b6..551d583`.
 - Próximo arranque: **revisión de I.26** y, aprobada, **dossier de I.27** (tercero del bloque I.3,
   sin prácticas E-05 disponibles: P3, P4 y P9 gastadas en I.25 e I.26).
+
+## v63 — reanudación (2026-12-01): dossier de I.27 «La sala»
+
+- **Sesión reabierta** por la orden permanente de §0 («consulta los apuntes de Los archivos y reanuda»),
+  con **I.26 todavía pendiente de revisión** por el autor.
+- **Dossier de I.27 «La sala» preparado** (§0 novovicies, decisión 168), tercero del bloque I.3: la
+  última línea de I.26 —«Estuve en esa sesión y lo que cuento no es lo que pone ahí»— se lleva al
+  **arco generacional**. El mayor recuerda **la sala** (quién se sentó dónde, qué se movió, que llovía)
+  y **no las palabras**: no rellena el hueco. La casa escribe el testimonio **aparte, con fecha y mano**,
+  en tercera persona, y la hoja va al sobre de las hojas sueltas. El coste es del que habla: **el que
+  contó la cuenta leyéndola**, y Alfa tiene la sala en el papel antes que en la voz.
+- **Sin práctica E-05** (P3, P4 y P9 gastadas en I.25 e I.26; tope de tres en el bloque) y **con El
+  Servidor presente y callado**, que paga las seis frases de I.26. Próximo paso: **revisión de I.26** y,
+  aprobada, **escribir I.27** si el autor lo ordena.
