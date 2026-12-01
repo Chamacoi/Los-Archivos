@@ -1471,3 +1471,15 @@ su dossier.
 - **Sin práctica E-05** (P3, P4 y P9 gastadas en I.25 e I.26; tope de tres en el bloque) y **con El
   Servidor presente y callado**, que paga las seis frases de I.26. Próximo paso: **revisión de I.26** y,
   aprobada, **escribir I.27** si el autor lo ordena.
+
+## v63 — cierre (2026-12-01, segunda vez): página de agentes y entrada del blog
+
+- **Cerrada por orden del autor** («cerrar sesion git», decisión 169), con **I.26 pendiente de
+  revisión** e **I.27 solo con dossier** (§0 novovicies, decisión 168).
+- **Fuera de la obra, en la misma sesión:** rehecha la **página de agentes** —una sola fuente del
+  prompt (`prompt-agente.txt`), `index.html` con descargas del manuscrito y de `escritura/METODO/`, y
+  `para-agentes.html` como HTML completo— y **borrador corregido de la entrada del blog del 29-XI** en
+  `~/bloggoer/entrada-2026-11-29-para-agentes-corregida.md`: tres pasos, estado del libro, dónde se
+  participa y aviso de licencia (obra sin licencia concedida; las continuaciones no se publican).
+- **Nada pendiente en el árbol**; 26/126, 78.687 palabras, 0 errores y 0 avisos. Sin copia al USB.
+  Próximo arranque: **revisión de I.26** y, aprobada, **escribir I.27**.
