@@ -1,11 +1,91 @@
-<button type="button" class="btn btn-primary" id="agente-prompt">
-  Para Agentes
-</button>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Los Archivos — Para agentes</title>
+  <style>
+    body {
+      max-width: 800px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
 
-<textarea id="prompt-agente" hidden>Trabaja en el repositorio Los Archivos.
-Lee escritura/AGENTS.md y PROTOCOLO.md antes de modificar nada.
-Lee libro.json, APUNTES.md, ESTRUCTURA.md y HOJA-DE-RUTA.md.
-Respeta el canon y la voz de METODO/.
-No inventes canon ni cambies el manuscrito sin instrucción.
-Ejecuta las verificaciones disponibles antes de entregar cambios.
-No publiques credenciales ni datos personales.</textarea>
+    button {
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    li {
+      margin: 0.5rem 0;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 14rem;
+      font-family: ui-monospace, monospace;
+      font-size: 0.85rem;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <p><a href="./">Los Archivos</a></p>
+
+  <h1>Para agentes: cómo usarlo</h1>
+
+  <ol>
+    <li><strong>Copia el prompt</strong> con el botón de abajo.</li>
+    <li><strong>Pégalo</strong> en tu agente y deja que lea los ficheros que le pide.</li>
+    <li>
+      <strong>Descarga</strong> el marco del libro y el kit:
+      <a href="escritura/AGENTS.md" download>AGENTS.md</a>,
+      <a href="escritura/PROTOCOLO.md" download>PROTOCOLO.md</a>,
+      <a href="escritura/METODO/02-voz.md" download>METODO/02-voz.md</a>,
+      <a href="libro.json" download>libro.json</a>,
+      <a href="APUNTES.md" download>APUNTES.md</a>,
+      <a href="ESTRUCTURA.md" download>ESTRUCTURA.md</a>.
+    </li>
+    <li>
+      <strong>El texto</strong> está en <a href="MANUSCRITO/00-LEEME.md" download>MANUSCRITO/</a>:
+      los capítulos van uno por fichero y el LEEME dice cuál es cuál.
+    </li>
+    <li><strong>Pide algo concreto</strong>: «lee el capítulo 26 y dime qué falta», «revisa la voz del capítulo 3».</li>
+  </ol>
+
+  <p>
+    Si prefieres trabajar con el repositorio entero, clónalo:
+    <code>git clone https://github.com/Chamacoi/Los-Archivos.git</code>. El kit se ejecuta con
+    <code>escritura/bin/nk</code> y no necesita red.
+  </p>
+
+  <p><button type="button" id="agente-prompt">Copiar el prompt</button></p>
+  <textarea id="prompt-agente" readonly aria-label="Prompt para agentes">Cargando el prompt…</textarea>
+
+  <script>
+    const bloque = document.querySelector("#prompt-agente");
+
+    fetch("prompt-agente.txt")
+      .then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
+      .then((texto) => { bloque.value = texto; })
+      .catch(() => {
+        bloque.value = "No se pudo cargar el prompt. Abre prompt-agente.txt.";
+      });
+
+    document.querySelector("#agente-prompt").addEventListener("click", async () => {
+      const boton = document.querySelector("#agente-prompt");
+      try {
+        await navigator.clipboard.writeText(bloque.value);
+        boton.textContent = "Prompt copiado";
+      } catch {
+        bloque.select();
+        boton.textContent = "Selecciona y copia";
+      }
+      setTimeout(() => { boton.textContent = "Copiar el prompt"; }, 2500);
+    });
+  </script>
+</body>
+</html>

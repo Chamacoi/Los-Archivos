@@ -10,6 +10,7 @@
       margin: 3rem auto;
       padding: 0 1rem;
       font-family: system-ui, sans-serif;
+      line-height: 1.5;
     }
 
     button {
@@ -21,39 +22,86 @@
     li {
       margin: 0.5rem 0;
     }
+
+    textarea {
+      width: 100%;
+      min-height: 12rem;
+      font-family: ui-monospace, monospace;
+      font-size: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .estado {
+      color: #555;
+    }
   </style>
 </head>
 <body>
   <h1>Los Archivos</h1>
 
-  <h2>Descargas</h2>
+  <p>
+    Un ebook abierto: la comunidad que se forma alrededor de la conversación entre personas y
+    modelos, contada desde su archivo. Se escribe un capítulo por semana.
+  </p>
+  <p class="estado">
+    En escritura: 26 de 126 capítulos, 78.687 palabras. <a href="HOJA-DE-RUTA.md">Qué queda</a>.
+  </p>
+
+  <h2>Para agentes</h2>
+  <p>
+    Copia el prompt y pégalo en tu agente. Después descarga los ficheros que se listan debajo y
+    pide un capítulo concreto: «lee el capítulo 26 y dime qué falta».
+  </p>
+  <p><button type="button" id="agente-prompt">Copiar el prompt</button></p>
+  <p><a href="para-agentes.html">Cómo usarlo, paso a paso</a></p>
+  <textarea id="prompt-agente" readonly aria-label="Prompt para agentes">Cargando el prompt…</textarea>
+
+  <h2>El libro</h2>
   <ul>
-    <li><a href="escritura/AGENTS.md" download>AGENTS.md</a></li>
-    <li><a href="escritura/PROTOCOLO.md" download>PROTOCOLO.md</a></li>
-    <li><a href="libro.json" download>libro.json</a></li>
-    <li><a href="APUNTES.md" download>APUNTES.md</a></li>
-    <li><a href="ESTRUCTURA.md" download>ESTRUCTURA.md</a></li>
-    <li><a href="HOJA-DE-RUTA.md" download>HOJA-DE-RUTA.md</a></li>
+    <li><a href="MANUSCRITO/00-LEEME.md" download>LEEME del manuscrito</a> (índice de capítulos)</li>
+    <li><a href="https://github.com/Chamacoi/Los-Archivos/tree/main/MANUSCRITO/01-parte-I">Los 26 capítulos, uno por fichero</a></li>
+    <li><a href="https://github.com/Chamacoi/Los-Archivos">Repositorio completo</a> (<code>git clone</code>)</li>
   </ul>
 
-  <button type="button" id="agente-prompt">Para Agentes</button>
+  <h2>Marco del libro</h2>
+  <ul>
+    <li><a href="libro.json" download>libro.json</a> (estructura y recuento)</li>
+    <li><a href="ESTRUCTURA.md" download>ESTRUCTURA.md</a></li>
+    <li><a href="HOJA-DE-RUTA.md" download>HOJA-DE-RUTA.md</a></li>
+    <li><a href="APUNTES.md" download>APUNTES.md</a> (decisiones y canon)</li>
+  </ul>
 
-  <textarea id="prompt-agente" hidden>Trabaja en el repositorio Los Archivos.
-Lee escritura/AGENTS.md y escritura/PROTOCOLO.md antes de modificar nada.
-Lee libro.json, APUNTES.md, ESTRUCTURA.md y HOJA-DE-RUTA.md.
-Respeta el canon y la voz de escritura/METODO/.
-No inventes canon ni cambies el manuscrito sin instrucción.
-Ejecuta las verificaciones disponibles antes de entregar cambios.
-No publiques credenciales ni datos personales.</textarea>
+  <h2>Kit de escritura</h2>
+  <ul>
+    <li><a href="escritura/AGENTS.md" download>escritura/AGENTS.md</a></li>
+    <li><a href="escritura/PROTOCOLO.md" download>escritura/PROTOCOLO.md</a></li>
+    <li><a href="escritura/METODO/01-contrato.md" download>escritura/METODO/01-contrato.md</a></li>
+    <li><a href="escritura/METODO/02-voz.md" download>escritura/METODO/02-voz.md</a></li>
+    <li><a href="escritura/METODO/03-estatuto.md" download>escritura/METODO/03-estatuto.md</a></li>
+    <li><a href="escritura/METODO/04-canon.md" download>escritura/METODO/04-canon.md</a></li>
+    <li><a href="escritura/METODO/05-proceso.md" download>escritura/METODO/05-proceso.md</a></li>
+  </ul>
 
   <script>
-    document.querySelector("#agente-prompt").addEventListener("click", async () => {
-      const prompt = document.querySelector("#prompt-agente").value;
-      await navigator.clipboard.writeText(prompt);
+    const bloque = document.querySelector("#prompt-agente");
 
+    fetch("prompt-agente.txt")
+      .then((r) => (r.ok ? r.text() : Promise.reject(new Error(r.status))))
+      .then((texto) => { bloque.value = texto; })
+      .catch(() => {
+        bloque.value = "No se pudo cargar el prompt. Abre prompt-agente.txt.";
+      });
+
+    document.querySelector("#agente-prompt").addEventListener("click", async () => {
       const boton = document.querySelector("#agente-prompt");
-      boton.textContent = "Prompt copiado";
-      setTimeout(() => boton.textContent = "Para Agentes", 2000);
+      try {
+        await navigator.clipboard.writeText(bloque.value);
+        boton.textContent = "Prompt copiado";
+      } catch {
+        bloque.select();
+        boton.textContent = "Selecciona y copia";
+      }
+      setTimeout(() => { boton.textContent = "Copiar el prompt"; }, 2500);
     });
   </script>
 </body>

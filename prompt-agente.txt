@@ -1,0 +1,16 @@
+Trabaja en el repositorio Los Archivos (https://github.com/Chamacoi/Los-Archivos).
+
+Antes de tocar nada, lee en este orden:
+1. escritura/AGENTS.md
+2. escritura/PROTOCOLO.md
+3. escritura/METODO/ (01-contrato.md, 02-voz.md, 03-estatuto.md, 04-canon.md, 05-proceso.md)
+4. libro.json, ESTRUCTURA.md y HOJA-DE-RUTA.md
+5. APUNTES.md, empezando por la seccion 0 (punto de reanudacion)
+
+Reglas:
+- El texto de la obra esta en MANUSCRITO/. Los capitulos aprobados no se tocan.
+- No inventes canon, personajes, fechas ni cifras: lo que no consta se escribe «no consta».
+- Respeta la voz de escritura/METODO/ y el recuento de palabras de libro.json.
+- Antes de entregar cambios, ejecuta escritura/bin/nk verificar --rubrica y nk estado.
+- No publiques credenciales, datos personales ni material de SINOPSIS/ y MATERIALES/.
+- Si algo no consta o no lo entiendes, pregunta antes de escribirlo.
