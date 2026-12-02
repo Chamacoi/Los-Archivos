@@ -1504,3 +1504,17 @@ su dossier.
   papel». Sirve a **M-3** con M-2 y M-1 de fondo, roza M-6 sin gastarlo y **no usa práctica E-05** (las
   tres del bloque están gastadas). **27/126 capítulos, 81.931 palabras.**
 - **Pendiente:** revisión de I.27 por el autor y, aprobada, **dossier de I.28** (cuarto del bloque I.3).
+
+## v64 — cierre (2026-12-02): copia de la v65 y sesión cerrada
+
+- **Cerrada por orden del autor** («haz la copia nueva y finaliza la sesión del git», decisión 172), con
+  **I.27 «La sala» pendiente de revisión** y **nada pendiente en el árbol**.
+- **Copia de seguridad de la v65 en el USB:** `bundle/los-archivos-2026-12-02-v65.bundle` (`HEAD` =
+  `f405424`, **188 commits**, verificado y clonado de prueba: 27/126, 81.931 palabras, 0 errores y 0
+  avisos), `materiales/` con los materiales (30 ficheros), el `SINOPSIS/` en tar aparte (8 ficheros) y
+  el `AGENTS.md` ya actualizado a 27/126 y 81.931 palabras; `hashes/` con el `SHA-256` de los cuatro en
+  rutas relativas al USB (`sha256sum -c` comprobado). Clon `/mnt/usb/los-archivos-repo` en `f405424`.
+- En la misma sesión se había hecho la **copia de la v64** (`ad6fc50`) antes de escribir I.27, de modo
+  que el medio tiene el estado de I.26 aprobado y el de I.27 escrito.
+- Próximo arranque: **revisión de I.27** y, aprobada, **dossier de I.28** (cuarto del bloque I.3), sin
+  prácticas E-05 disponibles en el bloque.
