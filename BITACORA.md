@@ -1483,3 +1483,24 @@ su dossier.
   participa y aviso de licencia (obra sin licencia concedida; las continuaciones no se publican).
 - **Nada pendiente en el árbol**; 26/126, 78.687 palabras, 0 errores y 0 avisos. Sin copia al USB.
   Próximo arranque: **revisión de I.26** y, aprobada, **escribir I.27**.
+
+## v64 — 2026-12-02: aprobación de I.26, copia al USB e I.27 «La sala»
+
+- **I.26 «Aquí se cortó» aprobado** por el autor («la revisión de I.26 esta hecha», decisión 170) con
+  las **3.242 palabras** con que se escribió: segunda pieza del bloque I.3. **26/126, 78.687 palabras.**
+- **Copia de seguridad de la v64 en el USB** antes de escribir, con el medio ya ordenado por tipo:
+  `bundle/los-archivos-2026-12-02-v64.bundle` (`HEAD` = `ad6fc50`, **187 commits**, verificado y
+  clonado de prueba: 26/126, 78.687 palabras, 0 errores y 0 avisos), `materiales/` con los materiales
+  (30 ficheros), el `SINOPSIS/` en tar aparte (8 ficheros) y el `AGENTS.md`, y `hashes/` con el
+  `SHA-256` de los cuatro en rutas relativas al USB (`sha256sum -c` comprobado).
+- **I.27 «La sala» escrito** (decisión 171), tercero del bloque I.3: **3.244 palabras** (+7,2 %),
+  5 secciones, **6,4 % de citas**, 0 errores y 0 avisos. El jueves **19 de noviembre** la caja que toca
+  es la tercera —sin etiqueta, con la cruz de cinta— y dentro están las listas de la plaga con los
+  nombres cortados con tijera, que no se sacan. Boomer de la silla cuenta **la sala y no las palabras**;
+  la casa no rellena el hueco de I.26 y escribe el testimonio **aparte**, con fecha y mano, en tercera
+  persona; la hoja va al sobre de las hojas sueltas, delante de la de Zeta del margen. El coste es del
+  que habla: cuando Alfa le pide que lo cuente otra vez, **pide la hoja y la lee**. El Servidor está y
+  no habla. Acta —la decimonovena—: «Se escribe lo que se cuenta de la sesion. No se junta con el
+  papel». Sirve a **M-3** con M-2 y M-1 de fondo, roza M-6 sin gastarlo y **no usa práctica E-05** (las
+  tres del bloque están gastadas). **27/126 capítulos, 81.931 palabras.**
+- **Pendiente:** revisión de I.27 por el autor y, aprobada, **dossier de I.28** (cuarto del bloque I.3).

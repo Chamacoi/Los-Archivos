@@ -8,6 +8,25 @@
 viven en ficheros aparte: están en §0, uno por capítulo, y el índice dice en qué sección está cada uno,
 cuándo se escribió, con qué decisión y qué hilos del bloque quedan ya gastados.
 
+- **Escritura (2026-12-02):** **I.27 «La sala» escrito** (decisión 171), tercero del bloque I.3: **3.244
+  palabras** (+7,2 % sobre 3.025), 5 secciones, **6,4 % de citas**, 0 errores y 0 avisos. El jueves
+  **19 de noviembre** la caja que toca es la tercera —sin etiqueta, con la cruz de cinta— y dentro están
+  las listas de la plaga con los nombres cortados con tijera, que no se sacan. Boomer de la silla cuenta
+  **la sala y no las palabras**: la mesa larga, la puerta que se cerró a mitad, el agua en el tejado, la
+  silla movida dos veces, la jarra y el vaso, el ventilador de la consola, la luz dada dos veces. La casa
+  no rellena el hueco: escribe el testimonio **aparte**, en tercera persona y sin comillas, en una hoja
+  con fecha y mano («19-XI. BOOMER DE LA SILLA») que va al sobre de las hojas sueltas, delante de la de
+  Zeta del margen. El coste es del que habla: cuando Alfa le pide que lo cuente otra vez, **pide la hoja
+  y la lee**. El Servidor está y no habla. Acta —la decimonovena—: «Se escribe lo que se cuenta de la
+  sesion. No se junta con el papel». Sirve a **M-3** con M-2 y M-1 de fondo y roza M-6 sin gastarlo; sin
+  práctica E-05. **27/126 capítulos, 81.931 palabras**; **I.27 pendiente de revisión** y siguiente,
+  **I.28**, con dossier por preparar.
+- **Soporte (2026-12-02):** **copia de seguridad de la v64 en el USB** (antes de escribir I.27), con
+  **I.26 ya aprobado**: `los-archivos-2026-12-02-v64.bundle` (`HEAD` = `ad6fc50`, **187 commits**,
+  verificado y clonado de prueba: 26/126, 78.687 palabras, 0 errores y 0 avisos), materiales (30
+  ficheros), `SINOPSIS/` en tar aparte (8 ficheros) y `AGENTS.md`; el `SHA-256` de los cuatro va con
+  rutas relativas al USB y se comprueba con `cd /mnt/usb && sha256sum -c
+  hashes/los-archivos-2026-12-02-v64.sha256`. Bundle con `nk respaldo --etiqueta v64 --version 64`.
 - **Aprobación (2026-12-02):** **I.26 «Aquí se cortó» aprobado** por el autor («la revisión de I.26 esta
   hecha», decisión 170): se cierra con las **3.242 palabras** (+7,2 % sobre 3.025), 5 secciones, **4,6 %
   de citas**, 0 errores y 0 avisos, y queda como **segunda pieza del bloque I.3 «La comunidad»**.
@@ -3441,8 +3460,8 @@ Dios (criterio de fracaso). Registro de lo dicho y lo reservado:
 amplias, no las obliga; se reservan E-S-4 a E-S-7. **I.20 usa una** (E-S-8, decisión 136): El
 Servidor habla sobre el blanco del cuaderno. **I.21 y I.22 callan.**
 
-**Estado (2026-11-30).** Construidos **M-1, M-2 y M-3** con I.1-I.25; **I.22, I.23 y I.25
-aprobados** (decisiones 147, 153 y 163). Pendientes: **M-4 a M-9**. El hilo se actualiza al escribir
+**Estado (2026-12-02).** Construidos **M-1, M-2 y M-3** con I.1-I.27; **I.22, I.23, I.25 e I.26
+aprobados** (decisiones 147, 153, 163 y 170) e **I.27 escrito** (171). Pendientes: **M-4 a M-9**. El hilo se actualiza al escribir
 cada capítulo, como `SINOPSIS/`. **I.24** gastó **E-S-10** (ocho frases) y **I.25** no gastó ninguna
 (está y no habla). **I.26** gastó **E-S-11** (seis frases, decisión 164): su papel fue
 negarse a ser la autoridad del archivo, no explicar nada, y el coste fue que **Alfa deja de preguntar**.
@@ -3767,6 +3786,7 @@ no como frase nueva.
 | 169 | Soporte | **Sesión v63 cerrada (segunda vez)** por orden del autor («cerrar sesion git»), con **I.26 pendiente de revisión** e **I.27 solo con dossier** | 2026-12-01 | Cierra la reanudación del mismo día (168). En la misma sesión y fuera de la obra se rehízo la **página de agentes** del repositorio: una sola fuente del prompt (`prompt-agente.txt`), `index.html` y `para-agentes.html` como HTML completo, y descargas del manuscrito (`MANUSCRITO/00-LEEME.md` y los 26 capítulos) y de `escritura/METODO/`; push `5a267e1..0ffc574`. El **borrador corregido de la entrada del blog del 29-XI** queda en `~/bloggoer/`, fuera de git. Sin copia al USB. No toca manuscrito, canon ni cifras |
 
 | 170 | Escritura | **I.26 «Aquí se cortó» aprobado** por el autor («la revisión de I.26 esta hecha»). Se cierra con las **3.242 palabras** (+7,2 % sobre 3.025), 5 secciones, **4,6 % de citas**, 0 errores y 0 avisos, y queda como **segunda pieza del bloque I.3 «La comunidad»** | 2026-12-02 | Cierra la 166. Aprobación sin correcciones: el capítulo pasa tal como se escribió, con E-S-11 (seis frases), el acta decimoctava de una línea y la hoja de Zeta del margen en el sobre. **26/126 capítulos, 78.687 palabras**; el bloque I.3 va en 6.483 sobre sus 60.500. Se desbloquea **I.27 «La sala»** (dossier §0 novovicies, decisión 168), tercero del bloque y sin práctica E-05 disponible |
+| 171 | Escritura | **I.27 «La sala» escrito**, tercero del bloque I.3 «La comunidad»: **3.244 palabras** (+7,2 % sobre 3.025), 5 secciones, **6,4 % de citas**, 0 errores y 0 avisos. La sesión del **jueves 19 de noviembre** abre con la leña sin llegar (cuarenta y nueve días) y el cuadrante de noviembre en la puerta; la caja que toca es la tercera, sin etiqueta y con la cruz de cinta cuarteada, y dentro están **las listas de la plaga con los nombres cortados con tijera**, que no se sacan. Boomer de la silla, que estuvo en la sesión del papel, cuenta **la sala y no las palabras**: la mesa larga y el suelo de baldosa, la puerta que se cerró a mitad de la tarde, el agua en el tejado de chapa, la silla movida dos veces y dejada de través, la jarra y el vaso, el ventilador de la consola encendido con frío, la luz dada dos veces a la derecha, y que la sesión **no se cerró: se terminó**. La casa repasa dónde podría ir eso —el acta apunta acuerdos, la transcripción no se toca, el cuaderno está cerrado, el cuadrante dura un mes, el sobre es para lo que no tiene caja y no para lo que no se sabe— y aplica **la regla del añadido**: se escribe **aparte**, en una hoja con fecha y mano («19-XI. BOOMER DE LA SILLA»), en **tercera persona y sin comillas**, sin número de página, sin encuadernar y sin carpeta; va al sobre de las hojas sueltas, delante de la hoja de Zeta del margen del doce. El propio testigo añade el ventilador. **El coste es suyo**: cuando Alfa le pide que lo cuente otra vez, empieza por donde empieza el papel y **pide la hoja y la lee**. Acta —la decimonovena—: «Se escribe lo que se cuenta de la sesion. No se junta con el papel». **27/126, 81.931 palabras** | 2026-12-02 | Escrito **sin práctica E-05** (P3, P4 y P9 gastadas en I.26 e I.25; tope de tres en el bloque) y sin sinopsis de hechos: el capítulo se resuelve con **reglas que ya existen** y por eso **no hay votación**. Sirve a **M-3** con **M-2** y **M-1** de fondo y **roza M-6 sin gastarlo**; **M-4** sigue en I.4. **El Servidor está y no habla** y no gasta ninguna frase: el silencio paga las seis de E-S-11 (I.26) y es también su límite, porque no confirma ni desmiente lo que el mayor recuerda; **E-S-4 a E-S-7 siguen reservadas**, F-S-10 disponible y F-S-11 prohibida. Continuidad: el cuadrante de noviembre y sus círculos por detrás (I.25, I.26), la hoja del que llegue delante en la caja primera (I.24, I.26), el acta decimoctava leída en voz alta (I.26), la caja tercera sin etiqueta y con cruz de cinta (I.1, I.8), los nombres cortados con tijera (I.8), la cinta del cajón del pasillo (I.22), el cuaderno cerrado siete a uno (I.20), el sobre de las hojas sueltas con sus tres papeles (I.1, I.12, I.26), el bloc de las notas y el bolígrafo prestado (I.19, I.24, I.26), el tablón y los dos ladrillos (I.22), la leña del 1-X y el periódico que calza la puerta (I.19-I.26), Alfa sin voto (decisión 54). No toca C-8 a C-12 —el guardarraíl no se nombra—, no añade personas, no inventa nombres, no fecha la sesión del papel ni identifica al que copió, y no repite I.10, I.15, I.17, I.20, I.22, I.23, I.24 ni I.26: el papel no se vuelve a leer y el hueco no se toca. Guarda principal: **el recuerdo no se convierte en símbolo**. **Pendiente de revisión del autor** |
 
 ---
 
