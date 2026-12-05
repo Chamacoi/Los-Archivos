@@ -1518,3 +1518,22 @@ su dossier.
   que el medio tiene el estado de I.26 aprobado y el de I.27 escrito.
 - Próximo arranque: **revisión de I.27** y, aprobada, **dossier de I.28** (cuarto del bloque I.3), sin
   prácticas E-05 disponibles en el bloque.
+
+## v65 — 2026-12-03: I.27 aprobado, regla del habla, guarda de lectura e I.28 escrito
+
+- **I.27 «La sala» aprobado** por el autor («ya he leído I.27, está bien», decisión 173) con las
+  **3.244 palabras** con que se escribió: tercera pieza del bloque I.3. **27/126, 81.931 palabras.**
+- **Regla nueva (174):** «El Servidor habla en todos los capítulos a partir de ahora, intentaremos no
+  hacer excepciones con esta regla»: mínimo una frase y el techo de siempre (8 frases y 8 %), con las
+  guardas de la 148 intactas. **I.25 e I.27 quedan como los dos últimos capítulos mudos.** Dossier de
+  **I.28 «Quién lo dijo»** preparado (§0 tricies, 175) y **I.28 escrito** (177): **3.109 palabras**
+  (+2,8 %), 5 secciones, **3,6 % de citas**, 0 errores y 0 avisos. Jueves **26-XI**: él anuncia que
+  hablará todas las semanas y no hay dónde apuntarlo; el rollo de la torre mezcla sus frases con los
+  avisos sin nombre y lo de la casa no está en ninguna parte; Boomer de la tapa repite un aviso como
+  frase suya y la casa nombra **la falta** («repetir sin el papel delante»); Milenial de la copia pone
+  tres letras bajo cada renglón del cuaderno azul. Acta vigésima; **E-S-12 (cinco frases)**.
+  **28/126, 85.040 palabras**; bloque I.3 en 12.836 sobre 60.500.
+- **Guarda de lectura (176 y 178), corregida dos veces por el autor:** el transhumanismo científico
+  **no** es el fracaso de la demostración sino **la vía del éxito** (la 156, el argumento del token),
+  y se anota **como guarda de lectura**, «que es lo que protege el capítulo». Sin tesis nueva y sin
+  tocar I.28. **Pendiente:** revisión de I.28 y, aprobada, dossier de I.29. Sin copia al USB.
