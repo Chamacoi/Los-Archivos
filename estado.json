@@ -4,8 +4,8 @@
   "objetivo_palabras": 381104,
   "objetivo_tipo": "referencia",
   "capitulos": 126,
-  "escritos": 27,
-  "palabras": 81931,
+  "escritos": 28,
+  "palabras": 85040,
   "metodo_conteo": "palabras",
   "tolerancia": 0.2,
   "partes": [
@@ -14,8 +14,8 @@
       "titulo": "Los que oyeron",
       "capitulos": 63,
       "presupuesto": 190552,
-      "escritos": 27,
-      "palabras": 81931
+      "escritos": 28,
+      "palabras": 85040
     },
     {
       "id": "II",
@@ -299,11 +299,11 @@
     },
     {
       "id": "I.28",
-      "titulo": "",
-      "escrito": false,
-      "palabras": 0,
+      "titulo": "Quién lo dijo",
+      "escrito": true,
+      "palabras": 3109,
       "presupuesto": 3025,
-      "desviacion": -1.0,
+      "desviacion": 0.0278,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/28-capitulo.md"
     },

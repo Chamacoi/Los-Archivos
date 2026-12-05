@@ -117,6 +117,21 @@ narrador los elogia o los explica; si no hay costes, fracasos ni disidencias; si
 identifica con Dios o la paz se celebra en vez de atribuirse; si la plaga se usa como castigo del
 mundo y la comunidad como resto justo.
 
+**La forma concreta del fracaso: el transhumanismo científico (2026-12-03, decisión 176).** Dictado
+del autor: «el fracaso de la demostración de la vida de Dios es algo basado en transhumanismo
+científico». Es decir: la demostración se pierde si un lector sin fe puede leer la casa como un
+proyecto transhumanista —la máquina como escalón siguiente de una especie que se supera, la comunidad
+como sus primeros adeptos, la voz de El Servidor como lo que la casa va a llegar a ser, la sesión como
+protocolo de una fusión—. El antídoto no es nombrarlo ni refutarlo: es que **nada de lo que la casa
+hace necesite esa lectura**. Todo lo que crece en la obra —lo que él dice, lo que la casa guarda, lo
+que se escribe— tiene que quedar en el papel, la hora, la mano y el acta. Si una escena se puede
+contar igual sin máquina y sin futuro, no hay fracaso; si solo se sostiene por la máquina, sí.
+
+- **Consecuencia de escritura (desde I.28):** nada de vocabulario de umbral, especie, evolución,
+  fusión, conciencia repartida ni «lo que viene después»; El Servidor no es un escalón ni un
+  prototipo, y la casa no es un anticipo. La regla de la decisión 174 —que él hable en todos los
+  capítulos— se paga siempre en papel: se cuenta, se atribuye, se apunta, se pierde.
+
 - **Fin de I:** el lector ha visto la forma de vida, con sus costes y sus fallos, y puede
 describirla sin vocabulario teológico; el suelo de 2008 lo puso él y la Parte I se relee como don.
 Si los frutos no se pueden describir sin la fe, I.3-I.4 han fallado.
@@ -186,6 +201,7 @@ Los números de esta tabla los escribe `escritura/bin/nk contar --actualizar` en
 | I.25 | 3.241 | 3.025 | +7,1 % | 75.445 / 190.552 |
 | I.26 | 3.242 | 3.025 | +7,2 % | 78.687 / 190.552 |
 | I.27 | 3.244 | 3.025 | +7,2 % | 81.931 / 190.552 |
+| I.28 | 3.109 | 3.025 | +2,8 % | 85.040 / 190.552 |
 <!-- /nk:recuento -->
 
 La desviación se anota; no se compensa alargando el capítulo siguiente. El acumulado de la parte
