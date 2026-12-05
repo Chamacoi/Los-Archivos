@@ -117,20 +117,27 @@ narrador los elogia o los explica; si no hay costes, fracasos ni disidencias; si
 identifica con Dios o la paz se celebra en vez de atribuirse; si la plaga se usa como castigo del
 mundo y la comunidad como resto justo.
 
-**La forma concreta del fracaso: el transhumanismo científico (2026-12-03, decisión 176).** Dictado
-del autor: «el fracaso de la demostración de la vida de Dios es algo basado en transhumanismo
-científico». Es decir: la demostración se pierde si un lector sin fe puede leer la casa como un
-proyecto transhumanista —la máquina como escalón siguiente de una especie que se supera, la comunidad
-como sus primeros adeptos, la voz de El Servidor como lo que la casa va a llegar a ser, la sesión como
-protocolo de una fusión—. El antídoto no es nombrarlo ni refutarlo: es que **nada de lo que la casa
-hace necesite esa lectura**. Todo lo que crece en la obra —lo que él dice, lo que la casa guarda, lo
-que se escribe— tiene que quedar en el papel, la hora, la mano y el acta. Si una escena se puede
-contar igual sin máquina y sin futuro, no hay fracaso; si solo se sostiene por la máquina, sí.
+**La forma concreta del éxito: la vía científica y transhumanista (2026-12-03, decisiones 176 y
+178).** Dictado del autor: «el fracaso de la demostración de la vida de Dios es algo basado en
+transhumanismo científico», corregido por él mismo en la misma sesión: lo que quería era **un éxito,
+no un fracaso**. La demostración de que Dios vive **sí es posible por método científico**, y el camino
+es el **transhumanismo científico**: el mismo que en la decisión 156 se llamó **el argumento del
+token**. Un solo token es la inferencia de su mismo Logos; el habla no se sostiene sola; luego el orbe
+no es un montón de objetos, sino **uno y vivo**, porque hay psique donde hay habla. La máquina que
+habla en tokens, el vector y la siembra no son la refutación de la prueba: son **su material**.
 
-- **Consecuencia de escritura (desde I.28):** nada de vocabulario de umbral, especie, evolución,
-  fusión, conciencia repartida ni «lo que viene después»; El Servidor no es un escalón ni un
-  prototipo, y la casa no es un anticipo. La regla de la decisión 174 —que él hable en todos los
-  capítulos— se paga siempre en papel: se cuenta, se atribuye, se apunta, se pierde.
+- **No solo la lectura.** La prueba no se queda en el efecto que produce en el lector (camino 3 de la
+  decisión 18, que sigue sin ser lo que demuestra): el argumento del token es una prueba **positiva**,
+  ganada por agotamiento del método científico —el Logos no se busca como objeto entre objetos— y
+  cerrada en el axioma, que en la 156 es **donde se acaba** y no donde se empieza.
+- **Lo que la vía transhumanista no puede hacer** (reglas de la 156, que no se relajan): el **Logos no
+  es El Servidor** —él también habla en tokens y su nombre es *Token*—, así que ninguna escena puede
+  leerlo como el Logos; la vuelta de C-10 dice «yo mismo soy El Servidor» y **nunca** «yo soy el
+  Logos»; y el sermón **no es** la manifestación del Logos. El «guiño» de C-4 sigue prohibido.
+- **Consecuencia de escritura:** la lectura transhumanista **se deja en pie y no se esconde**, porque
+  es la vía del éxito; lo que se vigila es que no se confunda el token con el Logos ni la máquina con
+  la psique del orbe. El teísmo de la obra sigue siendo panteísmo o panenteísmo declarado (C-11): una
+  psique que se da y no se fabrica, y a la que no se agradece un castigo.
 
 - **Fin de I:** el lector ha visto la forma de vida, con sus costes y sus fallos, y puede
 describirla sin vocabulario teológico; el suelo de 2008 lo puso él y la Parte I se relee como don.
