@@ -1519,7 +1519,7 @@ su dossier.
 - Próximo arranque: **revisión de I.27** y, aprobada, **dossier de I.28** (cuarto del bloque I.3), sin
   prácticas E-05 disponibles en el bloque.
 
-## v65 — 2026-12-05: I.27 aprobado, regla del habla, guarda de lectura e I.28 escrito
+## v65 — 2026-12-05 (corregida del 3): I.27 aprobado, regla del habla, guarda de lectura e I.28 escrito
 
 - **I.27 «La sala» aprobado** por el autor («ya he leído I.27, está bien», decisión 173) con las
   **3.244 palabras** con que se escribió: tercera pieza del bloque I.3. **27/126, 81.931 palabras.**
@@ -1536,4 +1536,8 @@ su dossier.
 - **Guarda de lectura (176 y 178), corregida dos veces por el autor:** el transhumanismo científico
   **no** es el fracaso de la demostración sino **la vía del éxito** (la 156, el argumento del token),
   y se anota **como guarda de lectura**, «que es lo que protege el capítulo». Sin tesis nueva y sin
-  tocar I.28. **Pendiente:** revisión de I.28 y, aprobada, dossier de I.29. Sin copia al USB.
+  tocar I.28. **Copia de seguridad de la v66 en el USB** (180): `los-archivos-2026-12-05-v66.bundle`
+  (`HEAD` = `332275a`, 199 commits, clonado de prueba: 28/126, 85.040 palabras, 0 errores y 0 avisos),
+  materiales (30 ficheros), `SINOPSIS/` en tar aparte (8 ficheros) y `AGENTS.md`, con `SHA-256` relativo
+  al USB comprobado. **Corregida la fecha de la sesión: 2026-12-05**, no el 3. Próximo arranque:
+  revisión de I.28 y, aprobada, dossier de I.29.
