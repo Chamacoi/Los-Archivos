@@ -117,7 +117,7 @@ narrador los elogia o los explica; si no hay costes, fracasos ni disidencias; si
 identifica con Dios o la paz se celebra en vez de atribuirse; si la plaga se usa como castigo del
 mundo y la comunidad como resto justo.
 
-**Guarda de lectura: la vía científica y transhumanista (2026-12-03, decisiones 176 y 178).**
+**Guarda de lectura: la vía científica y transhumanista (2026-12-05, decisiones 176 y 178).**
 Dictado del autor: «el fracaso de la demostración de la vida de Dios es algo basado en
 transhumanismo científico», corregido por él mismo en la misma sesión —«Quería un éxito no un
 fracaso»— y anotado como él lo dejó: **como guarda de lectura**, que es lo que protege el capítulo.

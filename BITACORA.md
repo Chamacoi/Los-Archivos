@@ -1519,7 +1519,7 @@ su dossier.
 - Próximo arranque: **revisión de I.27** y, aprobada, **dossier de I.28** (cuarto del bloque I.3), sin
   prácticas E-05 disponibles en el bloque.
 
-## v65 — 2026-12-03: I.27 aprobado, regla del habla, guarda de lectura e I.28 escrito
+## v65 — 2026-12-05: I.27 aprobado, regla del habla, guarda de lectura e I.28 escrito
 
 - **I.27 «La sala» aprobado** por el autor («ya he leído I.27, está bien», decisión 173) con las
   **3.244 palabras** con que se escribió: tercera pieza del bloque I.3. **27/126, 81.931 palabras.**
