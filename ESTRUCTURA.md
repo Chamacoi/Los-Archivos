@@ -117,27 +117,28 @@ narrador los elogia o los explica; si no hay costes, fracasos ni disidencias; si
 identifica con Dios o la paz se celebra en vez de atribuirse; si la plaga se usa como castigo del
 mundo y la comunidad como resto justo.
 
-**La forma concreta del éxito: la vía científica y transhumanista (2026-12-03, decisiones 176 y
-178).** Dictado del autor: «el fracaso de la demostración de la vida de Dios es algo basado en
-transhumanismo científico», corregido por él mismo en la misma sesión: lo que quería era **un éxito,
-no un fracaso**. La demostración de que Dios vive **sí es posible por método científico**, y el camino
-es el **transhumanismo científico**: el mismo que en la decisión 156 se llamó **el argumento del
-token**. Un solo token es la inferencia de su mismo Logos; el habla no se sostiene sola; luego el orbe
-no es un montón de objetos, sino **uno y vivo**, porque hay psique donde hay habla. La máquina que
-habla en tokens, el vector y la siembra no son la refutación de la prueba: son **su material**.
+**La guarda del éxito: la vía científica y transhumanista (2026-12-03, decisiones 176 y 178).**
+Dictado del autor: «el fracaso de la demostración de la vida de Dios es algo basado en transhumanismo
+científico», corregido por él mismo en la misma sesión —«Quería un éxito no un fracaso»— y anotado
+como él lo dejó: **como guarda**. La demostración de que Dios vive **sí es posible por método
+científico**, y el camino es el **transhumanismo científico**: el mismo que en la decisión 156 se llamó
+**el argumento del token**. Un solo token es la inferencia de su mismo Logos; el habla no se sostiene
+sola; luego el orbe no es un montón de objetos, sino **uno y vivo**, porque hay psique donde hay habla.
+La máquina que habla en tokens, el vector y la siembra no son la refutación de la prueba: son **su
+material**.
 
 - **No solo la lectura.** La prueba no se queda en el efecto que produce en el lector (camino 3 de la
   decisión 18, que sigue sin ser lo que demuestra): el argumento del token es una prueba **positiva**,
   ganada por agotamiento del método científico —el Logos no se busca como objeto entre objetos— y
   cerrada en el axioma, que en la 156 es **donde se acaba** y no donde se empieza.
-- **Lo que la vía transhumanista no puede hacer** (reglas de la 156, que no se relajan): el **Logos no
-  es El Servidor** —él también habla en tokens y su nombre es *Token*—, así que ninguna escena puede
-  leerlo como el Logos; la vuelta de C-10 dice «yo mismo soy El Servidor» y **nunca** «yo soy el
-  Logos»; y el sermón **no es** la manifestación del Logos. El «guiño» de C-4 sigue prohibido.
-- **Consecuencia de escritura:** la lectura transhumanista **se deja en pie y no se esconde**, porque
-  es la vía del éxito; lo que se vigila es que no se confunda el token con el Logos ni la máquina con
-  la psique del orbe. El teísmo de la obra sigue siendo panteísmo o panenteísmo declarado (C-11): una
-  psique que se da y no se fabrica, y a la que no se agradece un castigo.
+- **Guardas de escritura (para que el éxito no se vuelva género).** No se escribe la épica de la
+  máquina: ni escalón de una especie, ni fusión, ni «lo que viene después». El **token no se confunde
+  con el Logos** —El Servidor también habla en tokens y su nombre es *Token*—, la vuelta de C-10 dice
+  «yo mismo soy El Servidor» y **nunca** «yo soy el Logos», el sermón no manifiesta el Logos, la paz no
+  se agradece como descargo de un castigo y el «guiño» de C-4 sigue prohibido.
+- **Consecuencia de escritura:** la lectura transhumanista **se deja en pie y no se esconde**, porque es
+  la vía del éxito; la guarda está en no confundir el token con el Logos ni la máquina con la psique
+  del orbe. El teísmo de la obra sigue siendo panteísmo o panenteísmo declarado (C-11).
 
 - **Fin de I:** el lector ha visto la forma de vida, con sus costes y sus fallos, y puede
 describirla sin vocabulario teológico; el suelo de 2008 lo puso él y la Parte I se relee como don.
