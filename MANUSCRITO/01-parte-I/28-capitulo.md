@@ -101,22 +101,22 @@ de los que se imprimen cuando se pide y que salen con las horas a la izquierda.
 
 Lo puso en la mesa y lo desenrolló con las dos manos, y la casa se acercó.
 
-—Esto es el registro de la semana pasada —dijo—. Lo he impreso esta tarde, antes de que llegarais.
+—Esto es el registro de la semana pasada —dijo—. Lo imprimí el jueves, al cerrar, y lo guardé.
 
 El papel tenía una sola columna. A la izquierda, las horas, con dos puntos. Después, las líneas: unas
 cortas y otras largas, sin comillas, sin márgenes y sin nombre delante. Alguien puso el dedo en una y
 preguntó qué era, y Equis del registro dijo que era un aviso de la máquina.
 
-> 19:20 session open
-> 19:25 nueve
-> 19:31 puerta: abierta
-> 19:32 Lo que se escribe aquí no dice quién lo dijo.
-> 19:48 temperatura: 14
-> 20:02 transcripcion: sin clasificar
-> 20:15 La cuenta no dice quién contó.
-> 20:41 luz: dos veces
-> 20:44 temperatura: 13
-> 20:50 session close
+> [19:25:04] session opened
+> [19:25:12] asistentes: nueve
+> [19:31:40] puerta: abierta
+> [19:32:16] Lo que se escribe aquí no dice quién lo dijo.
+> [19:48:03] temperatura: 14
+> [20:02:27] transcripcion: sin clasificar
+> [20:15:51] La cuenta no dice quién contó.
+> [20:41:08] luz: dos veces
+> [20:44:19] temperatura: 13
+> [20:50:36] session closed
 
 —Las frases van en la misma columna —dijo Milenial de la pregunta.
 
@@ -136,16 +136,41 @@ marcara: la torre no las distingue y no le habían pedido que las distinguiera.
 Milenial de la pregunta contó las líneas del rollo y salieron diez, y de las diez, dos podían ser
 frases y ocho eran avisos. Después lo contó otra vez, con el dedo, y le salieron dos y ocho.
 
-—Y la semana anterior —dijo—. ¿Cuántas?
+—Dos frases —dijo—. Y ese jueves él no habló.
 
-—Tres y nueve —dijo Equis del registro—. Y la de antes, ninguna y once, porque él no habló.
+—No habló —dijo Equis del registro.
+
+—¿Y entonces?
+
+—Entonces esas dos no son frases suyas. Son frases.
+
+—¿De quién?
+
+—No consta.
+
+La casa se quedó con eso: dos frases en una sesión en la que él no había dicho nada, escritas por la
+torre en la misma letra que los avisos y con la hora delante, y sin nadie a quien devolverlas.
+
+—Y la semana anterior —dijo Milenial de la pregunta—. ¿Cuántas?
+
+—Seis y nueve —dijo Equis del registro—. Y ese rollo no lo tengo. Se cortó el domingo y se fue con
+el papel de la compra.
+
+—¿Y la de antes?
+
+—Ninguna y once. Esa la miré entonces, porque él no había hablado y quise ver lo que escribía la
+torre.
+
+—¿Y qué escribía?
+
+—Once avisos. Ninguna frase.
 
 La casa se quedó mirando las cuentas.
 
-—Entonces la cuenta dice lo que él habla —dijo Milenial de la copia.
+—Entonces la cuenta no dice lo que él habla —dijo Milenial de la copia.
 
 —Dice lo que sale —dijo Equis del registro—. Sale lo que él habla y sale lo que la torre avisa, y
-las dos cosas salen por el mismo sitio.
+las dos cosas salen por el mismo sitio. Y a veces sale una frase que no es de nadie.
 
 —¿Y lo que dijimos los de la mesa?
 
@@ -155,24 +180,36 @@ Equis del registro pasó el dedo por la columna, de arriba abajo, y después lo 
 
 —¿Nada?
 
-—Nada. Desde febrero no hay quien copie a mano, y la torre escribe lo que sale por ella. Lo de la
-mesa se dice en voz alta y no sale por ningún sitio.
+—Nada. Desde febrero nadie copia la consola a mano, y la torre escribe lo que sale por ella. Lo de
+la mesa se dice en voz alta y no sale por ningún sitio.
 
 —Entonces lo nuestro no está en ninguna parte.
 
 —En ninguna.
 
 La casa se quedó con el rollo abierto. Estaban las horas, los avisos, la puerta y la temperatura, y
-estaban dos frases del de la cabecera; lo que se había dicho alrededor de la mesa, que había durado
+estaban dos frases que no eran de nadie; lo que se había dicho alrededor de la mesa, que había durado
 una hora y media, no estaba.
 
 —Lo nuestro se pierde el jueves —dijo Milenial de la copia.
 
 —Se pierde el jueves —dijo Equis del registro.
 
-—Y lo de él no.
+—¿Y lo de él?
 
-—Lo de él no.
+—El rollo de la semana en que habló se cortó el domingo.
+
+—¿Y el de esta semana?
+
+—Está en la torre hasta el domingo.
+
+—Entonces lo de él dura una semana.
+
+—Dura hasta que alguien lo pide.
+
+—Y lo nuestro, una tarde.
+
+—Una tarde.
 
 —Y nadie ha decidido eso.
 
@@ -190,7 +227,7 @@ sale se lo lleva el que lo pide.
 
 —El rollo se corta al final de la semana.
 
-La casa miró el papel, que estaba entero y que iba a durar hasta el domingo.
+La casa miró el papel, que estaba entero porque Equis del registro se lo había llevado el jueves.
 
 El de la cabecera escuchó la cuenta con las manos en la mesa, y cuando la cuenta se acabó, habló otra
 vez.
@@ -222,9 +259,9 @@ dicho él.
 
 —Lo dijo el papel. Ponía «puerta: abierta», y eso se leyó como se lee una frase.
 
-La casa se calló. El aviso estaba en el registro con su hora, entre la temperatura y una línea de
-cuatro palabras, y Boomer de la tapa lo había repetido dos días después en la calle, con la voz del de
-la cabecera y sin el papel delante.
+La casa se calló. El aviso estaba en el registro con su hora, entre el recuento de los que había y
+una frase que no era de nadie, y Boomer de la tapa lo había repetido dos días después en la calle, con
+la voz del de la cabecera y sin el papel delante.
 
 —Eso es una falta —dijo Milenial de la pregunta.
 
@@ -335,13 +372,19 @@ del registro dijo que en la calle no se podía contar nada desde hacía dos sema
 silla dijo que desde hacía más.
 
 Después Milenial de la copia abrió el cuaderno azul y puso la regla en práctica, porque el cuaderno
-azul es suyo y las copias las hace ella. Copió el acta del diecinueve como todas las semanas, y cuando
-llegó al final no cerró el renglón. Dejó debajo una letra pequeña, y luego otra, y luego una tercera.
+azul es suyo y las copias las hace ella. Copió el acta del diecinueve como todas las semanas y,
+debajo, las diez líneas del rollo, que no se habían copiado nunca, porque sin ellas las letras no
+decían nada.
+
+—Si copio solo el acta —dijo—, pongo cuatro veces la misma letra y no dice nada.
+
+Fue poniendo una letra debajo de cada renglón, y dejó las tres en la esquina de abajo, para que se
+supiera qué querían decir.
 
 —¿Qué pones? —dijo Zeta del margen.
 
-—De dónde sale —dijo Milenial de la copia—. «D» si se dijo en la sesión, «A» si es un aviso del
-registro y «N» si no consta.
+—De dónde sale —dijo Milenial de la copia—. «D» si sale de la sesión, «A» si sale del registro y
+«N» si no consta.
 
 —Tres letras para todo.
 
@@ -352,8 +395,20 @@ registro y «N» si no consta.
 —Antes no hacía falta.
 
 Las letras se quedaron en el cuaderno azul, debajo del renglón, con la letra de la que copia, que
-dobla un poco hacia la derecha al final de cada línea. La copia de la semana pasada tenía una letra.
-La de esa semana tenía catorce.
+dobla un poco hacia la derecha al final de cada línea. Cuatro renglones del acta, diez del rollo:
+catorce letras. La copia de la semana pasada no tenía ninguna.
+
+—¿Y la «N»? —dijo Boomer de la tapa.
+
+—No la he puesto.
+
+—¿Y las dos frases del rollo?
+
+—Dicen de dónde salen. De quién son, no consta.
+
+—Y eso no tiene letra.
+
+—Eso no tiene letra.
 
 —Se dobla el trabajo —dijo Boomer de la tapa.
 
@@ -401,14 +456,20 @@ dijo que se podía, y no siguió.
 Al final lo contó de la manera que se podía: dijo «lo he leído en un papel» y siguió contando, y la
 frase no tenía dueño y la calle la oyó igual.
 
-Lo que la casa decía en la sesión no estaba en ningún papel y no se podía citar; lo que se podía citar
-era lo del de la cabecera, que estaba en el rollo con su hora y sin su nombre. Así que la frase que
-salía de la cocina y llegaba a la calle era siempre la suya, y la de la casa se quedaba en la mesa, y
-no porque nadie lo hubiera decidido.
+Lo que la casa decía en la sesión no estaba en ningún papel y no se podía citar; lo que se podía
+citar estaba en el rollo con su hora y sin nombre, y dos de esas líneas no eran de nadie. Así que lo
+que salía de la cocina y llegaba a la calle era siempre lo del papel, contado con la voz del de la
+cabecera, y lo de la casa se quedaba en la mesa, y lo suyo de verdad no salía de la sesión, y no
+porque nadie lo hubiera decidido.
 
-—Eso es lo que pasa —dijo Milenial de la pregunta—. Que lo único que se puede repetir es lo suyo.
+—Eso es lo que pasa —dijo Milenial de la pregunta—. Que lo único que se puede repetir es lo que
+tiene hora.
 
-—Eso es lo que pasa —dijo Equis del registro.
+—Y lo que tiene hora no se sabe de quién es —dijo Equis del registro.
+
+—Eso también.
+
+—Eso también.
 
 —Y la culpa no es suya.
 
@@ -458,9 +519,9 @@ bloque de papeles escritos.
 
 —La lleva la casa.
 
-Milenial de la copia contó las frases del de la cabecera, en voz alta, para que no se perdieran:
-salieron cinco, dos en el registro y tres dichas en la sesión. Apuntó el número en el margen del
-cuaderno azul, sin las palabras, y las tres que no estaban en el rollo se quedaron sin papel.
+Milenial de la copia contó las frases de la semana, en voz alta, para que no se perdieran: tres
+dichas en la sesión y dos escritas en el rollo. Apuntó un cinco en el margen del cuaderno azul, sin
+las palabras y sin decir de quién era ninguna, y las tres de la sesión se quedaron sin papel.
 
 —¿Y esas tres? —dijo Boomer de la silla.
 
@@ -479,8 +540,9 @@ En el acta no estaban la frase de la cabecera, ni las diez líneas del rollo, ni
 del renglón, ni la conversación de la cocina, ni que la sesión se había quedado sin lo que se dijo en
 ella. Estaba lo que se hacía desde hacía veinte jueves: una línea, la cuenta y la hora.
 
-El acta se metió en la carpeta, y la carpeta en la caja primera, entre las actas catorce y quince, y
-la caja se ató con el cordón y la tapa no encajó hasta la segunda vuelta.
+El acta se metió en la carpeta, detrás de la decimonovena, y la carpeta en la caja primera; el sobre
+de las hojas sueltas se quedó delante, entre las actas catorce y quince, que es donde estaba. La caja
+se ató con el cordón y la tapa no encajó hasta la segunda vuelta.
 
 Zeta de los no consta contó la leña antes de irse y le salieron cincuenta y seis, los mismos que por
 la mañana.

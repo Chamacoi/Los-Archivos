@@ -4,8 +4,8 @@
   "objetivo_palabras": 381104,
   "objetivo_tipo": "referencia",
   "capitulos": 126,
-  "escritos": 28,
-  "palabras": 85040,
+  "escritos": 29,
+  "palabras": 88190,
   "metodo_conteo": "palabras",
   "tolerancia": 0.2,
   "partes": [
@@ -14,8 +14,8 @@
       "titulo": "Los que oyeron",
       "capitulos": 63,
       "presupuesto": 190552,
-      "escritos": 28,
-      "palabras": 85040
+      "escritos": 29,
+      "palabras": 88190
     },
     {
       "id": "II",
@@ -301,19 +301,19 @@
       "id": "I.28",
       "titulo": "Quién lo dijo",
       "escrito": true,
-      "palabras": 3109,
+      "palabras": 3419,
       "presupuesto": 3025,
-      "desviacion": 0.0278,
+      "desviacion": 0.1302,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/28-capitulo.md"
     },
     {
       "id": "I.29",
-      "titulo": "",
-      "escrito": false,
-      "palabras": 0,
+      "titulo": "Un cuadrante sin año",
+      "escrito": true,
+      "palabras": 2840,
       "presupuesto": 3025,
-      "desviacion": -1.0,
+      "desviacion": -0.0612,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/29-capitulo.md"
     },
