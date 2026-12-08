@@ -1541,3 +1541,28 @@ su dossier.
   materiales (30 ficheros), `SINOPSIS/` en tar aparte (8 ficheros) y `AGENTS.md`, con `SHA-256` relativo
   al USB comprobado. **Corregida la fecha de la sesión: 2026-12-05**, no el 3. Próximo arranque:
   revisión de I.28 y, aprobada, dossier de I.29.
+
+## v66 — 2026-12-05: I.28 revisado y aprobado, I.29 escrito y sesión cerrada
+
+- **I.28 «Quién lo dijo» revisado y aprobado** (decisiones 181 y 182): el rollo que trae Equis es el de la
+  sesión del **19-XI** —abre 19:25, cierra 20:50, como el acta decimonovena— y sus dos líneas con forma
+  de frase **no son suyas** (ese jueves no habló, I.27): la casa pregunta de quién son y la respuesta es
+  «No consta». **E-S-12 queda en tres frases** y el cinco que apunta Milenial de la copia es cuenta de
+  la casa. El acta se archiva detrás de la decimonovena, el cuaderno azul copia las diez líneas del
+  rollo (catorce letras: cuatro del acta y diez del rollo) y se corrige «nadie copia la consola a mano
+  desde febrero». Cierra con **3.419 palabras** (+13,0 %), 5 secciones, 3,0 % de citas, 0 errores y 0
+  avisos. **28/126, 85.350 palabras.**
+- **I.29 «Un cuadrante sin año» escrito** (183 y 184), quinto del bloque I.3: **2.840 palabras** (−6,1 %),
+  5 secciones, **5,9 % de citas**, 0 errores y 0 avisos. Jueves **3-XII**, leña en sesenta y tres; la
+  **panadería de la esquina cerró el 12-XI** y desde entonces en la calle no hay donde pararse (el
+  referente de I.28). Se escribe el cuadrante de diciembre copiándolo del de noviembre; la línea de «el
+  que llegue» no tiene razón localizable («No consta» el papel de la votación); del cajón sale el
+  cuadrante del año pasado, **sin año y con un nombre que no es de los nueve**, que no se tacha y que la
+  casa **no tira** porque «lo que está escrito se queda» y «el cuadrante se tira» no están escritas
+  juntas. **E-S-13 (tres frases)**; acta vigesimoprimera. **29/126, 88.190 palabras**; bloque I.3 en
+  15.986 sobre 60.500.
+- **Cierre (decisión 185)** por orden del autor «haz push y luego cierra la sessión del git», con **I.29
+  pendiente de revisión** y nada pendiente en el árbol; push `90e4b8c..93c9154`. **Sin copia al USB**:
+  el bundle `v66` del medio es del 2026-12-05 con `HEAD` = `332275a` y **no incluye I.29**; la próxima
+  copia la llevará. Próximo arranque: **revisión de I.29** y, aprobada, **dossier de I.30**, sexto del
+  bloque I.3.
