@@ -95,14 +95,14 @@ El cuadrante de diciembre se escribe en la sesión en que se lee el acta del mes
 papel: se hace así desde que hay cuadrante. Equis del registro despegó el de noviembre de la puerta con
 la uña, por las dos esquinas de siempre, y lo trajo a la mesa sin quitarle el celo.
 
-La hoja tenía las mismas líneas que la de octubre y dos cambios: la línea de las sillas, que llevaba el
-nombre de Alfa desde agosto, y el viernes, que tenía dos renglones en el taller, uno con «el que
-llegue» y otro con «quien este».
+La hoja tenía las mismas líneas que las de siempre y dos cambios respecto del año pasado: la línea de
+las sillas, que llevaba el nombre de Alfa desde agosto, y el viernes, que tenía dos renglones en el
+taller, uno con «el que llegue» y otro con «quien este».
 
 La casa la leyó en voz alta y no encontró nada que cambiar salvo el mes.
 
 Después Equis del registro le dio la vuelta. Detrás estaba el dibujo de Alfa: el rectángulo de la mesa,
-los once círculos, nueve llenos y dos con un punto en el centro, y uno más pequeño en la esquina, con
+los once círculos, nueve oscuros y dos con un punto en el centro, y uno más pequeño en la esquina, con
 una pata cruzada.
 
 —Esto no se escribe por detrás —dijo Boomer de la tapa—. Lo que se va a tirar no se escribe por
@@ -209,8 +209,8 @@ mancha de dedo en la esquina. La desdobló en la mesa y la alisó con el canto d
 La casa se acercó. La hoja tenía las mismas siete líneas y los mismos catorce sitios. En el jueves, en
 el paréntesis de la lectura, había un nombre escrito con la letra de Equis del registro. En los demás
 renglones estaban los de siempre, con los oficios de hacía un año: las sillas las subía Boomer de la
-silla, el pan lo traía el que ya no venía, el taller decía «quien este» y no decía «el que llegue», y
-la línea de las sillas no tenía ningún nombre nuevo.
+silla, el taller decía «quien este» y no decía «el que llegue», y la línea de las sillas no tenía
+ningún nombre nuevo.
 
 —Las sillas las subía Boomer de la silla —dijo Boomer de la silla—. Eso pone.
 
@@ -446,8 +446,8 @@ se hacía desde hacía veintiún jueves: una línea, la cuenta y la hora.
 —No se pone.
 
 Equis del registro dobló el acta por la mitad, la metió en la carpeta detrás de la vigésima y ató la
-caja primera con el cordón. La tapa encajó a la primera vuelta, porque el sobre de las hojas sueltas
-había quedado delante y no detrás.
+caja primera con el cordón. La tapa encajó a la primera vuelta. El sobre de las hojas sueltas había
+quedado delante, y no detrás.
 
 —Lo que se tira, se tira con lo que lleva escrito —dijo El Servidor.
 

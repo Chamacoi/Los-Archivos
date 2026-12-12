@@ -5,7 +5,7 @@
   "objetivo_tipo": "referencia",
   "capitulos": 126,
   "escritos": 29,
-  "palabras": 88190,
+  "palabras": 88184,
   "metodo_conteo": "palabras",
   "tolerancia": 0.2,
   "partes": [
@@ -15,7 +15,7 @@
       "capitulos": 63,
       "presupuesto": 190552,
       "escritos": 29,
-      "palabras": 88190
+      "palabras": 88184
     },
     {
       "id": "II",
@@ -311,9 +311,9 @@
       "id": "I.29",
       "titulo": "Un cuadrante sin año",
       "escrito": true,
-      "palabras": 2840,
+      "palabras": 2834,
       "presupuesto": 3025,
-      "desviacion": -0.0612,
+      "desviacion": -0.0631,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/29-capitulo.md"
     },

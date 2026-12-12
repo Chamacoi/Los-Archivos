@@ -8,6 +8,28 @@
 viven en ficheros aparte: están en §0, uno por capítulo, y el índice dice en qué sección está cada uno,
 cuándo se escribió, con qué decisión y qué hilos del bloque quedan ya gastados.
 
+- **Dossier (2026-12-12):** **dossier de I.30 «Lo que falta» preparado** (§0 duotricies, decisión
+  188), sexto del bloque I.3. Toma **el dinero**: la libreta de tapas negras tiene cuatro columnas y
+  ninguna lleva nombre (I.7), así que **no se puede saber quién no ha pagado sin preguntar**, y
+  preguntar es apuntar. I.7 dejó dicho que nadie ha dejado nunca de pagar y que para eso no hay regla;
+  I.30 cuenta la primera vez: faltan **cinco euros** de la cuota de cuarenta y la casa no pregunta
+  quién, no inventa regla y lo apunta con un tachón, como el viejo. Fruto: **la deuda sin pago
+  vicario**. **El Servidor gasta E-S-14 (tres frases)**. **No se escribe hasta que el autor lo ordene.**
+- **Aprobación (2026-12-12):** **I.29 «Un cuadrante sin año» aprobado** por el autor («digo la
+  (B), aprobado, lo siguiente», decisión 187) tras la revisión de la 186. Se cierra con las
+  **2.834 palabras** (−6,3 % sobre 3.025), 5 secciones, **5,9 % de citas**, 0 errores y 0 avisos, y
+  queda como **quinta pieza del bloque I.3**. Aprobación con las cuatro correcciones hechas: el hueco
+  del ausente solo en el paréntesis de la lectura, la línea base de §2 contra la hoja del año pasado,
+  «nueve oscuros» y la tapa sin causa falsa. **29/126 capítulos, 88.184 palabras**; bloque I.3 en
+  15.980 sobre 60.500. **Se desbloquea I.30**, sexto del bloque, con dossier por preparar.
+- **Revisión (2026-12-12):** **I.29 revisado por la opción (B)** (decisión 186). Cuatro cosas no
+  cuadraban en el texto: la enumeración del cuadrante del año pasado decía que **el pan lo traía el
+  que ya no venía**, y §4 dice que ese renglón no ha cambiado nunca (y el de julio de I.17 ya trae a
+  Alfa), de modo que había **dos huecos donde el texto dice que hay uno**; §2 comparaba la hoja con
+  **la de octubre** y le atribuía dos cambios cuando solo uno es posterior a agosto; el dibujo de Alfa
+  era de **«nueve llenos»** y en I.25 son «nueve oscuros»; y la tapa encajaba **por una causa que no
+  se seguía**. Corregido sin tocar nada más: **2.834 palabras** (−6,3 %), 0 errores y 0 avisos. Las
+  cinco elecciones locales del dossier y **E-S-13 con sus tres frases** quedan intactas.
 - **Cierre (2026-12-05, v66):** **sesión cerrada** por orden del autor («haz push y luego cierra la
   sessión del git»), con **I.29 pendiente de revisión** y **nada pendiente en el árbol**; push
   `90e4b8c..93c9154`. **29/126 capítulos, 88.190 palabras**, 0 errores y 0 avisos. **Sin copia al USB:**
@@ -1814,6 +1836,7 @@ seguridad y en el historial; no se pierden con un clon limpio.
 | I.27 «La sala» | §0 novovicies | 2026-12-01 | 168 | la sala que no está en el papel | — (P3, P4 y P9 gastadas) |
 | I.28 «Quién lo dijo» | §0 tricies | 2026-12-05 | 175 | de quién es una frase cuando él la dice | — (P3, P4 y P9 gastadas) |
 | I.29 «Un cuadrante sin año» | §0 untricies | 2026-12-05 | 183 | el mes que se tira con los nombres | — (P3, P4 y P9 gastadas) |
+| I.30 «Lo que falta» | §0 duotricies | 2026-12-12 | 188 | los cinco euros que no tienen nombre | — (P3, P4 y P9 gastadas) |
 
 **Notas.**
 
@@ -3412,6 +3435,102 @@ con tres frases** y el acta es la **vigesimoprimera**.
 diciembre (~700); **3.** El cajón (~700); **4.** Lo que no se escribe (~650); **5.** El acta (~325).
 
 ---
+### 0 duotricies. I.30 «Lo que falta»: dossier de material (2026-12-12)
+
+Preparado al aprobar el autor I.29 («digo la (B), aprobado, lo siguiente»), con la **regla de la 174** en
+vigor. **Sexto del bloque I.3 «La comunidad»** (caps. 25-44). El título es de trabajo. **No necesita
+decisiones del autor** sobre el hecho; hay cinco **elecciones locales**, sujetas a la revisión del
+capítulo.
+
+**Función en el bloque.** I.25 contó cuántos somos, I.26 quién lee, I.27 qué recuerda el que estuvo,
+I.28 de quién es lo que se repite e I.29 qué papel se tira. Las cinco miran papeles que llevan nombres o
+de los que se les caen. I.30 mira **el único papel de la casa que no lleva ningún nombre**: la libreta de
+las cuentas, con cuatro columnas —fecha, entrada, salida, queda— y ninguna con un nombre al lado. Por eso
+la casa puede saber **cuánto** falta y no **quién** falta: para saberlo habría que preguntar, y preguntar
+es apuntar, que es lo que el acta vigésima prohíbe (I.28). El capítulo pone la regla que la casa ya tiene
+—cada uno paga lo suyo y nadie carga con lo de otro— donde cuesta: en cinco euros que nadie pone y que
+nadie cobra.
+
+**Por qué no repite.** I.7 fijó el bote, la cuota de cuarenta euros que pagan ocho, las cuatro columnas,
+el tachón que no explica y esta frase, que es el hueco que I.30 viene a llenar: «Nadie ha dejado de pagar.
+Nadie sabe qué pasaría si alguien dejara de pagar. Para eso no hay regla». I.22 tomó lo que se tira,
+I.28 la falta del habla («se apunta de dónde sale lo que se repite, no quién lo dijo»), I.29 el papel del
+cuadrante. I.30 no vuelve a contar la caja ni a explicar la libreta: cuenta **la primera vez que falta** y
+aplica a las cifras la misma regla que I.28 aplicó a las frases.
+
+**Movimiento que sirve:** **M-2** (la forma de vida se muestra en lo pequeño: cinco euros en una tacita)
+como principal; **M-3** de fondo (el coste y la dureza: la casa parece tacaña justo cuando sería fácil ser
+generosa) y **M-1** de fondo (la libreta no dice por qué falta ni desde cuándo). **M-4** sigue en I.4,
+**M-5** en I.5 y **M-6** en II.1: no se gastan.
+
+**Fruto que se ve** («Prueba por frutos»): **la deuda sin pago vicario** —cada uno paga lo suyo, nadie
+carga con lo de otro, no hay chivo expiatorio—, que es fruto de la tabla de `ESTRUCTURA.md` y **no se ha
+usado todavía**; y de refilón **la fidelidad al archivo**, porque el tachón nuevo se queda sin razón,
+igual que el viejo.
+
+**Material: ninguna sinopsis de hechos.** `S-01`, `S-02` y `S-03` siguen ancladas (decisión 81). Todo
+sale de piezas fijadas:
+
+| Pieza | Fijada en | Rasgos que el capítulo no puede contradecir |
+|---|---|---|
+| El bote y la libreta negra | I.7 | Cuatro columnas: fecha, entrada, salida, queda; montones de uno y de dos euros y una tacita de céntimos; **cuota de cuarenta euros que pagan ocho**; Alfa no paga; los dos jubilados pagan lo mismo que los que trabajan; Equis del registro lleva las cuentas desde el primer año y no cobra; **no hay un solo nombre escrito al lado de una cifra**; cuando el dinero no llega **se tacha y no se explica** |
+| La lista de la puerta | I.25 | Once nombres y una raya; **en la lista no se tacha a nadie** |
+| «No se apunta quién» | I.28 | Acta vigésima: se apunta de dónde sale lo que se repite; no quién lo dijo |
+| Las personas | PERSONAS; I.6 | Nueve presentes; Equis del registro lleva las cuentas y **no cobra por llevarlas**; Boomer de la silla es el único que escribió «mío» en una línea de una lista (I.6); Milenial de la pregunta detecta las contradicciones y no las resuelve |
+| El presente | Decisión 80; I.24-I.29 | Jueves **10-XII-2026**; la leña del 1-X pasa de sesenta y tres a **setenta**; el cuadrante de diciembre en la puerta; el frío en el suelo |
+| El tono | C-4, decisión 39 | No predica ni subraya; nada de moraleja sobre la justicia, la caridad ni la comunidad; **cinco euros no son un símbolo** |
+
+**Procedimiento E-05: ninguno.** Las tres prácticas del bloque —**P3, P4 y P9**— se gastaron en I.26 e
+I.25 y el tope es tres. No hay votación: la casa no inventa regla para lo que no tiene regla, hace lo que
+ya hace con el dinero que no llega, que es tachar.
+
+**El Servidor habla: E-S-14, tres frases.** «La libreta dice cuánto falta. No dice de quién» / «Si se
+pregunta quién falta, se apunta quién falta. Y apuntar es cobrar» / «Lo que pone otro no paga: cambia de
+deudor». Habla de la libreta, de la deuda y de la columna; **no contesta sobre Dios, no se identifica con
+nadie y no se adueña del archivo**; no gasta ni adelanta E-S-4 a E-S-7.
+
+**Lo que el capítulo fija (y no estaba fijado).**
+
+1. La sesión del **jueves 10 de diciembre de 2026**, con los nueve, la leña en **setenta** y el frío en el
+   suelo.
+2. **La cuota sigue en cuarenta euros y se paga en la sesión del viernes**: ese viernes faltan **cinco**,
+   que es exactamente lo que pone una de las ocho manos.
+3. **La casa no pregunta quién falta.** Preguntar sería apuntar, y apuntar un nombre es lo único que la
+   libreta no hace; el acta **no recoge** ni la falta ni el intento.
+4. **Boomer de la silla ofrece los cinco euros** —es el que escribió «mío» en una lista (I.6)— y la casa
+   no los acepta: lo que pone otro no paga, cambia de deudor.
+5. **Acta vigesimosegunda**: «Se cuentan cuarenta. Faltan cinco. No se pregunta quien». La falta se
+   apunta, el nombre no.
+6. **El tachón nuevo se escribe como el viejo**: sin razón. La columna del «queda» es la única del libro
+   que miente por omisión y no se corrige.
+
+**Lo que no puede hacer.** Repetir **I.7** (la caja, la planilla, el caldo y la explicación de la
+libreta), **I.22** (las etiquetas y el «no se tira ninguna»), **I.25** (la votación del renglón y los
+círculos), **I.26** (la lectura del papel), **I.27** (la sala), **I.28** (la falta del habla y las letras)
+ni **I.29** (el cuadrante, el cajón y la hoja que se guarda). No añadir personas (decisión 54), no
+inventar nombres, **no nombrar a los ausentes** ni dar por sabido quién falta: si el capítulo insinúa un
+dueño, dice lo que su regla prohíbe. No usar la primera persona (55). No narrar la división, las salidas,
+la plaga, 2008 ni el anuncio; **no abrir la caja cuarta**; no tocar C-8 a C-12 —**la deuda de la plaga no
+se anticipa** y el guardarraíl no se nombra—; **no conectar la caja con la leña**, que no llega por lo que
+no consta. No gastar E-S-4 a E-S-7. **Guarda principal: los cinco euros no se convierten en símbolo** de
+la justicia, de la comunidad ni de la ausencia; son cinco euros en una tacita.
+
+**Decisiones que el capítulo necesita del autor: ninguna.** Cinco **elecciones locales**, sujetas a
+revisión: (1) la sesión es el **10-XII**, jueves siguiente a I.29; (2) faltan **cinco euros** de la cuota
+de cuarenta; (3) **no se pregunta quién** y el acta no lo recoge; (4) **Boomer de la silla ofrece** y no
+se acepta; (5) **E-S-14, tres frases**, y el acta es la **vigesimosegunda**.
+
+**Aparte, y fuera de este capítulo.** *La noche de la silla* —la salida de **Equis de la carta** el
+**12-XII** (PERSONAS, ficha 11), con su carta por correo en enero— cae **dos días después** de esta
+sesión. No se narra aquí y no se anticipa. Queda como **decisión abierta del bloque**: qué se cuenta de
+esa salida, cuándo y con qué papel, teniendo en cuenta que el dibujo de Alfa ya trae **dos círculos con
+punto** desde el 5-XI, es decir que la casa ya cuenta dos ausencias antes de esa noche.
+
+**Presupuesto: 3.025 palabras.** Plan de secciones: **1.** El bote (~650); **2.** La cuenta sin nombres
+(~700); **3.** Preguntar es apuntar (~700); **4.** Los cinco euros (~650); **5.** El acta (~325).
+
+---
+
 
 ---
 
@@ -3762,12 +3881,13 @@ Dios (criterio de fracaso). Registro de lo dicho y lo reservado:
 | E-S-12 | Las tres frases de I.28: «A partir de hoy voy a hablar en todas las sesiones. No es una promesa. Es una cuenta que vais a llevar» / «El registro no dice quién habla. Dice qué salió» / «La falta no es repetir. Es repetir sin el papel delante». El rollo del 19-XI lleva además dos frases —«Lo que se escribe aquí no dice quién lo dijo» y «La cuenta no dice quién contó»— que **no son suyas y de las que no consta el dueño** (decisión 181) | I.28 | dicho |
 
 | E-S-13 | Las tres frases de I.29: «Lo que se votó está en un papel suelto. Lo que se cumple está en la puerta» / «El cuadrante no dice por qué se escribe. Dice cuándo» / «Lo que se tira, se tira con lo que lleva escrito» | I.29 | dicho |
+| E-S-14 | Las tres frases de I.30 (dossier): «La libreta dice cuánto falta. No dice de quién» / «Si se pregunta quién falta, se apunta quién falta. Y apuntar es cobrar» / «Lo que pone otro no paga: cambia de deudor» | I.30 | reservado (dossier) |
 
 **I.19 no usa ninguna:** El Servidor está y no habla. La decisión 124 permite explicaciones
 amplias, no las obliga; se reservan E-S-4 a E-S-7. **I.20 usa una** (E-S-8, decisión 136): El
 Servidor habla sobre el blanco del cuaderno. **I.21 y I.22 callan.**
 
-**Estado (2026-12-02).** Construidos **M-1, M-2 y M-3** con I.1-I.27; **I.22, I.23, I.25 e I.26
+**Estado (2026-12-12).** Construidos **M-1, M-2 y M-3** con I.1-I.29; **I.22, I.23, I.25 e I.26
 aprobados** (decisiones 147, 153, 163 y 170) e **I.27 escrito** (171). Pendientes: **M-4 a M-9**. El hilo se actualiza al escribir
 cada capítulo, como `SINOPSIS/`. **I.24** gastó **E-S-10** (ocho frases) y **I.25** no gastó ninguna
 (está y no habla). **I.26** gastó **E-S-11** (seis frases, decisión 164): su papel fue
@@ -3779,7 +3899,10 @@ va a hablar todas las semanas, separa el registro de la voz y nombra la falta; e
 no tiene papel. **I.29** gasta **E-S-13** (tres frases, decisión 184): separa el papel de la votación
 del papel que se cumple, dice que el cuadrante no dice por qué y señala lo que se lleva el papel cuando
 se tira; su coste es que **la hoja del año pasado no se tira** y el cajón queda con una de más para
-enero. El resto del párrafo siguiente se conserva como estado de I.22.
+enero. **I.29 aprobado** (decisión 187) tras la revisión de la 186. **I.30** tiene dossier
+(§0 duotricies, decisión 188) y **no se escribe hasta que el autor lo ordene**; si se escribe como está
+preparado, gasta **E-S-14** y su fruto es **la deuda sin pago vicario**, que la tabla de
+`ESTRUCTURA.md` tenía sin usar. El resto del párrafo siguiente se conserva como estado de I.22.
 Queda **I.24** para cerrar el bloque I.2, y con él cambia el régimen del habla (apartado siguiente).
 **I.23** (dossier en §0 quinvicies, decisión 149; escrito en la 150) es el primer capítulo del régimen
 nuevo: **M-1** en su forma dura —tampoco su respuesta entra en el archivo—, con M-3 y M-2 de fondo;
@@ -4125,6 +4248,9 @@ no como frase nueva.
 | 183 | Escritura | **Dossier de I.29 «Un cuadrante sin año» preparado** (§0 untricies), quinto del bloque I.3, por orden del autor («Escribe I.29»). Toma el **otro papel que la casa cuelga**: el cuadrante, el único donde un nombre va pegado a una obligación y el único que se tira. El ciclo del año —un mes en la puerta, un año doblado en el cajón, después la basura— deja ver que la casa **cumple lo que ya no puede explicar**: la línea de «el que llegue» pasa de mes en mes y la razón por la que se puso no está en ningún acta, porque la votación se apuntó en un papel suelto que no se copió | 2026-12-05 | Sirve a **M-2** con **M-1** y **M-3** de fondo; **M-4** sigue en I.4 y **M-6** en II.1. Sin práctica E-05 (P3, P4 y P9 gastadas). **El Servidor habla con E-S-13, tres frases**. Entra por primera vez el **arco generacional** de forma directa: Boomer de la silla lee su nombre de hace un año y no se acuerda; Alfa dibuja por detrás de una hoja que se va a tirar. Presente: jueves 3-XII-2026; leña 63. No repite I.17, I.20, I.22, I.25, I.26 ni I.28, no añade personas ni nombres, no abre la caja cuarta y no toca C-8 a C-12. **Presupuesto 3.025 palabras** en cinco secciones |
 | 184 | Escritura | **I.29 «Un cuadrante sin año» escrito**, quinto del bloque I.3 y **segundo de la regla de 174**: **2.840 palabras** (−6,0 % sobre 3.025), 5 secciones, **5,9 % de citas**, 0 errores y 0 avisos. Jueves **3-XII**: la leña en sesenta y tres; la panadería de la esquina cerró el **12-XI** y desde entonces en la calle no hay donde pararse (el referente de I.28). Se escribe el **cuadrante de diciembre** copiándolo del de noviembre, única fuente, y al llegar al viernes la casa busca la votación de «el que llegue»: el acta del 5-XI dice que se pone y no por qué, y el papel suelto no está («No consta»). Del cajón sale el **cuadrante de diciembre del año pasado**, una hoja **sin año** con un **nombre que no es de los nueve**; no se tacha y se tiraría entera. La casa no lo tira: «lo que está escrito se queda» y «el cuadrante se tira» no están escritas juntas, nadie contesta y lo que no se contesta no se vota. Acta vigesimoprimera: «No se tira». **El Servidor gasta E-S-13 (tres frases)**. **29/126 capítulos, 88.190 palabras**; bloque I.3 en 15.986 sobre 60.500 | 2026-12-05 | Cierra la 183 y sigue la 182. Sirve a **M-2** con M-1 y M-3 de fondo. Sin práctica E-05 (P3, P4 y P9 gastadas). **E-S-4 a E-S-7 siguen reservadas**. Continuidad: el cuadrante y sus siete líneas y catorce sitios (I.17, I.24, I.25), el cajón del aparador y las doce hojas (I.17), «el que llegue» y la votación cinco a tres (I.24, I.25), «lo que está escrito se queda» (I.25), la panadería de la esquina y los veintitrés pasos (I.19), «el pan sale a la calle» (I.17), las catorce letras del cuaderno azul y el rollo en la caja segunda (I.28), el acta vigésima leída (I.28), Alfa que dejó de preguntar (I.26) y dibuja (I.25), la leña del 1-X, el celo de las dos esquinas y el cordón de la caja primera. No toca C-8 a C-12 —el guardarraíl no se nombra—, no añade personas, no inventa nombres y **no nombra a quien se fue**: el nombre del cuadrante consta por el hueco. **Pendiente de revisión del autor** |
 | 185 | Soporte | **Sesión v66 cerrada** por orden del autor («haz push y luego cierra la sessión del git»), con **I.29 pendiente de revisión** y **nada pendiente en el árbol**, ya en `origin/main` | 2026-12-05 | Cierra el día: I.28 revisado (181) y aprobado (182), dossier de I.29 (183) e I.29 escrito (184). **29/126 capítulos, 88.190 palabras**, 0 errores y 0 avisos. Push `90e4b8c..93c9154`. **Sin copia al USB:** el bundle v66 del medio es del 2026-12-05 (`HEAD` = `332275a`, 199 commits, 28/126, 85.040 palabras) y **no incluye I.29**; la próxima copia la llevará. Los commits de anotación posteriores a la copia no van en el bundle (decisión 79). Próximo arranque: **revisión de I.29** y, aprobada, **dossier de I.30** |
+| 186 | Escritura | **I.29 «Un cuadrante sin año» revisado por la opción (B)** del autor, que mandó corregir las cuatro cosas señaladas y aprobar. Se quita de la enumeración del cuadrante del año pasado la cláusula «el pan lo traía el que ya no venía»: el hueco del ausente queda **solo** en el paréntesis de la lectura, que es lo que el dossier fija, y desaparece la contradicción con «el renglón del pan decía “Alfa, con permiso” … no había cambiado nunca» (§4) y con el cuadrante de julio de I.17. La base de comparación de §2 pasa de «la de octubre» a «las de siempre y dos cambios respecto del año pasado»: el nombre de Alfa en las sillas es de agosto y la hoja de octubre ya lo llevaba, así que los dos cambios solo existen contra la hoja guardada en el cajón. «Nueve llenos» pasa a «nueve oscuros», como el dibujo se describió en I.25. Y se quita la causa falsa de la tapa en §5: queda el dato —el sobre delante y no detrás— sin el «porque» que no se seguía. **2.834 palabras** (−6,3 % sobre 3.025), 5 secciones, **5,9 % de citas**, 0 errores y 0 avisos | 2026-12-12 | Corrige la 184 en lo escrito, no en lo registrado: las cinco elecciones locales del dossier y E-S-13 con sus tres frases quedan intactas. **El capítulo pierde seis palabras y nada de materia.** No se toca ninguna pieza fijada: siete líneas y catorce sitios, el cajón de doce hojas, «el que llegue», «lo que está escrito se queda», las catorce letras del cuaderno azul, la leña en sesenta y tres. La hoja impresa sigue con trece entradas y el texto diciendo «catorce sitios», igual que I.25: se deja como está, es cifra del canon. **Aprobada en la 187** |
+| 187 | Escritura | **I.29 «Un cuadrante sin año» aprobado** por el autor («digo la (B), aprobado, lo siguiente») tras la revisión de la 186. Se cierra con las **2.834 palabras** (−6,3 % sobre 3.025), 5 secciones, **5,9 % de citas**, 0 errores y 0 avisos, y queda como **quinta pieza del bloque I.3 «La comunidad»** | 2026-12-12 | Cierra la 184 y la 186. Aprobación con las cuatro correcciones de la (B) hechas: el hueco del ausente solo en la lectura, la línea base de §2 contra la hoja del año pasado, «nueve oscuros» y la tapa sin causa falsa. **29/126 capítulos, 88.184 palabras**; bloque I.3 en 15.980 sobre 60.500. Se desbloquea **I.30**, sexto del bloque y con dossier por preparar; **P3, P4 y P9 siguen gastadas** y **E-S-4 a E-S-7 siguen reservadas**. El arco generacional, abierto en I.29 con Boomer de la silla y Alfa, queda disponible para el bloque |
+| 188 | Escritura | **Dossier de I.30 «Lo que falta» preparado** (§0 duotricies), sexto del bloque I.3 «La comunidad». Toma **el dinero**, que es donde la casa se cuenta a sí misma en cifras y no en nombres: la libreta de tapas negras tiene cuatro columnas —fecha, entrada, salida, queda— y **ninguna lleva nombre** (I.7), de modo que **no se puede saber quién no ha pagado sin preguntar**, y preguntar es apuntar. I.7 dejó el hueco escrito: nadie ha dejado nunca de pagar y para eso no hay regla. I.30 cuenta la primera vez: la cuota sigue en cuarenta euros y la pagan ocho, faltan **cinco**, y la casa no pregunta quién, no vota y no inventa regla: escribe el tachón como el viejo, sin razón. **La deuda sin pago vicario** —cada uno paga lo suyo y nadie carga con lo de otro— entra en su reverso pequeño, con el coste a la vista: parece tacañería y es la misma regla que después se aplicará a la plaga | 2026-12-12 | Cierra la 187. Sirve a **M-2** con **M-3** (el coste y la dureza) y **M-1** (la libreta no dice por qué falta) de fondo; **M-4** sigue en I.4, **M-5** en I.5 y **M-6** en II.1. Sin práctica E-05 (P3, P4 y P9 gastadas; tope de tres en el bloque). **El Servidor habla con E-S-14, tres frases**. Presente: jueves **10-XII-2026**, leña en **setenta**, cuadrante de diciembre en la puerta. No repite I.7 (la caja y la libreta), I.22 (lo que se tira), I.25 (la votación del renglón), I.26, I.27, I.28 (la falta del habla) ni I.29 (el papel del cuadrante); no añade personas, no nombra ausentes, no da dueño a los cinco euros, no conecta la caja con la leña y no toca C-8 a C-12. **La salida de Equis de la carta (12-XII, «la noche de la silla») queda fuera de este capítulo** y se decide al escribir el siguiente. **No se escribe hasta que el autor lo ordene** |
 
 ---
 
