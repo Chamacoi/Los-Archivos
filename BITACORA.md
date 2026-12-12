@@ -1587,4 +1587,10 @@ su dossier.
   (`HEAD` = `5b62632`, **204 commits**, verificado y clonado de prueba: 30/126, 91.286 palabras, 0
   errores y 0 avisos), materiales (30 ficheros), `SINOPSIS/` en tar aparte (8 ficheros) y `AGENTS.md`,
   con `SHA-256` de rutas relativas al USB comprobado. Próximo arranque: **revisión de I.30** y,
-  aprobada, **dossier de I.31**, con la salida del 12-XII pendiente de decisión del autor.
+  aprobada, **dossier de I.31**. La salida del 12-XII **no** queda pendiente: es la del primer
+  año de la casa, ya narrada en I.3 §4 (corregido en la decisión 191).
+- **Corrección (decisión 191).** Al preparar I.30 se anotó que *la noche de la silla* —la salida de Equis
+  de la carta el 12-XII— caía dos días después de la sesión del 10-XII-2026. **Era un error de lectura
+  del archivo:** ese 12-XII es el del primer diciembre de la casa (acta 12, la silla 12 rota). La salida
+  está narrada en I.3 §4 y no se re-narra (decisión 59). Corregidos el dossier, las notas de 188 y 189,
+  el puntero de §0, esta bitácora y el `AGENTS.md`. Ningún capítulo se toca.
