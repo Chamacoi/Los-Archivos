@@ -1566,3 +1566,25 @@ su dossier.
   el bundle `v66` del medio es del 2026-12-05 con `HEAD` = `332275a` y **no incluye I.29**; la próxima
   copia la llevará. Próximo arranque: **revisión de I.29** y, aprobada, **dossier de I.30**, sexto del
   bloque I.3.
+
+## v67 — 2026-12-12: I.29 revisado (B) y aprobado, I.30 escrito y copia al USB
+
+- **I.29 «Un cuadrante sin año» revisado por la opción (B) y aprobado** (decisiones 186 y 187), a
+  petición del autor («digo la (B), aprobado, lo siguiente»). Cuatro correcciones: fuera la cláusula
+  del pan en la enumeración del cuadrante del año pasado (dejaba dos huecos donde el texto dice que
+  hay uno), la base de comparación de §2 pasa a ser la hoja del año pasado, «nueve oscuros» como en
+  I.25 y la tapa sin la causa falsa. Cierra con **2.834 palabras** (−6,3 %), 5 secciones, 5,9 % de
+  citas, 0 errores y 0 avisos.
+- **I.30 «Lo que falta» escrito** (188-189), sexto del bloque I.3: **3.102 palabras** (+2,5 %), 5
+  secciones, 3,5 % de citas, 0 errores y 0 avisos. Jueves **10-XII**; el viernes cuatro el bote da
+  **280** donde la casa esperaba **320**, el tachón cae en la columna de la entrada por primera vez en
+  seis años y sin nota, y la casa sabe que **faltan cuarenta** sin poder saber **de quién**: preguntar
+  es apuntar. La regla de I.7 («si alguien no llega un mes, se dice») no se cumple porque nadie lo
+  dice; Boomer de la silla ofrece los cuarenta y se rechazan («lo que pone otro no paga: cambia de
+  deudor»); el café y el jabón bajan en la lista. **E-S-14, tres frases**; acta vigesimosegunda.
+  **30/126, 91.286 palabras**; bloque I.3 en 19.082 sobre 60.500. **Pendiente de revisión.**
+- **Copia de seguridad de la v67 en el USB** (decisión 190): `bundle/los-archivos-2026-12-12-v67.bundle`
+  (`HEAD` = `5b62632`, **204 commits**, verificado y clonado de prueba: 30/126, 91.286 palabras, 0
+  errores y 0 avisos), materiales (30 ficheros), `SINOPSIS/` en tar aparte (8 ficheros) y `AGENTS.md`,
+  con `SHA-256` de rutas relativas al USB comprobado. Próximo arranque: **revisión de I.30** y,
+  aprobada, **dossier de I.31**, con la salida del 12-XII pendiente de decisión del autor.
