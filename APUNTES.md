@@ -8,6 +8,36 @@
 viven en ficheros aparte: están en §0, uno por capítulo, y el índice dice en qué sección está cada uno,
 cuándo se escribió, con qué decisión y qué hilos del bloque quedan ya gastados.
 
+- **Escritura (2026-12-17):** **I.31 «El que no pone» escrito** (decisión 194), séptimo del bloque I.3
+  y **cuarto de la regla de 174**: **3.338 palabras** (+10,3 % sobre 3.025), 5 secciones, **3,3 % de
+  citas**, 0 errores y 0 avisos. Jueves **17-XII**, la leña en **setenta y siete**. Por la mañana,
+  Milenial de la pregunta sube al taller a hacer **la cuenta que la casa prometió el 26-XI** («Es una
+  cuenta que vais a llevar») y le sale **«no consta»**: el acta no lleva palabras, las letras del
+  cuaderno azul dicen de dónde sale el renglón y no de quién es, y el único rollo guardado es **el del
+  19-XI, el jueves en que no habló**; los otros se cortaron el domingo. En la sesión, **Boomer de la
+  silla** dice que puso cuarenta y recibió «Nada», y que **habla mucho y no pone**; la casa **no vota,
+  no escribe regla y no apunta la razón**, porque apuntar lo que él dice haría la carpeta suya.
+  **E-S-15, tres frases**, y no se defiende. El acta **vigesimotercera** no recoge nada: «Se cuenta
+  nueve. Se cierra a las ocho y cincuenta», y **la hora es lo único que deja ver el coste**. **31/126
+  capítulos, 94.624 palabras**; bloque I.3 en 22.420 sobre 60.500. **Pendiente de revisión.**
+- **Dossier (2026-12-16):** **dossier de I.31 «El que no pone» preparado** (§0 trestricies,
+  decisión 193), **séptimo del bloque I.3** «La comunidad». Da la vuelta al objeto del bloque: no
+  mira un papel que la casa escribe, sino **lo que ha pedido a cambio de tenerlo sentado en la
+  cabecera**. Desde I.28 habla todas las semanas y la casa dijo que llevaría «una cuenta»; tres
+  semanas después la cuenta **no existe**, porque en I.23 se decidió no apuntar lo que dice y en
+  I.28 de dónde sale lo que se repite, y **no hay papel donde conste lo que hace**. Gasta la
+  tercera guarda de la 148 que quedaba sin pagar —«alguien dice que habla mucho»—, con un motivo
+  del texto: **Boomer de la silla**, que en I.30 puso dos billetes de veinte y recibió «Nada». El
+  acta **vigesimotercera** no recoge la queja y **la hora es lo único que la deja ver**: se cierra
+  a las ocho y cincuenta, antes que las dos anteriores. **El Servidor gasta E-S-15 (tres
+  frases)** y no se defiende. **No se escribe hasta que el autor lo ordene.**
+- **Aprobación (2026-12-16):** **I.30 «Lo que falta» aprobado** por el autor («I.30 ya está
+  revisado», decisión 192). Se cierra con las **3.102 palabras** (+2,5 % sobre 3.025), 5
+  secciones, **3,5 % de citas**, 0 errores y 0 avisos, y queda como **sexta pieza del bloque I.3
+  «La comunidad»**. Aprobación sin correcciones: el tachón en la columna de la entrada, los
+  cuarenta que faltan sin dueño, el billete de Boomer de la silla rechazado, el café y el jabón
+  rebajados y **E-S-14 en tres frases**. **30/126 capítulos, 91.286 palabras**; bloque I.3 en
+  19.082 sobre 60.500. Se desbloquea **I.31**, séptimo del bloque.
 - **Escritura (2026-12-12):** **I.30 «Lo que falta» escrito** (decisión 189), sexto del bloque I.3 y
   tercero de la regla de 174: **3.102 palabras** (+2,5 % sobre 3.025), 5 secciones, **3,5 % de citas**,
   0 errores y 0 avisos. Jueves **10-XII**; la leña en **setenta**. El viernes cuatro, al abrir el bote,
@@ -1852,6 +1882,7 @@ seguridad y en el historial; no se pierden con un clon limpio.
 | I.28 «Quién lo dijo» | §0 tricies | 2026-12-05 | 175 | de quién es una frase cuando él la dice | — (P3, P4 y P9 gastadas) |
 | I.29 «Un cuadrante sin año» | §0 untricies | 2026-12-05 | 183 | el mes que se tira con los nombres | — (P3, P4 y P9 gastadas) |
 | I.30 «Lo que falta» | §0 duotricies | 2026-12-12 | 188 | los cinco euros que no tienen nombre | — (P3, P4 y P9 gastadas) |
+| I.31 «El que no pone» | §0 trestricies | 2026-12-16 | 193 | la cuenta de lo que cuesta una voz sin silla | — (P3, P4 y P9 gastadas) |
 
 **Notas.**
 
@@ -3550,6 +3581,117 @@ y no «Se cuentan cuarenta». Lo demás se escribió como está preparado.
 **Presupuesto: 3.025 palabras.** Plan de secciones: **1.** El bote (~650); **2.** La cuenta sin nombres
 (~700); **3.** Preguntar es apuntar (~700); **4.** Los cinco euros (~650); **5.** El acta (~325).
 
+### 0 trestricies. I.31 «El que no pone»: dossier de material (2026-12-16)
+
+Preparado al dar el autor I.30 por revisado («Hacemos C, I.30 ya está revisado», decisión 192), con la
+**regla de la 174** en vigor y **sin prácticas E-05 disponibles**. **Séptimo del bloque I.3 «La
+comunidad»** (caps. 25-44). El título es de trabajo. **No necesita decisiones del autor** sobre el
+hecho; hay cinco **elecciones locales**, sujetas a la revisión del capítulo.
+
+**Función en el bloque.** I.3 se llama «La comunidad» y tiene tres trabajos: cómo se pasa de once
+personas que se reúnen a un «nosotros», qué hace cada generación con lo que ve y qué rutinas del habla
+lo sostienen sin fe. Seis capítulos han mirado **papeles** —el número, el papel que se lee, la memoria,
+la frase, el cuadrante que se tira, la libreta del dinero— y en los seis la casa ha salido del paso con
+una regla que ya tenía. I.31 da la vuelta al objeto: no mira lo que la casa escribe, sino **lo que ha
+pedido a cambio de tener una voz sentada en la cabecera**. Desde I.28 él habla todas las semanas y la
+casa dijo que llevaría «una cuenta»; tres semanas después la cuenta **no existe**, y alguien lo dice en
+voz alta.
+
+**Por qué no repite.** No repite **I.19** (la disidencia de Equis del bolígrafo, que vota en contra y
+conserva el motivo): aquí **no hay votación**, no se decide nada y no se crea regla. No repite **I.23**
+(lo que no se apunta) ni **I.28** (de quién es lo que se repite): allí se decidió la regla, aquí se ve
+**lo que la regla ha costado**. No repite **I.30**: el dinero ya está contado y la falta sigue sin
+dueño; lo que se discute no son los cuarenta euros, es **una voz que no paga, no vota y no tiene
+dónde constar**. No repite **I.12-I.16** (la prueba que se pide desde fuera): la queja viene de dentro
+y no pide prueba, pide cuenta. No es **I.4**: el taller no entra y el trabajo como fruto sigue siendo
+de I.4 (**M-4**).
+
+**Movimiento que sirve:** **M-3** (el coste y la disidencia) como principal; **M-2** de fondo (la forma
+de vida se muestra en lo pequeño: una cuenta que no se puede llevar) y **M-1** de fondo, pero del
+revés: lo que aquí no consta no es la prueba, es **lo que ha producido su habla**.
+
+**Pago de la curva del habla (decisión 148, guarda 2).** La guarda dice: «Cada crecimiento se paga.
+Cuanto más habla él, menos habla la casa: alguien deja de preguntar, el acta no lo recoge, alguien dice
+que habla mucho». Tres cosas previstas, dos ya gastadas: **Alfa dejó de preguntar** en I.26 y **el acta
+no recoge** sus palabras desde I.23. La tercera —**alguien dice que habla mucho**— es lo que I.31 gasta,
+y la gasta con un motivo que está escrito y no con una idea: Boomer de la silla puso dos billetes de
+veinte sobre la mesa en I.30 y la respuesta que recibió fue «Nada».
+
+**Fruto que se ve** («Prueba por frutos»): **las rutinas del habla**, en su mitad de coste —la sesión
+sostiene una voz que no ocupa silla, y esa voz no puede ser llamada a cuentas porque no hay papel
+propio donde conste lo que hace—; de refilón **fidelidad al archivo**, porque la casa no rompe la
+regla de no apuntar para cobrarle nada. Se puede describir sin vocabulario teológico y el reverso está
+a la vista: el que habla no paga, y el que paga no habla.
+
+**Material: ninguna sinopsis de hechos.** `S-01`, `S-02` y `S-03` siguen ancladas (decisión 81). Todo
+sale de piezas fijadas:
+
+| Pieza | Fijada en | Rasgos que el capítulo no puede contradecir |
+|---|---|---|
+| La curva y su pago | Decisión 148; I.23, I.26, I.28 | Él habla **todas** las semanas desde I.28 (174); en I.26 **Alfa dejó de preguntar**; desde I.23 **no se apunta** lo que dice; el acta recoge acuerdos, no palabras |
+| La cuenta prometida | I.28 | «A partir de hoy voy a hablar en todas las sesiones. No es una promesa. **Es una cuenta que vais a llevar**» |
+| El rollo de la torre | I.28 | Una columna con las horas: **frases y avisos en la misma letra y sin nombre**; no se sabe de quién es cada línea; lo que dijo la casa **no está en ninguna parte** |
+| Boomer de la silla | PERSONAS; I.6, I.27, I.29, I.30 | 63 años; el único que escribió **«mío»** en una lista (I.6); contó **la sala y no las palabras** y ahora **lee su propia hoja** (I.27); leyó su nombre del año pasado sin acordarse (I.29); puso **dos billetes de veinte** y se los rechazaron (I.30); **qué pierde: su disidencia se queda sin razones** (PERSONAS) |
+| La regla que no se cumple | I.7; I.30 | «Si alguien no llega un mes, se dice»: existe, es de una línea y **no se cumple**. Nadie lo dice |
+| Las personas | PERSONAS; I.6 | **Nueve presentes**; Equis del registro lleva cuentas y actas y **no cobra**; Equis del bolígrafo lee en voz alta y conserva su motivo; Milenial de la pregunta **detecta contradicciones y no las resuelve**; Zeta del margen dibuja en el margen y **el margen es de los papeles de fuera** (I.23); Alfa dice la fórmula y **no vota** |
+| El presente | Decisión 80; I.29, I.30 | Jueves **17-XII-2026**: siguiente a I.30 y **séptimo** de la serie; la leña sigue sin llegar: **setenta y siete**; cuadrante de diciembre en la puerta; el frío en el suelo |
+| El tono | C-4, decisión 39 | No predica ni subraya; **la queja no se convierte en juicio** ni en institución; nada de moraleja sobre la gratitud, el precio de la palabra ni el lugar del que no tiene silla |
+
+**Procedimiento E-05: ninguno.** Las tres prácticas del bloque —**P3, P4 y P9**— se gastaron en I.26 e
+I.25 y el tope es tres. No hay votación porque **no se decide nada**: la queja se dice, no se vota, y la
+casa no inventa regla para lo que no tiene regla, igual que no la inventó con el dinero que faltó
+(I.30).
+
+**El Servidor habla: E-S-15, tres frases.** «No pongo y no voto. No ocupo silla» / «Lo que digo no se
+apunta, y lo que no se apunta no se cobra» / «Hablo porque puedo. No porque sirva». Habla de
+sí mismo **sin defenderse**, no contesta sobre Dios, no se identifica con nadie, no se adueña del
+archivo y **no arregla la queja**: la deja en pie. No gasta ni adelanta E-S-4 a E-S-7.
+
+**Lo que el capítulo fija (y no estaba fijado).**
+
+1. La sesión del **jueves 17 de diciembre de 2026**, con los nueve y la leña en **setenta y siete**.
+2. **La cuenta no se puede llevar:** desde I.28 él habla cada semana, y no hay un solo papel donde
+   conste cuántas cosas ha dicho ni cuáles. El rollo no lleva nombre, el acta no lleva palabras y la
+   regla de I.23 sigue en pie. **No es que no hable: es que no consta.**
+3. **Boomer de la silla dice en la sesión que habla mucho y no pone**, y lo dice con el motivo que el
+   texto ya tiene: los dos billetes y el «Nada». Es su razón, dicha una vez y en voz alta.
+4. **La casa no vota, no crea regla y no apunta la razón.** Lo que se hace con lo que él dice sigue
+   sin estar escrito, y el acta **no recoge la queja**: «Se cuenta nueve. Se cierra a las ocho y
+   cincuenta».
+5. **La hora y la brevedad del acta son la única prueba del coste.** La sesión se cierra a las ocho y
+   cincuenta —antes que las dos sesiones anteriores— y el acta no tiene más que la cuenta y la hora:
+   nada recoge lo dicho.
+6. **El Servidor gasta E-S-15 (tres frases)** y no se defiende; Boomer de la silla **no retira lo que
+   dijo** y **no vuelve a mirarlo** cuando habla.
+
+**Lo que no puede hacer.** Repetir **I.19** (disidencia con voto y motivo), **I.23** (lo que no se
+apunta), **I.28** (de quién es la frase y las letras del cuaderno), **I.26** (la lectura del papel),
+**I.29** (el cuadrante y el cajón), **I.30** (el bote, los cuarenta y el tachón) ni **I.7** (la cuenta
+y el domingo). No convertir la queja en **juicio** ni en el comienzo de una institución: el concilio es
+II.4 y aquí no hay tribunal, ni acusación formal, ni acuerdo. No añadir personas (decisión 54), no
+inventar nombres, no nombrar ausentes, no usar la primera persona (55). No narrar la división, las
+salidas, la plaga, 2008 ni el anuncio; no abrir la caja cuarta; no tocar C-8 a C-12 —el guardarraíl no
+se nombra— y no gastar E-S-4 a E-S-7. **Guarda principal: lo que él dice no se cuenta como un servicio
+ni como una traición; la queja es de uno y se queda en uno.**
+
+**Decisiones que el capítulo necesita del autor: ninguna.** Cinco **elecciones locales**, sujetas a
+revisión: (1) la sesión es el **17-XII**, jueves siguiente a I.30; (2) **Milenial de la pregunta**
+intenta la cuenta y le sale **cero**, no por silencio sino por regla; (3) **Boomer de la silla** dice
+que habla mucho y no pone, con el motivo de I.30; (4) **no se vota, no se crea regla y el acta no lo
+recoge**; (5) **E-S-15, tres frases**, y el acta es la **vigesimotercera**, cerrada a las **ocho y
+cincuenta**.
+
+**Presupuesto: 3.025 palabras.** Plan de secciones: **1.** La cuenta que no hay (~650); **2.** El que no
+pone (~750); **3.** Habla mucho (~700); **4.** Las tres frases (~600); **5.** El acta (~325).
+
+**Corregido al escribir (decisión 194).** La elección local (2) decía que la cuenta le sale **cero**;
+escrito, le sale **«no consta»**, que es más exacto y no cambia la materia: cero es una cifra y lo que
+falta es el dato —no hay papel donde conste—. Los rollos de las semanas del 26-XI, el 3-XII y el 10-XII
+**se cortaron el domingo**, así que el único guardado es el del **19-XI**, el jueves en que él no habló.
+Se cambió además la segunda frase de E-S-15 para que **nadie use la primera persona** en boca propia
+(regla de la casa, I.26): «no se me puede cobrar» pasa a «no se cobra». Se escribe con **3.338 palabras**
+(+10,3 %), 5 secciones, **3,3 % de citas**, 0 errores y 0 avisos.
+
 ---
 
 
@@ -3903,6 +4045,7 @@ Dios (criterio de fracaso). Registro de lo dicho y lo reservado:
 
 | E-S-13 | Las tres frases de I.29: «Lo que se votó está en un papel suelto. Lo que se cumple está en la puerta» / «El cuadrante no dice por qué se escribe. Dice cuándo» / «Lo que se tira, se tira con lo que lleva escrito» | I.29 | dicho |
 | E-S-14 | Las tres frases de I.30 (dossier): «La libreta dice cuánto falta. No dice de quién» / «Si se pregunta quién falta, se apunta quién falta. Y apuntar es cobrar» / «Lo que pone otro no paga: cambia de deudor» | I.30 | dicho |
+| E-S-15 | Las tres frases de I.31: «No pongo y no voto. No ocupo silla» / «Lo que digo no se apunta, y lo que no se apunta no se cobra» / «Hablo porque puedo. No porque sirva» | I.31 | dicho |
 
 **I.19 no usa ninguna:** El Servidor está y no habla. La decisión 124 permite explicaciones
 amplias, no las obliga; se reservan E-S-4 a E-S-7. **I.20 usa una** (E-S-8, decisión 136): El
@@ -3922,7 +4065,10 @@ del papel que se cumple, dice que el cuadrante no dice por qué y señala lo que
 se tira; su coste es que **la hoja del año pasado no se tira** y el cajón queda con una de más para
 enero. **I.29 aprobado** (decisión 187) tras la revisión de la 186. **I.30 escrito** (decisión 189) con dossier
 en §0 duotricies (188): gasta **E-S-14** (tres frases) y construye **la deuda sin pago vicario**, el fruto
-de la tabla de `ESTRUCTURA.md` que estaba sin usar. Pendiente de revisión del autor. El resto del párrafo
+de la tabla de `ESTRUCTURA.md` que estaba sin usar. **Aprobado** (decisión 192). **I.31** abre dossier en §0 trestricies (193): paga la tercera guarda
+de la 148 —alguien dice que habla mucho— y gasta **E-S-15** (tres frases), sin votación y sin regla
+nueva; **escrito** (194) con 3.338 palabras, sin prácticas E-05 y con el acta sin la queja: **la hora es
+lo único que deja ver el coste**. El resto del párrafo
 siguiente se conserva como estado de I.22.
 Queda **I.24** para cerrar el bloque I.2, y con él cambia el régimen del habla (apartado siguiente).
 **I.23** (dossier en §0 quinvicies, decisión 149; escrito en la 150) es el primer capítulo del régimen
@@ -4275,6 +4421,9 @@ no como frase nueva.
 | 189 | Escritura | **I.30 «Lo que falta» escrito**, sexto del bloque I.3 y **tercero de la regla de 174**: **3.102 palabras** (+2,5 % sobre 3.025), 5 secciones, **3,5 % de citas**, 0 errores y 0 avisos. Jueves **10-XII-2026**, leña en **setenta**, cuadrante de diciembre en la puerta. El **viernes cuatro**, al abrir el bote, Equis del registro escribe trescientos veinte por costumbre y después cuenta doscientos ochenta: **tacha la entrada** —el primer tachón en esa columna en seis años, y sin nota, porque la libreta no tiene márgenes—. La casa hace la cuenta (ocho por cuarenta) y sabe que **faltan cuarenta**; **no puede saber de quién**, porque la columna no lleva nombres y porque preguntar es apuntar. La regla que existe para esto —«si alguien no llega un mes, se dice», de I.7— **no se cumple: nadie lo dice**. Se recuenta, se miran los céntimos y el reparto en montones, se lee el acta del once de junio de la quinta columna que no salió («No sale»), y la propuesta de preguntar uno por uno se queda sin votar porque lo que no se contesta no se vota. **Boomer de la silla** pone dos billetes de veinte y la casa **no los acepta**: lo que pone otro no paga, cambia de deudor. Coste escrito: el **café** pasa de dos paquetes a uno y el **jabón** de dos a uno en la lista de la compra grande. Acta **vigesimosegunda**: «Se cuenta el dinero. Faltan cuarenta. No se pregunta quien». **El Servidor gasta E-S-14 (tres frases)**. **30/126 capítulos, 91.286 palabras**; bloque I.3 en 19.082 | 2026-12-12 | Cierra la 188 y sigue la 187. Sirve a **M-2** con **M-3** y **M-1** de fondo. **Fruto: la deuda sin pago vicario**, hasta ahora sin usar en el libro. Sin práctica E-05 (P3, P4 y P9 gastadas). **E-S-4 a E-S-7 siguen reservadas**. Continuidad: el bote de garbanzos y la libreta de tapas negras con sus cuatro columnas (I.7), el acta del 11-VI y la quinta columna que no salió seis a tres (I.7), «mío» al lado de una silla (I.6), el cuadrante de diciembre y el celo de las dos esquinas (I.17, I.24, I.25, I.29), el acta vigesimoprimera leída (I.29), la leña del 1-X contada por Zeta de los no consta, el frío en el suelo (I.29), el acta vigésima y la regla de no apuntar a quién (I.28). **Corrección al dossier (188):** los cinco euros de la 188 eran una lectura equivocada de I.7 —la cuota es de cuarenta euros **por persona** y la entrada son trescientos veinte—, así que lo que falta son **cuarenta**, y el acta dice «Se cuenta el dinero» y no «Se cuentan cuarenta». No se nombra a ningún ausente, no se insinúa quién falta, no se conecta la caja con la leña, no se toca C-8 a C-12 y no se roza el archivo del primer año (actas 1-14; la salida del 12-XII está en I.3 §4). **Pendiente de revisión del autor** |
 | 190 | Soporte | **Copia de seguridad de la v67 en el USB**, ya con I.29 revisado y aprobado (186-187) e I.30 escrito (189). `bundle/los-archivos-2026-12-12-v67.bundle` (`HEAD` = `5b62632`, **204 commits**, verificado y **clonado de prueba**: 30/126, 91.286 palabras, 0 errores y 0 avisos), `materiales/los-archivos-2026-12-12-v67-materiales.tar.gz` (30 ficheros) y `-sinopsis.tar.gz` (**8 ficheros**), y `-AGENTS.md` copiado del fichero de instrucciones | 2026-12-12 | `nk respaldo --etiqueta v67 --version 67` para el bundle y el tar de materiales (movidos a `bundle/` y `materiales/`), tar de `SINOPSIS/` y copia del `AGENTS.md` hechos a mano, y `hashes/los-archivos-2026-12-12-v67.sha256` con **rutas relativas al USB** (`sha256sum -c` comprobado desde `/mnt/usb`: los cuatro OK). El medio queda del v31 al v67. El clon de prueba **no trae `SINOPSIS/`**, como debe. No toca manuscrito, canon ni cifras |
 | 191 | Canon | **Corrección: la salida del 12-XII no es de 2026, es del primer diciembre de la casa.** Al preparar I.30 (decisión 188) se anotó que *la noche de la silla* —la salida de **Equis de la carta** el 12-XII— caía dos días después de la sesión del 10-XII-2026 y quedaba como decisión abierta del bloque. **No es así:** el 12-XII es el del **primer año del archivo** (acta 12: «Se rompe la silla 12. No hay tornillo»), la salida la narra **I.3 §4** (decisión 50, con la 59: «la noche del 12-XII no se re-narra») y la casa lleva siendo **nueve** desde el 12-II, con las dos bajas contadas en la decisión 54 | 2026-12-12 | Sin consecuencias sobre ningún texto: **I.3 no se toca e I.30 no se toca**. Corregidos el párrafo del dossier de I.30 (§0 duotricies), las notas de las 188 y 189, el puntero de §0, `BITACORA.md` y el `AGENTS.md` de `/home/pasadesa/.pi/agent`. La cronología del archivo queda como estaba: acta 1 (3-X), acta 12 (12-XII, nueve asistentes y la silla rota), acta 13 (ocho y una raya) y armisticio del 19-XII |
+| 192 | Escritura | **I.30 «Lo que falta» aprobado** por el autor («I.30 ya está revisado»). Se cierra con las **3.102 palabras** (+2,5 % sobre 3.025), 5 secciones, **3,5 % de citas**, 0 errores y 0 avisos, y queda como **sexta pieza del bloque I.3 «La comunidad»** | 2026-12-16 | Cierra la 189. Aprobación sin correcciones: el tachón en la columna de la entrada —el primero en seis años— y sin nota, los cuarenta que faltan sin dueño, el billete de veinte de Boomer de la silla rechazado, el café y el jabón rebajados en la lista y **E-S-14 en tres frases**. **30/126 capítulos, 91.286 palabras**; bloque I.3 en 19.082 sobre 60.500. Se desbloquea **I.31**, séptimo del bloque; **P3, P4 y P9 siguen gastadas** |
+| 193 | Escritura | **Dossier de I.31 «El que no pone» preparado** (§0 trestricies), séptimo del bloque I.3 «La comunidad». Da la vuelta al objeto del bloque: no mira un papel de la casa sino **lo que cuesta la voz sentada en la cabecera**. Desde I.28 él habla todas las semanas y la casa dijo que llevaría «una cuenta»; tres semanas después la cuenta **no existe**, porque en I.23 se decidió no apuntar lo que dice y en I.28 de dónde sale lo que se repite: **no es que no hable, es que no consta**. Gasta la tercera guarda de la 148 —«alguien dice que habla mucho»— con un motivo escrito: **Boomer de la silla**, que en I.30 puso dos billetes de veinte y recibió «Nada», dice que habla mucho y no pone. La casa **no vota, no crea regla y no recoge la razón**; el acta vigesimotercera solo dice «Se cuenta nueve» y **la hora —las ocho y cincuenta, antes que las dos anteriores— es la única prueba del coste**. **El Servidor gasta E-S-15 (tres frases)** y no se defiende | 2026-12-16 | Cierra la 192. Sirve a **M-3** (el coste y la disidencia) como principal, con **M-2** y **M-1** de fondo —M-1 del revés: lo que no consta no es la prueba, es lo que produce su habla—; **M-4** sigue en I.4, **M-5** en I.5 y **M-6** en II.1. Sin práctica E-05 (P3, P4 y P9 gastadas; tope de tres en el bloque). **E-S-4 a E-S-7 siguen reservadas.** Presente: jueves **17-XII-2026**, leña en **setenta y siete**, cuadrante de diciembre en la puerta. No repite I.7 (la cuenta y el domingo), I.19 (disidencia con voto), I.23 (lo que no se apunta), I.26, I.27, I.28, I.29 ni I.30; no añade personas, no nombra ausentes, no convierte la queja en juicio —el concilio es II.4— y no toca C-8 a C-12. **Guarda principal: lo que él dice no se cuenta como servicio ni como traición.** **No se escribe hasta que el autor lo ordene** |
+| 194 | Escritura | **I.31 «El que no pone» escrito**, séptimo del bloque I.3 y **cuarto de la regla de 174**: **3.338 palabras** (+10,3 % sobre 3.025), 5 secciones, **3,3 % de citas**, 0 errores y 0 avisos. Jueves **17-XII-2026**, leña en **setenta y siete**. Por la mañana, Milenial de la pregunta sube al taller a hacer la cuenta prometida el 26-XI y le sale **«no consta»**: el acta no lleva palabras, las letras «D/A/N» dicen de dónde sale el renglón y no de quién es, y el único rollo guardado es **el del 19-XI, el jueves en que no habló** (los demás se cortaron el domingo). En la sesión, **Boomer de la silla** dice que puso cuarenta delante de todos y recibió «Nada», y que **habla mucho y no pone**; su razón es que no hay dónde mirar si lo que él dice sirve. La casa no vota, **no escribe regla** y no apunta la razón: apuntar lo que dice haría la carpeta suya (I.26). **E-S-15, tres frases**, y **no se defiende**: «No pongo y no voto. No ocupo silla» / «Lo que digo no se apunta, y lo que no se apunta no se cobra» / «Hablo porque puedo. No porque sirva». Acta **vigesimotercera**: «Se cuenta nueve. Se cierra a las ocho y cincuenta», sin la queja, sin la razón y sin las frases; **la hora es lo único que deja ver el coste**. El rollo de la noche se pide y se guarda en la caja segunda, al lado del otro, con las horas y sin nombre. **31/126 capítulos, 94.624 palabras**; bloque I.3 en 22.420 sobre 60.500 | 2026-12-17 | Cierra la 193. Sirve a **M-3** como principal, con **M-2** y **M-1** de fondo (M-1 del revés: lo que no consta no es la prueba, es lo que produce su habla). Sin práctica E-05 (P3, P4 y P9 gastadas). **E-S-4 a E-S-7 siguen reservadas.** **Corregido respecto del dossier:** la cuenta da **«no consta»** y no «cero», y la segunda frase de E-S-15 se ajusta a «no se cobra» para no usar la primera persona en boca propia (regla de la casa, I.26). Continuidad: el rollo del 19-XI y las diez líneas con hora (I.28), las letras «D», «A» y «N» del cuaderno azul y las catorce letras (I.28), «no se apunta lo que dice» (I.23), «si las marco yo, el papel es mío y no vuestro» (I.26), el «Nada» de I.30 y los dos billetes de veinte, la libreta con el tachón en la entrada, el margen que es de los papeles de fuera (I.23), el cuadrante de diciembre y el celo de las dos esquinas, el dibujo de Alfa, la leña del 1-X con Zeta de los no consta, Alfa que dejó de preguntar (I.26), las dos frases de abrir y cerrar (I.13). No añade personas, no inventa nombres, **no nombra ausentes ni insinúa quién falta**, no convierte la queja en juicio —el concilio es II.4— y no toca C-8 a C-12. **Guarda principal: lo que él dice no se cuenta como servicio ni como traición.** **Pendiente de revisión del autor** |
 
 ---
 
