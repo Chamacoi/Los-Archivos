@@ -1594,3 +1594,33 @@ su dossier.
   del archivo:** ese 12-XII es el del primer diciembre de la casa (acta 12, la silla 12 rota). La salida
   está narrada en I.3 §4 y no se re-narra (decisión 59). Corregidos el dossier, las notas de 188 y 189,
   el puntero de §0, esta bitácora y el `AGENTS.md`. Ningún capítulo se toca.
+
+## v68 — 2026-12-16/17: I.30 aprobado, I.31 escrito y revisado, S-08 y el género, cierre
+
+- **I.30 «Lo que falta» aprobado** (decisión 192, «I.30 ya está revisado») con las 3.102 palabras, 5
+  secciones y 3,5 % de citas. **Dossier de I.31** preparado (193) y **I.31 «El que no pone» escrito**
+  (194), séptimo del bloque I.3: la cuenta que la casa prometió el 26-XI da **«no consta»**, Boomer de
+  la silla dice que **habla mucho y no pone**, la casa no vota ni apunta la razón, **E-S-15 en tres
+  frases** y el acta vigesimotercera solo deja ver el coste en la hora. **3.338 palabras.**
+- **I.31 revisado** (195) con la parrilla: siete arreglos mínimos —la caja primera no está en el
+  taller, el cierre no repite el de I.29, la hora de abrir se llevó hasta octubre, el rollo del 19-XI
+  recupera sus diez líneas, las letras del cuaderno azul son de Milenial de la copia, fuera el
+  «verbo» de I.30 y la cartera es «traída»—. Cierra en **3.289 palabras** (+8,7 %), 3,3 % de citas,
+  0 errores y 0 avisos. **Pendiente de aprobación.**
+- **S-08 registrada** (decisiones 196 y 197), dictado del autor en una pausa «para explicar como
+  sinopsis»: **la salida del apocalipsis de la IA es el principio de la religión**, con variantes
+  expresivas admitidas, y **la ciencia le da a la religión un porqué, que es lo único que necesita la
+  fe**. Se anota como precisión de **F** y no como canon (no se crea C-13); cuatro huecos quedan
+  abiertos al autor. Y el **género: ensayo desde el principio**, sin viraje que anotar.
+- **Régimen de escritura**: las decisiones quedan donde las lee quien escribe un capítulo —
+  `MANUSCRITO/00-LEEME.md` § «Régimen vigente del texto» y `escritura/PROMPTS/03-capitulo.md`—, con las
+  guardas (no hallazgo científico, la palabra «religión» no entra, la IA es suelo y no quien conduce,
+  El Servidor habla con techo de 8 frases y 8 %). **Ningún capítulo aprobado se reescribe.** El
+  00-LEEME se pone al día hasta I.31 y se anota una falta del registro: **no hay fila de aprobación de
+  I.24** (escrita en la 154), aunque el puntero la da por aprobada.
+- **Cierre (decisión 198)** por orden del autor («cierra el git 'los-archivos'»), con **nada pendiente
+  en el árbol** y push `0bf6280..fb915cb` (tres commits: 195, 196-197 y el régimen). **31/126
+  capítulos, 94.575 palabras**, 0 errores y 0 avisos; bloque I.3 en 22.371 sobre 60.500. **Sin copia
+  nueva al USB:** el bundle del medio es el `v67` (`HEAD` = `5b62632`) y no lleva ni I.31 ni nada de
+  esta sesión; la próxima copia es la **v68** con `nk respaldo --etiqueta v68 --version 68`.
+  Próximo arranque: **aprobación de I.31** y, aprobada, **dossier de I.32** (octavo del bloque I.3).
