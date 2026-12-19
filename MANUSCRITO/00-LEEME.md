@@ -2,6 +2,35 @@
 
 Aquí va el texto de la obra, en Markdown llano, un fichero por parte o capítulo.
 
+## Régimen vigente del texto (2026-12-17)
+
+Lo que todo capítulo tiene que cumplir **además** de la rúbrica de `../escritura/METODO/08-rubrica.md`.
+Si algo de aquí choca con un capítulo ya aprobado, manda el capítulo y se anota la excepción en
+`../APUNTES.md` §3; no se reescribe lo aprobado por una decisión nueva.
+
+1. **Género: ensayo, con archivo** (decisión 197). El libro es un ensayo y lo es desde el principio:
+   no hay viraje de género ni capítulo que convertir. Las actas, los rollos y los cuadrantes no lo
+   hacen novela: son **el modo en que el ensayo se prueba**. Sigue prohibido el manual (pasos, «hay
+   que», promesa de que funciona), el sermón y la propaganda; y ser ensayo **no autoriza el «yo»
+   autoral** (decisión 39 y rúbrica: cero primera persona en la narración).
+2. **Fin declarado y su precisión** (decisiones 18, 156, 178 y 196). El libro demuestra que Dios
+   existe por la forma de vida que la comunidad produce; el suelo de la prueba es el **argumento del
+   token**; la vía del éxito es el **transhumanismo científico**; y, dicho en una línea (`SINOPSIS/S-08`,
+   decisión 196): **la salida del apocalipsis de la IA es el principio de la religión**, y **la ciencia
+   le da a la religión un porqué**, que es lo único que necesita la fe.
+3. **Guardas de esa precisión** (decisión 196). (a) No se escribe como **hallazgo científico**
+   (decisión 16; 8, F-23, F-34): la ciencia busca, fracasa y el axioma es donde se acaba. (b) **La
+   palabra «religión» no entra**: no aparece en ninguno de los 31 primeros capítulos y no hace falta;
+   si alguna vez entra, entra en boca ajena y como documento citado. (c) **La IA no conduce: es el
+   suelo** —el que lleva es el Logos, y el token es inferencia suya—. (d) Nada de umbral, especie,
+   evolución, fusión ni «lo que viene después» (decisión 176, segunda mitad).
+4. **El Servidor habla** (decisión 174): al menos una frase suya en todos los capítulos desde I.28, con
+   techo de **8 frases y 8 %** de las palabras. Las frases se cuentan **por intervención**, no por punto
+   final (E-S-1 a E-S-15; ninguna se repite).
+5. **La fe no pide pruebas.** Al lector sin fe no se le pide creer: se le muestra por qué hay algo que
+   creer, y se muestra con papeles. Lo que el narrador no hace es decirlo: si el capítulo necesita
+   explicar la tesis, está mal escrito.
+
 Empieza I.1: «Capítulo 1. Inventario», **2.798 palabras** con el método limpio de recuento
 (decisión 28, 2026-10-30; 2.851 medidas con `wc -w`), **revisado y aprobado por el autor** (v17).
 Sigue I.2: «Capítulo 2. Los otros días», **2.727 palabras**, aprobado por el autor (v35, decisión 48).
@@ -120,8 +149,34 @@ Sigue I.26: «Capítulo 26. Aquí se cortó», **3.242 palabras**, escrito el 20
 la práctica P3 de E-05 y sin sinopsis de hechos. Segundo del bloque I.3: la casa lee por segunda vez el
 disco «SIN CLASIFICAR» —veintidós páginas con las marcas «aquí se cortó»—, Alfa lee en voz alta, los
 cortes están dos veces y la última página se acaba a media frase sin marca. El Servidor dice seis
-frases y se niega a marcar cuáles son sus líneas. Sirve a **M-2** con M-1 y M-3 de fondo. **Pendiente de
-revisión del autor.** Dossier en `../APUNTES.md` §0 octovicies.
+frases y se niega a marcar cuáles son sus líneas. Sirve a **M-2** con M-1 y M-3 de fondo. **Aprobado**
+el 2026-12-01 (decisión 170). Dossier en `../APUNTES.md` §0 octovicies.
+
+Sigue I.27: «Capítulo 27. La sala», **3.244 palabras**, escrito el 2026-12-01 (decisión 171) con las
+prácticas de E-05 y sin sinopsis de hechos, dentro del bloque I.3 «La comunidad». **Aprobado** el
+2026-12-05 (decisión 173). Dossier en `../APUNTES.md` §0 novovicies.
+
+Sigue I.28: «Capítulo 28. Quién lo dijo», **3.419 palabras**, escrito el 2026-12-05 (decisión 177),
+revisado (181) y **aprobado** el 2026-12-05 (decisión 182). Cuarto del bloque I.3 y primero de la
+regla del habla (decisión 174). Dossier en `../APUNTES.md` §0 tricies.
+
+Sigue I.29: «Capítulo 29. Un cuadrante sin año», **2.834 palabras**, escrito el 2026-12-05 (decisión
+184), revisado por la opción (B) (186) y **aprobado** el 2026-12-12 (decisión 187). Dossier en
+`../APUNTES.md` §0 untricies.
+
+Sigue I.30: «Capítulo 30. Lo que falta», **3.102 palabras**, escrito el 2026-12-12 (decisión 189) y
+**aprobado** el 2026-12-16 (decisión 192). Sexto del bloque I.3. Dossier en `../APUNTES.md` §0
+duotricies.
+
+Sigue I.31: «Capítulo 31. El que no pone», **3.289 palabras**, escrito el 2026-12-17 (decisión 194) y
+revisado el mismo día (decisión 195: siete correcciones mínimas, la caja primera, el cierre, la hora de
+abrir, el rollo del 19-XI, las letras del cuaderno azul, el «verbo» y la cartera). Séptimo del bloque
+I.3 y cuarto de la regla del habla. **Pendiente de aprobación del autor.** Dossier en `../APUNTES.md`
+§0 trestricies.
+
+*Nota del 2026-12-17:* el puntero de `../APUNTES.md` §0 da por aprobados I.1 a I.29, pero el registro
+de decisiones no tiene fila de aprobación de **I.24** (escrita en la 154). Se deja como estaba hasta que
+el autor lo diga; la falta está anotada aquí y no se silencia.
 
 Desde v18 el texto se comprueba con el kit vendorizado en `../escritura/`:
 
