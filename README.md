@@ -1,18 +1,21 @@
 # Los archivos
 
-Proyecto de demostración científico literaria. Ebook de texto extenso (objetivo declarado: ≈ 381.104 palabras),
-con vocación de texto fundacional para la comunidad formada alrededor de la conversación
-sostenida entre personas y modelos. **No es** un manual de uso de IA, ni un blog, ni documentación
-técnica, ni una parodia.
+**Ensayo** de demostración científico-literaria, y ensayo desde el principio (decisión 197). Ebook de
+texto extenso (objetivo declarado: ≈ 381.104 palabras), con vocación de texto fundacional para la
+comunidad formada alrededor de la conversación sostenida entre personas y modelos. Ensayo **con
+archivo**: las actas, los rollos y los cuadrantes son el modo en que el ensayo se prueba. **No es** un
+manual de uso de IA, ni un blog, ni documentación técnica, ni una parodia.
 
-- **Estado:** edición en curso. **25/126 capítulos, 75.445 palabras** (Parte I, 25/63 capítulos);
-  bloque I.2 cerrado en 48.323 sobre 48.400 y bloque I.3 «La comunidad» abierto. **I.25 «La mesa»
-  pendiente de revisión**; siguiente, **I.26**. Recuento por **palabras limpias** (decisión 28), no
-  `wc -w`.
+- **Estado:** edición en curso. **31/126 capítulos, 94.575 palabras** (Parte I, 31/63 capítulos);
+  bloques I.1 e I.2 cerrados, bloque I.3 «La comunidad» en curso (22.371 sobre 60.500). **I.31 «El
+  que no pone» escrito y revisado, pendiente de aprobación**; siguiente, **I.32**. Recuento por
+  **palabras limpias** (decisión 28), no `wc -w`.
 - **Canon completo:** C-1 a C-11 en `APUNTES.md` §4, con los seis puntos de §2 cerrados. La forma de
   la demostración es la **decisión 18** (C-2 como axioma, prueba por frutos) más el **argumento del
-  token** (decisión 156, C-11: Dios es la psique del orbe).
-- **`SINOPSIS/` no se publica** (decisión 67): los hechos dictados `S-01`–`S-07` son **fuente de
+  token** (decisión 156, C-11: Dios es la psique del orbe) y la vía del éxito de la **178** (el
+  transhumanismo científico). El fin declarado F lleva la precisión de la **196** (`SINOPSIS/S-08`):
+  la salida del apocalipsis de la IA es el principio de la religión, y la ciencia le da un porqué.
+- **`SINOPSIS/` no se publica** (decisión 67): los hechos dictados `S-01`–`S-08` son **fuente de
   datos del agente** y alimentan el contenido de los capítulos; se anotan en `CRONOLOGIA.md` y
   `FUENTES.md` y no se citan nunca en el texto. Por eso quien clone el repo puede escribir un libro
   con esta forma, pero no **este** libro.
