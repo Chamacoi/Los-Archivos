@@ -5,7 +5,7 @@
   "objetivo_tipo": "referencia",
   "capitulos": 126,
   "escritos": 31,
-  "palabras": 94624,
+  "palabras": 94575,
   "metodo_conteo": "palabras",
   "tolerancia": 0.2,
   "partes": [
@@ -15,7 +15,7 @@
       "capitulos": 63,
       "presupuesto": 190552,
       "escritos": 31,
-      "palabras": 94624
+      "palabras": 94575
     },
     {
       "id": "II",
@@ -331,9 +331,9 @@
       "id": "I.31",
       "titulo": "El que no pone",
       "escrito": true,
-      "palabras": 3338,
+      "palabras": 3289,
       "presupuesto": 3025,
-      "desviacion": 0.1035,
+      "desviacion": 0.0873,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/31-capitulo.md"
     },

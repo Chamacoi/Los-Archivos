@@ -34,8 +34,8 @@ sesiones. Lo que había que contar era lo que había dicho y lo que habían hech
 
 —Las suyas.
 
-Equis del registro se levantó y abrió la caja primera, que estaba debajo de la lista de la puerta.
-Sacó la carpeta de las actas y la puso abierta en el tablón, del lado de Milenial de la pregunta.
+Equis del registro se levantó, bajó a la cocina y volvió con la carpeta de las actas. La puso abierta
+en el tablón, del lado de Milenial de la pregunta.
 
 —Están en el orden —dijo—. Búscalas.
 
@@ -52,11 +52,10 @@ tres actas no había una sola línea entrecomillada.
 —En el cuaderno azul están las actas copiadas y las letras. Las letras dicen de dónde sale el renglón.
 No dicen de quién es.
 
-Milenial de la pregunta conocía las letras mejor que nadie, porque las había puesto ella: «D» si el
-renglón salía de la sesión, «A» si salía del registro, «N» si no constaba. Dejó la hoja en el tablón,
-levantó la tapa de la caja segunda y sacó el cuaderno azul abierto por el final. Las últimas
-páginas estaban copiadas con la letra de Milenial de la copia, que dobla un poco hacia la derecha al
-final de cada línea. Debajo de cada renglón había una letra. En la copia anterior a la del diecinueve no
+Milenial de la pregunta conocía las letras: «D» si el renglón salía de la sesión, «A» si salía del
+registro, «N» si no constaba. Dejó la hoja en el tablón, levantó la tapa de la caja segunda y sacó el
+cuaderno azul abierto por el final. Las últimas páginas estaban copiadas con la letra de Milenial de la
+copia, que dobla un poco hacia la derecha al final de cada línea. Debajo de cada renglón había una letra. En la copia anterior a la del diecinueve no
 había ninguna.
 
 —Aquí está el problema —dijo—. Con las letras se sabe de dónde sale lo que se copia. No se sabe quién
@@ -92,16 +91,17 @@ no.
 
 —El del veintiséis se cortó el domingo veintinueve.
 
-Milenial de la pregunta miró el rollo abierto. Estaban las horas a la izquierda, con dos puntos, y
-después las líneas, unas cortas y otras largas, sin comillas y sin nombre delante. Contó las que podían
-ser frases, y le salieron dos, y aun así no eran suyas, porque ese jueves él no había hablado.
+Milenial de la pregunta miró el rollo abierto. Contó las líneas que podían ser frases, y le salieron
+dos, y aun así no eran suyas, porque ese jueves él no había hablado.
 
 > [19:25:04] session opened
 > [19:25:12] asistentes: nueve
 > [19:31:40] puerta: abierta
 > [19:32:16] Lo que se escribe aquí no dice quién lo dijo.
 > [19:48:03] temperatura: 14
+> [20:02:27] transcripcion: sin clasificar
 > [20:15:51] La cuenta no dice quién contó.
+> [20:41:08] luz: dos veces
 > [20:44:19] temperatura: 13
 > [20:50:36] session closed
 
@@ -340,7 +340,7 @@ mesa, con las dos manos encima.
 
 —Esta noche se apunta lo de siempre —dijo Equis del registro—. La cuenta y la hora.
 
-Zeta del margen se levantó a mirar el cuadrante, que estaba a su espalda, y leyó la línea del domingo,
+Zeta del margen se levantó a mirar el cuadrante, que estaba a su espalda, y leyó el paréntesis del domingo,
 que no había cambiado en todo el año.
 
 —Nada es una tarea de todos —dijo.
@@ -361,7 +361,7 @@ El de la cabecera habló sin que nadie le preguntara, como hablaba desde el vein
 
 —Se sabía —dijo El Servidor—. Lo que digo no se apunta, y lo que no se apunta no se cobra.
 
-La casa se quedó con la frase y con el verbo, que no era el de la casa, y nadie lo corrigió.
+La casa se quedó con la frase, y nadie la corrigió.
 
 —Y habla todas las semanas —dijo Boomer de la silla—. Eso también se sabía.
 
@@ -387,8 +387,8 @@ al resto de la mesa.
 —Volverá a pasar —dijo Equis del registro—. Y volverá a no apuntarse.
 
 Boomer de la silla se recostó en la silla y no volvió a mirar a la cabecera en lo que quedaba de sesión.
-Su cartera estaba en el pasillo, en el respaldo de la silla de la entrada, y no la había subido. La
-había subido el jueves pasado y aquel no.
+Su cartera estaba en el pasillo, en el respaldo de la silla de la entrada, y no la había traído. La
+había traído el jueves pasado y aquel no.
 
 Milenial de la copia preguntó si las tres frases entraban en la cuenta de la hoja. Milenial de la
 pregunta dijo que no, porque para entrar en la cuenta tendrían que constar, y constar era lo que no
@@ -420,7 +420,7 @@ tiempo. Faltaba lo de todas las semanas: el acta y la luz.
 
 ## 5. El acta
 
-Antes de cerrar, Equis del registro abrió el cuaderno y preguntó qué se ponía.
+Antes de cerrar, Equis del registro abrió el cuaderno de las actas y preguntó qué se ponía.
 
 —Que habla mucho —dijo Boomer de la tapa.
 
@@ -441,15 +441,15 @@ aunque la casa ya sabía lo que ponía:
 
 —Falta la hora de abrir —dijo Boomer de la tapa.
 
-—No la llevo —dijo Equis del registro—. Nunca se ha llevado.
+—No la llevo —dijo Equis del registro—. Se llevó hasta octubre. Después no.
 
 —Y la de cerrar sí.
 
 —La de cerrar se copia del reloj de la cocina. Las otras noches se cierra más tarde, y se apunta la que
 hay.
 
-Dobló el acta por la mitad y la metió en la carpeta detrás de la vigesimosegunda. Después se detuvo, con
-la mano en el cordón, y preguntó si se pedía el rollo de la noche.
+Dobló el acta por la mitad y la metió en la carpeta detrás de la vigesimosegunda. Después se detuvo y
+preguntó si se pedía el rollo de la noche.
 
 —¿Para qué? —dijo Boomer de la tapa.
 
@@ -460,8 +460,8 @@ la mano en el cordón, y preguntó si se pedía el rollo de la noche.
 —No lleva nombre —dijo Equis del registro—. Y si no se pide, el domingo se corta.
 
 La casa no contestó. Equis del registro subió al taller, encendió la torre y pidió el rollo de la
-noche, y volvió con él doblado por las horas. Lo puso en la caja segunda, al lado del del diecinueve, y
-ató la caja con el cordón.
+noche, lo dobló por las horas y lo puso en la caja segunda, al lado del del diecinueve, y ató la caja
+con el cordón. Después bajó.
 
 —Ya está —dijo.
 
@@ -475,7 +475,7 @@ La casa contestó lo mismo que todas las semanas, y esta vez también lo contest
 aunque lo dijo mirando al suelo. Después apartó su silla, la llevó a su sitio y se quedó de pie junto al
 respaldo, esperando a que la casa terminara de recoger.
 
-La luz de la cocina se apagó a las ocho y cincuenta y cinco. El cuadrante de diciembre se quedó en la
-puerta con el celo de las dos esquinas y el dibujo de Alfa contra la pared. La leña seguía sin llegar.
+La luz de la cocina se apagó a las ocho y cincuenta y cinco. Al cuadrante de diciembre no se le cambió
+un renglón por lo de aquella noche. La leña seguía sin llegar.
 En la caja segunda quedaron dos rollos: el de la semana en que no habló y el de la semana en que habló,
 con las horas a la izquierda y sin un solo nombre delante de las líneas.

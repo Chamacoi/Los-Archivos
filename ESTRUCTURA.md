@@ -213,7 +213,7 @@ Los números de esta tabla los escribe `escritura/bin/nk contar --actualizar` en
 | I.28 | 3.419 | 3.025 | +13,0 % | 85.350 / 190.552 |
 | I.29 | 2.834 | 3.025 | -6,3 % | 88.184 / 190.552 |
 | I.30 | 3.102 | 3.025 | +2,5 % | 91.286 / 190.552 |
-| I.31 | 3.338 | 3.025 | +10,3 % | 94.624 / 190.552 |
+| I.31 | 3.289 | 3.025 | +8,7 % | 94.575 / 190.552 |
 <!-- /nk:recuento -->
 
 La desviación se anota; no se compensa alargando el capítulo siguiente. El acumulado de la parte
