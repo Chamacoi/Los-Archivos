@@ -171,8 +171,14 @@ duotricies.
 Sigue I.31: «Capítulo 31. El que no pone», **3.289 palabras**, escrito el 2026-12-17 (decisión 194) y
 revisado el mismo día (decisión 195: siete correcciones mínimas, la caja primera, el cierre, la hora de
 abrir, el rollo del 19-XI, las letras del cuaderno azul, el «verbo» y la cartera). Séptimo del bloque
-I.3 y cuarto de la regla del habla. **Pendiente de aprobación del autor.** Dossier en `../APUNTES.md`
+I.3 y cuarto de la regla del habla. **Aprobado** el 2026-12-21 (decisión 202). Dossier en `../APUNTES.md`
 §0 trestricies.
+
+Sigue I.32: «Capítulo 32. Un jueves más», **2.902 palabras**, escrito el 2026-12-21 (decisión 203).
+Octavo del bloque I.3 y quinto de la regla del habla. Jueves 24-XII-2026, la leña en ochenta y cuatro;
+la calle cerrada, **Alfa pregunta qué día es** y la casa no tiene nombre para los días de fuera;
+**asisten ocho**, la raya en el renglón del que no está y **E-S-16 en tres frases**. **Pendiente de
+revisión del autor.** Dossier en `../APUNTES.md` §0 quattuortricies.
 
 *Nota del 2026-12-17:* el puntero de `../APUNTES.md` §0 da por aprobados I.1 a I.29, pero el registro
 de decisiones no tiene fila de aprobación de **I.24** (escrita en la 154). Se deja como estaba hasta que

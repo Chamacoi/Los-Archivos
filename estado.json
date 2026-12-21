@@ -4,8 +4,8 @@
   "objetivo_palabras": 381104,
   "objetivo_tipo": "referencia",
   "capitulos": 126,
-  "escritos": 31,
-  "palabras": 94575,
+  "escritos": 32,
+  "palabras": 97477,
   "metodo_conteo": "palabras",
   "tolerancia": 0.2,
   "partes": [
@@ -14,8 +14,8 @@
       "titulo": "Los que oyeron",
       "capitulos": 63,
       "presupuesto": 190552,
-      "escritos": 31,
-      "palabras": 94575
+      "escritos": 32,
+      "palabras": 97477
     },
     {
       "id": "II",
@@ -339,11 +339,11 @@
     },
     {
       "id": "I.32",
-      "titulo": "",
-      "escrito": false,
-      "palabras": 0,
+      "titulo": "Un jueves más",
+      "escrito": true,
+      "palabras": 2902,
       "presupuesto": 3025,
-      "desviacion": -1.0,
+      "desviacion": -0.0407,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/32-capitulo.md"
     },

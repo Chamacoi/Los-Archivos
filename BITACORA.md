@@ -1643,3 +1643,15 @@ su dossier.
 - **Copia de seguridad de la v68 en el USB**, ya con I.31 escrito y revisado (194-195), S-08 y el
   género (196-197) y el régimen de escritura: bundle, materiales (30 ficheros), `SINOPSIS/` en tar
   aparte (8 ficheros), `AGENTS.md` actualizado y `SHA-256` de los cuatro con rutas relativas al USB.
+- **I.31 «El que no pone» aprobado** (decisión 202, «aprobado I.31 escribe I.32»), **sin correcciones**
+  después de la revisión de la 195: la hoja con «no consta» en el hueco, **E-S-15** en tres frases y el
+  acta vigesimotercera con la hora como único rastro del coste. Séptima pieza del bloque I.3.
+- **I.32 «Un jueves más» escrito** (decisión 203), octavo del bloque I.3: **2.902 palabras** (−4,1 %), 5
+  secciones, **3 % de citas**, 0 errores y 0 avisos. Jueves **24-XII-2026**, leña en **ochenta y
+  cuatro**; la calle cerrada (la panadería con el papel desde el 12-XI) y **Alfa pregunta qué día es**:
+  en la casa no hay nombre para los días de fuera, la respuesta es «Hoy es jueves». **Asisten ocho**;
+  Equis del registro pone **la raya** en el renglón y no dice por qué, aunque **esta vez el motivo se
+  sabe** (otra mesa a la misma hora, en otra casa). **E-S-16, tres frases**, sin defensa; la casa no
+  pregunta, no vota y no escribe regla. Acta **vigesimocuarta**, la más corta del mes: «Se cuenta ocho.
+  Se cierra a las ocho y media». **32/126 capítulos, 97.477 palabras**; bloque I.3 en 25.273 sobre
+  60.500. **Pendiente de revisión.**
