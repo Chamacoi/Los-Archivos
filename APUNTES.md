@@ -3751,7 +3751,9 @@ Se cambió además la segunda frase de E-S-15 para que **nadie use la primera pe
 
 ### 0 quattuortricies. I.32 «Un jueves más»: dossier de material (2026-12-21)
 
-Preparado por orden del autor (aprobación de I.24 confirmada, decisión 199), con la **regla de la 174**
+Preparado por orden del autor (aprobación de I.24 confirmada y dossier pedido, decisión 199) **antes
+de la aprobación de I.31**, que sigue pendiente: el orden de §0 era aprobar I.31 y después preparar
+este dossier, y el autor lo ha invertido. El dossier no lee ni toca I.31. Con la **regla de la 174**
 en vigor, **sin prácticas E-05 disponibles** y el **régimen de escritura de la 196-197** ya en
 `MANUSCRITO/00-LEEME.md`. **Octavo del bloque I.3 «La comunidad»** (caps. 25-44). El título es de
 trabajo. **No necesita decisiones del autor** sobre el hecho; hay cinco **elecciones locales**, sujetas
