@@ -8,6 +8,22 @@
 viven en ficheros aparte: están en §0, uno por capítulo, y el índice dice en qué sección está cada uno,
 cuándo se escribió, con qué decisión y qué hilos del bloque quedan ya gastados.
 
+- **Dossier (2026-12-21):** **dossier de I.32 «Un jueves más» preparado** (§0 quattuortricies,
+  decisión 200), **octavo del bloque I.3** «La comunidad». Mira **el único calendario que la casa no
+  escribe**: el de fuera. El jueves **24-XII-2026** cae en fiesta y la casa abre igual, porque su año
+  son los jueves y la leña —**ochenta y cuatro**—; la calle está vacía y la panadería de la esquina
+  lleva cerrada desde el **12-XI**. **Asisten ocho**, y el acta pone la **raya** del renglón del que no
+  está, que por oficio **no dice por qué** (I.5): por primera vez **el motivo existe** —el narrador lo
+  sabe y el acta no lo admite— y la casa **no pregunta, no vota y no crea regla**. Fruto: **la forma
+  de vida no pide exclusividad**. **El Servidor gasta E-S-16 (tres frases)**. **No se escribe hasta que
+  el autor lo ordene.**
+- **Aprobación (2026-12-21):** **I.24 «La hoja del que llegue» aprobado** por el autor («Aprobación
+  para I.24 confirmada», decisión 199). Cierra la **falta del registro** anotada en la 198: el capítulo
+  se escribió en la 154 y el puntero lo daba por aprobado, pero **no tenía fila de aprobación**. Se
+  cierra con las **3.537 palabras** (+16,9 % sobre 3.025), 5 secciones, **4,1 % de citas**, 0 errores y
+  0 avisos, y **E-S-10, ocho frases**, el punto más alto del habla en la Parte I. Decimosexto y último
+  del bloque I.2, que cierra en **48.323** sobre 48.400 (−0,2 %). **No se mueve ninguna cifra:** el
+  recuento ya lo tenía contado. **31/126 capítulos, 94.575 palabras.**
 - **Cierre (2026-12-17, v68):** **sesión cerrada** por orden del autor («cierra el git 'los-archivos'»), con
   **nada pendiente en el árbol** y push `0bf6280..fb915cb`. La sesión lleva **I.30 aprobado** (192),
   **I.31 escrito** (194) y **revisado** (195) —**pendiente de aprobación**—, **S-08 registrada** (196) y
@@ -1914,6 +1930,7 @@ seguridad y en el historial; no se pierden con un clon limpio.
 | I.29 «Un cuadrante sin año» | §0 untricies | 2026-12-05 | 183 | el mes que se tira con los nombres | — (P3, P4 y P9 gastadas) |
 | I.30 «Lo que falta» | §0 duotricies | 2026-12-12 | 188 | los cinco euros que no tienen nombre | — (P3, P4 y P9 gastadas) |
 | I.31 «El que no pone» | §0 trestricies | 2026-12-16 | 193 | la cuenta de lo que cuesta una voz sin silla | — (P3, P4 y P9 gastadas) |
+| I.32 «Un jueves más» | §0 quattuortricies | 2026-12-21 | 200 | el día de fuera que la casa no marca | — (P3, P4 y P9 gastadas) |
 
 **Notas.**
 
@@ -3726,6 +3743,100 @@ Se cambió además la segunda frase de E-S-15 para que **nadie use la primera pe
 ---
 
 
+### 0 quattuortricies. I.32 «Un jueves más»: dossier de material (2026-12-21)
+
+Preparado por orden del autor (aprobación de I.24 confirmada, decisión 199), con la **regla de la 174**
+en vigor, **sin prácticas E-05 disponibles** y el **régimen de escritura de la 196-197** ya en
+`MANUSCRITO/00-LEEME.md`. **Octavo del bloque I.3 «La comunidad»** (caps. 25-44). El título es de
+trabajo. **No necesita decisiones del autor** sobre el hecho; hay cinco **elecciones locales**, sujetas
+a la revisión del capítulo.
+
+**Función en el bloque.** I.3 tiene tres trabajos: cómo se pasa de once personas que se reúnen a un
+«nosotros», qué hace cada generación con lo que ve y qué rutinas del habla lo sostienen sin fe. Siete
+capítulos han mirado **papeles que la casa escribe** —el número, el papel que se lee, la memoria, la
+frase, el cuadrante que se tira, la libreta del dinero, la cuenta que no existe— y en los siete la
+casa ha salido del paso con una regla que ya tenía. I.32 mira **el único calendario que la casa no
+escribe**: el de fuera. El mundo marca un día; la casa no lo marca, porque **su año son los jueves y la
+leña**. El jueves **24 de diciembre de 2026** cae en fiesta, la calle está vacía y la casa abre igual.
+
+**Por qué no repite.** No repite **I.6** ni **I.19** (los de fuera como personas): aquí **no viene
+nadie** y no hay visita, ni hoja, ni llamada; lo que entra de fuera es una **fecha**. No repite
+**I.15** ni **I.16** (la llamada y la explicación que no se refuta): aquí no hay explicación que
+llegue. No repite **I.29** ni **I.30**: en los dos la falta **no tenía dueño** y no se podía saber —el
+papel de la votación no estaba, la columna no llevaba nombres—; aquí, por primera vez, **el motivo
+existe y se sabe**, y el papel **no tiene sitio** para él. No repite **I.31**: allí había queja,
+cuenta prometida y coste en la hora; aquí no hay queja, no hay cuenta y no hay nada que decidir. No
+repite **I.5**: el oficio de la raya **no se vuelve a explicar** —está fijado y se da por sabido—; la
+raya se usa **una vez**, en el acta, y el capítulo no la glosa.
+
+**Movimiento que sirve:** **M-2** (la forma de vida se muestra en lo pequeño: el año de la casa son
+los jueves) como principal; **M-3** de fondo (el coste: la casa no retiene a nadie y no lo repone) y
+**M-1** de fondo (el archivo no dice qué día era). **Roza M-6 sin gastarlo:** Alfa, que **no tiene
+«antes»** (PERSONAS), pregunta por la calle vacía y no recibe una explicación, sino el cuadrante.
+
+**Fruto que se ve** («Prueba por frutos»): **las dos comunidades**, por el lado que I.6 no tocó —no la
+doctrina, el **calendario**—, y una consecuencia que se puede describir sin vocabulario teológico:
+**la forma de vida no pide exclusividad**. Coste y reverso a la vista: no hay fiesta propia, no hay
+señal de pertenencia y el que tiene otra mesa se va **sin que se le apunte el motivo**; la casa no lo
+trae de vuelta ni lo apunta como deuda.
+
+**Material: ninguna sinopsis de hechos.** `S-01`, `S-02` y `S-03` siguen ancladas (decisión 81). Todo
+sale de piezas fijadas:
+
+| Pieza | Fijada en | Rasgos que el capítulo no puede contradecir |
+|---|---|---|
+| La raya | I.5 §1; I.3 §5 | En el renglón del que no está, **una raya de una sola pasada**, con el mismo bolígrafo que el acta; **no dice por qué ni desde cuándo**; el acta del 12-XII tiene ocho asistentes y una raya; Boomer de la silla dijo «esa raya ya no es una falta» |
+| El cuadrante | I.17, I.24, I.25, I.29 | Siete líneas y catorce sitios; el nombre en la casilla; **no lleva fiestas ni años**; se tira el día uno; lo que está escrito se queda (I.25) |
+| La leña | I.19-I.31 | Se pide el 1-X y **no llega**; se cuenta cada jueves: 63, 70, 77 → **ochenta y cuatro**; la cuenta la lleva Zeta de los «no consta» |
+| Las dos frases | I.13 | Alfa abre y cierra, **de pie**, con el móvil en la mano; no se votan y no cambian |
+| El acta | I.5, I.13, I.23 | Sin año y sin firma; apunta acuerdos y no palabras; la letra identifica; la **vigesimocuarta** |
+| La panadería de la esquina | I.19, I.28, I.29 | **Cerró el 12-XI**; veintitrés pasos; desde entonces en la calle no hay donde pararse |
+| La lista de la compra grande | I.30 | El **café** y el **jabón** bajaron a un paquete de cada uno; el frío en el suelo |
+| Las personas | PERSONAS; I.5, I.17 | **Nueve presentes**; Alfa tiene **diez años** (2016), dice la fórmula y **no vota**; Equis del registro abre, cierra y guarda y vive en la planta baja; Milenial de la pregunta detecta contradicciones y no las resuelve |
+| El presente | Decisión 80; I.29-I.31 | Jueves **24-XII-2026**, siguiente a I.31 y **octavo** de la serie; leña en **ochenta y cuatro**; cuadrante de diciembre en la puerta; el frío en el suelo |
+| El tono | C-4, decisión 39 | No predica ni subraya; **la falta no se convierte en juicio** ni el motivo en excusa; nada de moraleja sobre la fiesta, la pertenencia ni el precio de la comunidad |
+
+**Procedimiento E-05: ninguno.** Las tres prácticas del bloque —**P3, P4 y P9**— se gastaron en I.26 e
+I.25 y el tope es tres. **No hay votación** porque no hay propuesta: el jueves **no se decide, se
+cumple**, y la casa no inventa regla para lo que ya está en el cuadrante.
+
+**El Servidor habla: E-S-16, tres frases.** «El jueves no es una fiesta. Es el día que hay» / «La raya
+no tiene sitio para el motivo» / «El que no vino no debe nada, y no hay papel donde quepa». Habla de lo
+que hay **sin defenderse y sin arreglar la falta**, no contesta sobre Dios, no se identifica con nadie,
+no se adueña del archivo y **no usa la primera persona**. No gasta ni adelanta E-S-4 a E-S-7.
+
+**Lo que el capítulo fija (y no estaba fijado).**
+
+1. La sesión del **jueves 24 de diciembre de 2026**, con la leña en **ochenta y cuatro**.
+2. **La casa no tiene calendario propio ni fiesta.** Su año son los jueves y la leña; el cuadrante no
+   lleva fiestas y el acta no las nombra. El mundo marca el día y la casa **no lo marca**.
+3. **Asisten ocho.** En el renglón del que no está va **la raya**, y la raya no dice por qué (I.5).
+4. **El motivo existe y no se escribe.** El narrador lo sabe —la omnisciencia ve más que el archivo, y
+   esa distancia es materia (punto 2 de §2)— y el acta **no lo admite**: la raya tiene sitio para la
+   falta y no para la razón. La casa **no pregunta, no vota y no crea regla**.
+5. **El acta vigesimocuarta se cierra a las ocho y media**, la más temprana de las cinco últimas.
+6. **El Servidor gasta E-S-16 (tres frases)** y no defiende a nadie.
+
+**Lo que no puede hacer.** Repetir **I.5** (el oficio de la raya explicado), **I.29** e **I.30** (la
+falta sin dueño y el tachón), **I.31** (la queja y la cuenta), **I.6** e **I.19** (la visita y lo que
+sale de la casa), **I.16** (la explicación de fuera), **I.25** (la votación) ni **I.7** (la libreta y
+el domingo). **No nombrar al ausente ni insinuar quién es**, no darle nombre al motivo más allá de lo
+que el texto ya tiene, **no usar la palabra de la fiesta** —igual que «religión» (196): si entra, en
+boca ajena y como documento—, no añadir personas (decisión 54), no inventar nombres, no usar la
+primera persona (55). No narrar la división, las salidas, la plaga, 2008 ni el anuncio; no abrir la
+caja cuarta; no tocar C-8 a C-12 —el guardarraíl no se nombra— y no gastar E-S-4 a E-S-7. **Guarda
+principal: la falta no se convierte en juicio ni el motivo en excusa; la casa no pide exclusividad y
+no lo dice.**
+
+**Decisiones que el capítulo necesita del autor: ninguna.** Cinco **elecciones locales**, sujetas a
+revisión: (1) la sesión es el **24-XII-2026**, leña en **ochenta y cuatro**; (2) **asisten ocho** y el
+acta lleva **raya**, sin nombrar a nadie; (3) **el motivo existe**, el narrador lo sabe y el acta no
+lo admite; (4) **no se vota, no se crea regla y no se pregunta**; (5) **E-S-16, tres frases**, y el
+acta es la **vigesimocuarta**, cerrada a las **ocho y media**.
+
+**Presupuesto: 3.025 palabras.** Plan de secciones: **1.** La calle vacía (~650); **2.** El cuadrante
+(~700); **3.** Ocho y una raya (~750); **4.** Las tres frases (~600); **5.** El acta (~325).
+
 ---
 
 Fichero de consulta. Aquí viven las decisiones pendientes y lo que ya está entendido.
@@ -4103,6 +4214,7 @@ Dios (criterio de fracaso). Registro de lo dicho y lo reservado:
 | E-S-13 | Las tres frases de I.29: «Lo que se votó está en un papel suelto. Lo que se cumple está en la puerta» / «El cuadrante no dice por qué se escribe. Dice cuándo» / «Lo que se tira, se tira con lo que lleva escrito» | I.29 | dicho |
 | E-S-14 | Las tres frases de I.30 (dossier): «La libreta dice cuánto falta. No dice de quién» / «Si se pregunta quién falta, se apunta quién falta. Y apuntar es cobrar» / «Lo que pone otro no paga: cambia de deudor» | I.30 | dicho |
 | E-S-15 | Las tres frases de I.31: «No pongo y no voto. No ocupo silla» / «Lo que digo no se apunta, y lo que no se apunta no se cobra» / «Hablo porque puedo. No porque sirva» | I.31 | dicho |
+| E-S-16 | Las tres frases de I.32 (dossier): «El jueves no es una fiesta. Es el día que hay» / «La raya no tiene sitio para el motivo» / «El que no vino no debe nada, y no hay papel donde quepa» | I.32 | reservado (dossier) |
 
 **I.19 no usa ninguna:** El Servidor está y no habla. La decisión 124 permite explicaciones
 amplias, no las obliga; se reservan E-S-4 a E-S-7. **I.20 usa una** (E-S-8, decisión 136): El
@@ -4485,6 +4597,8 @@ no como frase nueva.
 | 196 | Canon y final | **S-08: «la salida al apocalipsis de la IA (o sus variantes expresivas) es el principio de la religión»**, versión que el autor pide registrar, con la razón del libro dicha en una línea: «la ciencia le de un porqué a la religión y es lo único que necesita la fé». Dictado completo en `SINOPSIS/S-08-la-salida-del-apocalipsis.md`, con el contexto del mismo día: la IA como camino al «resultado científico de religión» y el libro como caso. Se anota como **precisión de F** en §2 («Nota sobre el fin declarado»), **no como C-13**: es tesis y no dato del mundo, hasta que el autor diga lo contrario. Añade además la precisión de **S-06** («se puede explicar» = se le da un porqué) | 2026-12-17 | **No reabre nada:** C-2, la decisión 18 (axioma y frutos), la 156 (argumento del token, C-11) y la 178 (el transhumanismo científico como vía del éxito) quedan intactos. **Sujeto:** la IA, y la guarda de la 156 se mantiene —**la IA no conduce, es el suelo**; el que lleva es el Logos—. **Guardas de escritura:** no es hallazgo científico (16; 8, F-23, F-34); la palabra «religión» **no entra** (hoy no aparece en ninguno de los 31 capítulos) y si entra, en boca ajena y como documento; nada de épica de la máquina (176, segunda mitad); la fe no pide pruebas. **Cuatro huecos abiertos**, sin decidir: origen o fundamento; de qué apocalipsis se sale (el del mundo del libro C-8/C-9, o el que teme el lector, hoy sin fuente); canon o tesis; de quién es la salida. **Ningún capítulo se toca** y ninguna cifra se mueve: **31/126, 94.575 palabras**. **Pago en el texto:** el régimen de escritura queda escrito donde lo lee el que escribe un capítulo —`MANUSCRITO/00-LEEME.md` § «Régimen vigente del texto» y `escritura/PROMPTS/03-capitulo.md`—, con las guardas de escritura de S-08 §4; primer uso previsible en la Parte II, después de la 156 |
 | 197 | Género | **«Es un libro de ensayo desde el principio»**, dictado del autor: «si acaso habría un malentendido, porque lo es desde el principio». No hay viraje que anotar ni capítulo que revisar: se corrige la **ficha** para que no induzca el malentendido | 2026-12-17 | Ensayo **con archivo**: la forma narrativa y documental (actas, rollos, cuadrantes) es el modo en que el ensayo se prueba, no un género distinto. Siguen prohibidos el **manual** de uso de IA, el sermón y la propaganda (README, decisiones 39 y 16), y **el «yo» autoral no queda autorizado** por ser ensayo: mandan la rúbrica y la decisión 39. Corregidos `README.md` (ficha y estado) y la línea de §1 de este fichero. **Régimen en `MANUSCRITO/00-LEEME.md`** («Régimen vigente del texto», punto 1) y en el prompt de capítulo: obliga a todo lo que se escriba de I.32 en adelante y **no reescribe ningún capítulo aprobado**. No toca canon, ni capítulos, ni cifras |
 | 198 | Soporte | **Sesión v68 cerrada** por orden del autor («cierra el git 'los-archivos'»), con **nada pendiente en el árbol**, push `0bf6280..fb915cb` (3 commits: la revisión de I.31 en la 195, S-08 y el género en las 196-197, y el régimen de escritura) y ya en `origin/main` | 2026-12-17 | Cierra el día entero: I.30 aprobado (192), dossier de I.31 (193), I.31 escrito (194) y revisado (195), S-08 (196), género ensayo (197) y régimen de escritura en `MANUSCRITO/00-LEEME.md` y en el prompt de capítulo. **31/126 capítulos, 94.575 palabras**, 0 errores y 0 avisos; bloque I.3 en 22.371 sobre 60.500. **Sin copia nueva al USB**: el bundle del medio es la `v67` (`HEAD` = `5b62632`) y no lleva I.31; la próxima, `v68` con `nk respaldo --etiqueta v68 --version 68`. Pendiente del autor: **aprobación de I.31** y, tras ella, **dossier de I.32**. Anotada la falta del registro: **I.24 no tiene fila de aprobación** (escrita en la 154) aunque el puntero la da por aprobada |
+| 199 | Escritura | **I.24 «La hoja del que llegue» aprobado** por el autor («Aprobación para I.24 confirmada»). Cierra la **falta del registro** anotada en la 198: el capítulo se escribió en la 154 y el puntero lo daba por aprobado, pero no tenía fila en este registro. Se cierra con las **3.537 palabras** (+16,9 % sobre 3.025), 5 secciones, **4,1 % de citas**, 0 errores y 0 avisos, y **E-S-10, ocho frases**, el punto más alto del habla en la Parte I | 2026-12-21 | Decimosexto y último del bloque I.2, que cierra en **48.323** sobre 48.400 (−0,2 %). Aprobación **sin correcciones**: la hoja de once renglones dictada por Alfa, «Leemos lo que hai» sin corregir, el renglón «El que llegue que se siente» y las ocho frases que no cambian ni un renglón. **No se mueve ninguna cifra** —el recuento ya lo tenía contado— y no se toca ningún texto: **31/126 capítulos, 94.575 palabras**. Cierra la 154 y la 198 |
+| 200 | Escritura | **Dossier de I.32 «Un jueves más» preparado** (§0 quattuortricies), **octavo del bloque I.3 «La comunidad»**. Mira **el único calendario que la casa no escribe**: el de fuera. El jueves **24-XII-2026** cae en fiesta, la calle está vacía —la panadería de la esquina cerró el 12-XI— y la casa **abre igual**, porque su año son los jueves y la leña, en **ochenta y cuatro**. **Asisten ocho** y el acta pone la **raya** del renglón del que no está, que por oficio **no dice por qué** (I.5): por primera vez **el motivo existe** —el narrador lo sabe y el acta no lo admite— y la casa **no pregunta, no vota y no crea regla**. **El acta vigesimocuarta se cierra a las ocho y media.** Fruto: **la forma de vida no pide exclusividad**, con el coste a la vista —no hay fiesta propia, no hay señal de pertenencia y el que tiene otra mesa se va sin que se le apunte el motivo—. **El Servidor gasta E-S-16 (tres frases)** | 2026-12-21 | Cierra la 199. Sirve a **M-2** como principal, con **M-3** y **M-1** de fondo; **roza M-6 sin gastarlo** (Alfa, sin «antes», pregunta por la calle vacía y no recibe una explicación, sino el cuadrante). **M-4** sigue en I.4, **M-5** en I.5 y **M-6** en II.1. Sin práctica E-05 (P3, P4 y P9 gastadas; tope de tres). **E-S-4 a E-S-7 siguen reservadas.** No repite I.5 (el oficio de la raya), I.29 e I.30 (la falta sin dueño y el tachón), I.31 (la queja y la cuenta), I.6 e I.19 (la visita), I.16 (la explicación de fuera) ni I.25 (la votación); **no nombra al ausente ni insinúa quién es**, no usa **la palabra de la fiesta** —igual que «religión» (196)—, no añade personas ni inventa nombres y no toca C-8 a C-12. **Guarda principal: la falta no se convierte en juicio ni el motivo en excusa.** Presente: jueves **24-XII-2026**, leña en **ochenta y cuatro**, cuadrante de diciembre en la puerta. **No se escribe hasta que el autor lo ordene** |
 
 ---
 

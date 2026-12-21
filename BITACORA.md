@@ -1624,3 +1624,22 @@ su dossier.
   nueva al USB:** el bundle del medio es el `v67` (`HEAD` = `5b62632`) y no lleva ni I.31 ni nada de
   esta sesión; la próxima copia es la **v68** con `nk respaldo --etiqueta v68 --version 68`.
   Próximo arranque: **aprobación de I.31** y, aprobada, **dossier de I.32** (octavo del bloque I.3).
+
+## v69 — 2026-12-21: I.24 registrado, dossier de I.32 y copia al USB
+
+- **I.24 «La hoja del que llegue» aprobado** (decisión 199), confirmado por el autor («Aprobación para
+  I.24 confirmada»). Cierra la falta que anotó la 198: el capítulo se escribió en la 154 y el puntero lo
+  daba por aprobado, pero no tenía fila en el registro. Cierra con **3.537 palabras**, 5 secciones,
+  4,1 % de citas y **E-S-10, ocho frases**. **No se mueve ninguna cifra.**
+- **Dossier de I.32 «Un jueves más» preparado** (decisión 200, §0 quattuortricies), octavo del bloque
+  I.3. El jueves **24-XII-2026** cae en fiesta y la casa **abre igual**: su año son los jueves y la
+  leña, en **ochenta y cuatro**; la calle está vacía (la panadería de la esquina cerró el 12-XI);
+  **asisten ocho** y el acta pone la **raya** del renglón del que no está, que por oficio no dice por
+  qué (I.5) —aquí, por primera vez, **el motivo existe y el acta no lo admite**—. La casa **no
+  pregunta, no vota y no crea regla**; el acta vigesimocuarta se cierra a las **ocho y media**. Fruto:
+  **la forma de vida no pide exclusividad**, con el coste a la vista. **E-S-16, tres frases**. Sirve a
+  **M-2** con M-3 y M-1 de fondo y **roza M-6 sin gastarlo**. Sin decisiones del autor: cinco
+  elecciones locales, sujetas a revisión. **No se escribe hasta que el autor lo ordene.**
+- **Copia de seguridad de la v68 en el USB**, ya con I.31 escrito y revisado (194-195), S-08 y el
+  género (196-197) y el régimen de escritura: bundle, materiales (30 ficheros), `SINOPSIS/` en tar
+  aparte (8 ficheros), `AGENTS.md` actualizado y `SHA-256` de los cuatro con rutas relativas al USB.
