@@ -1655,3 +1655,9 @@ su dossier.
   pregunta, no vota y no escribe regla. Acta **vigesimocuarta**, la más corta del mes: «Se cuenta ocho.
   Se cierra a las ocho y media». **32/126 capítulos, 97.477 palabras**; bloque I.3 en 25.273 sobre
   60.500. **Pendiente de revisión.**
+- **Sesión v69 cerrada** (decisión 204) por orden del autor («cierra la sesión del git»), con **nada
+  pendiente en el árbol** y ya en `origin/main`. **32/126 capítulos, 97.477 palabras**, 0 errores y 0
+  avisos; bloque I.3 en 25.273 sobre 60.500. **Copia al USB de la v68 hecha** (201, `HEAD` = `8f0ea29`,
+  31/126, 94.575 palabras): es **anterior** a la aprobación de I.31 y a la escritura de I.32, así que la
+  próxima copia es la **v69** con `nk respaldo --etiqueta v69 --version 69`. Próximo arranque:
+  **revisión de I.32** y, aprobada, **dossier de I.33** (noveno del bloque I.3).
