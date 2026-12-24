@@ -29,11 +29,13 @@ En este orden, y sin que ningún visitante tenga que pegar nada:
 1. **Vercel AI Gateway** con el token OIDC del despliegue (`x-vercel-oidc-token`). No necesita ninguna
    clave. Requiere tarjeta en el dashboard para usar el crédito gratuito: está **sin activar**.
 2. **`OPENROUTER_API_KEY`** como variable del proyecto. Sin tarjeta. Está **sin configurar**.
-3. `AGENTE_DEMO_SIN_CLAVE=1` enchufaba un servicio público sin clave, con prompt recortado a 16.000
-   caracteres. Se probó el 24-XII-2026 y **se apagó**: el modelo inventaba canon (una etiqueta «Caja IV —
-   31.12.26», con año, que el libro no hace) y el texto del visitante salía del proyecto.
+3. `AGENTE_DEMO_SIN_CLAVE=1` enchufa un servicio público sin clave, con el prompt recortado a 16.000
+   caracteres. **Es la vía encendida hoy** (2026-12-24). Calidad de demostración: en la prueba inventó
+   canon —una etiqueta «Caja IV — 31.12.26», con año, que el libro no hace— porque el prompt compacto
+   pierde parte del régimen. El texto del visitante, en esta vía, sale del proyecto.
 
-Mientras no haya 1 o 2, `/api/seccion` responde con el motivo exacto y la página no genera.
+**No hay BYOK**: la página no pide claves a nadie, por decisión del autor. Si 1 y 2 no están, la vía 3 es
+la única, y con ella apagada `/api/seccion` responde con el motivo exacto y no genera.
 
 ## Configurar la vía sin tarjeta
 

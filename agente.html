@@ -34,38 +34,10 @@
   </p>
 
   <p class="nota">
-    <strong>Quien paga.</strong> Por defecto el modelo lo pone el sitio (Vercel AI Gateway o una clave
-    del proyecto), así que no tienes que pegar ninguna clave. En las opciones avanzadas puedes usar la
-    tuya: entonces viaja <strong>directo al proveedor</strong> y no pasa por aquí. Si usas un modelo
-    gratuito, suele entrenar con lo que se le envía: no pegues material privado.
-    <br><br><strong>Antes:</strong> La clave que pongas aquí se queda en tu navegador
-    (<code>sessionStorage</code>) y viaja <strong>directo al proveedor</strong>: no pasa por este sitio ni
-    se guarda en ningún servidor. Muchos modelos gratuitos usan lo que se les envía para entrenar: no
-    pegues material privado.
-  </p>
-
-  <details id="cajaByok" style="margin:1.5rem 0">
-    <summary style="cursor:pointer">Opciones avanzadas: usar mi propia clave en vez de la del sitio</summary>
-    <div class="fila" style="margin-top:.8rem">
-      <div>
-        <label for="proveedor">Proveedor</label>
-        <select id="proveedor">
-          <option value="openrouter">OpenRouter</option>
-          <option value="gemini">Google (AI Studio)</option>
-        </select>
-      </div>
-      <div>
-        <label for="clave">Tu API key</label>
-        <input id="clave" type="password" autocomplete="off" placeholder="sk-or-… / AIza…">
-      </div>
-      <div>
-        <label for="modelo">Modelo</label>
-        <input id="modelo" type="text" value="deepseek/deepseek-chat-v3.1:free">
-      </div>
-    </div>
-    <p style="margin:.5rem 0 0"><label style="display:inline"><input id="usarByok" type="checkbox" style="width:auto"> Usar mi clave y no la del sitio</label></p>
-    <p style="margin:.5rem 0 0"><button id="listar" type="button">Ver modelos gratuitos de OpenRouter</button> <span id="estadoModelos" style="font-size:.85rem;color:#555"></span></p>
-  </details>
+    <strong>Quién paga y qué se envía.</strong> El modelo lo pone el sitio: no tienes que pegar ninguna
+    clave, y ninguna credencial tuya pasa por aquí. A cambio, el texto que escribas y el material del
+    capítulo se envían a un servicio público de terceros para que escriba. No pegues aquí nada privado: el
+    manuscrito ya es público, tus notas no.</p>
 
   <fieldset>
     <legend>Qué capítulo</legend>
@@ -110,140 +82,6 @@
     const REPO = "https://raw.githubusercontent.com/Chamacoi/Los-Archivos/main";
     let cacheApuntes = null;
 
-    // La clave se recuerda solo durante la pestaña.
-    $("clave").value = sessionStorage.getItem("claveModelo") || "";
-    $("clave").addEventListener("input", () => sessionStorage.setItem("claveModelo", $("clave").value));
-
-    async function trae(ruta) {
-      const r = await fetch(`${REPO}/${ruta}`);
-      return r.ok ? await r.text() : "";
-    }
-
-    async function contexto(numero) {
-      if (!cacheApuntes) cacheApuntes = trae("APUNTES.md");
-      const [regimen, plantilla, personas, previo, apuntes] = await Promise.all([
-        trae("MANUSCRITO/00-LEEME.md"),
-        trae("escritura/PROMPTS/03-capitulo.md"),
-        trae("PERSONAS.md"),
-        trae(`MANUSCRITO/01-parte-I/${String(numero - 1).padStart(2, "0")}-capitulo.md`),
-        cacheApuntes,
-      ]);
-      let dossier = "";
-      if (apuntes) {
-        const m = apuntes.match(new RegExp(`^### 0 [^.]*\\. I\\.${numero} .*$`, "m"));
-        if (m) {
-          const resto = apuntes.slice(m.index + m[0].length);
-          const fin = resto.search(/^###? /m);
-          dossier = m[0] + "\n" + (fin > 0 ? resto.slice(0, fin) : resto.slice(0, 12000));
-        }
-      }
-      return {
-        regimen: regimen.slice(0, 9000),
-        plantilla: plantilla.slice(0, 4000),
-        personas: personas.slice(0, 8000),
-        cierrePrevio: previo ? previo.slice(-2600) : "",
-        dossier: dossier.slice(0, 14000),
-      };
-    }
-
-    function sistemaDe(ctx) {
-      return [
-        "Escribes el capítulo de una obra en castellano que ya tiene 33 capítulos.",
-        "El libro es un ensayo con archivo: se prueba con papeles, no se predica.",
-        "Devuelves SOLO el texto de la sección pedida, en Markdown, empezando por '## <n>. '.",
-        "",
-        "REGLAS QUE NO SE NEGOCIAN",
-        "- Tercera persona. Cero primera persona del narrador.",
-        "- El narrador no valora, no explica la tesis y no pone moraleja.",
-        "- Cifras y hechos: solo los que constan en el dossier y en el capítulo anterior. Lo que no consta se escribe «no consta».",
-        "- Nombres propios: solo los de PERSONAS (Alfa, Boomer, Equis, Milenial, Zeta y sus oficios) y El Servidor.",
-        "- Documentos citados en bloque «> », con sus faltas sin corregir.",
-        "- Prohibidas las palabras «religión» y «fiesta».",
-        "- El Servidor habla en todos los capítulos: mínimo una frase, techo ocho, sin primera persona.",
-        "- Cierre en imagen u objeto, nunca en tesis.",
-        "",
-        "RÉGIMEN VIGENTE DEL TEXTO (del propio repo):",
-        ctx.regimen,
-        "",
-        "MÉTODO DE CAPÍTULO (del propio repo):",
-        ctx.plantilla,
-        "",
-        "PERSONAS Y OFICIOS:",
-        ctx.personas,
-      ].join("\n");
-    }
-
-    function usuarioDe(ctx, numero, titulo, seccion, total, indicaciones, anteriores) {
-      return [
-        `Capítulo I.${numero}${titulo ? ` «${titulo}»` : ""}. Escribe la sección ${seccion} de ${total}.`,
-        indicaciones ? `\nIndicaciones del autor:\n${indicaciones}` : "",
-        ctx.dossier
-          ? `\nDossier de este capítulo (material fijado, no se contradice):\n${ctx.dossier}`
-          : "\nNo hay dossier para este capítulo: no inventes hechos nuevos; usa lo que ya está fijado.",
-        ctx.cierrePrevio ? `\nAsí termina el capítulo anterior (continuidad de voz y estado):\n${ctx.cierrePrevio}` : "",
-        anteriores ? `\nLlevas escrito esto del capítulo:\n${anteriores}` : "",
-        "\nDevuelve solo la sección, sin comentarios ni títulos adicionales.",
-      ].join("\n");
-    }
-
-    // Llamada directa del navegador al proveedor: la clave no toca este sitio.
-    async function pide(proveedor, clave, modelo, sistema, usuario) {
-      if (proveedor === "gemini") {
-        const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent?key=${encodeURIComponent(clave)}`;
-        const r = await fetch(url, {
-          method: "POST",
-          headers: { "content-type": "application/json" },
-          body: JSON.stringify({
-            systemInstruction: { parts: [{ text: sistema }] },
-            contents: [{ role: "user", parts: [{ text: usuario }] }],
-            generationConfig: { temperature: 0.7, maxOutputTokens: 2048 },
-          }),
-        });
-        const d = await r.json();
-        if (!r.ok) throw new Error(d?.error?.message || `HTTP ${r.status}`);
-        return (d.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
-      }
-      const r = await fetch("https://openrouter.ai/api/v1/chat/completions", {
-        method: "POST",
-        headers: { "content-type": "application/json", authorization: `Bearer ${clave}` },
-        body: JSON.stringify({
-          model: modelo,
-          temperature: 0.7,
-          max_tokens: 2048,
-          messages: [
-            { role: "system", content: sistema },
-            { role: "user", content: usuario },
-          ],
-        }),
-      });
-      const d = await r.json();
-      if (!r.ok) throw new Error(d?.error?.message || `HTTP ${r.status}`);
-      return d.choices?.[0]?.message?.content || "";
-    }
-
-    $("listar").addEventListener("click", async () => {
-      const e = $("estadoModelos");
-      e.textContent = "consultando…";
-      try {
-        const r = await fetch("https://openrouter.ai/api/v1/models");
-        const d = await r.json();
-        const gratis = (d.data || []).filter((m) => m.id.endsWith(":free")).map((m) => m.id);
-        e.textContent = `${gratis.length} modelos gratuitos. Ejemplos: ${gratis.slice(0, 4).join(", ")}`;
-        localStorage.setItem("modelosGratis", JSON.stringify(gratis));
-        $("modelo").setAttribute("list", "listaModelos");
-        if (!$("listaModelos")) {
-          const dl = document.createElement("datalist");
-          dl.id = "listaModelos";
-          dl.innerHTML = gratis.map((m) => `<option>${m}</option>`).join("");
-          document.body.appendChild(dl);
-        } else {
-          $("listaModelos").innerHTML = gratis.map((m) => `<option>${m}</option>`).join("");
-        }
-      } catch (err) {
-        e.textContent = `no se pudo listar: ${err.message}`;
-      }
-    });
-
     async function comprobar() {
       const numero = Number($("numero").value);
       const texto = $("salida").value;
@@ -277,56 +115,26 @@
       const total = Number($("secciones").value) || 5;
       const titulo = $("titulo").value.trim();
       const indicaciones = $("indicaciones").value.trim();
-      const proveedor = $("proveedor").value;
-      const clave = $("clave").value.trim();
-      const modelo = $("modelo").value.trim();
       const boton = $("generar");
       const prog = $("progreso");
-
-      const byok = $("usarByok") && $("usarByok").checked;
-      if (byok && !clave) { prog.textContent = "Marcaste «usar mi clave» pero no la has puesto."; return; }
-      if (byok && !modelo) { prog.textContent = "Falta el modelo."; return; }
 
       boton.disabled = true;
       $("salida").value = "";
       $("informe").textContent = "";
       const trozos = [];
 
-      let ctx = null, sistema = null;
-      if (byok) {
-        prog.textContent = "Descargando el material del capítulo…";
-        try {
-          ctx = await contexto(numero);
-        } catch (e) {
-          prog.textContent = `No se pudo leer el repositorio: ${e.message}`;
-          boton.disabled = false;
-          return;
-        }
-        sistema = sistemaDe(ctx);
-      }
-
       for (let s = 1; s <= total; s++) {
         prog.textContent = `Sección ${s} de ${total}…`;
         try {
-          let texto;
-          if (byok) {
-            texto = await pide(
-              proveedor, clave, modelo, sistema,
-              usuarioDe(ctx, numero, titulo, s, total, indicaciones, trozos.join("\n\n"))
-            );
-          } else {
-            // El sitio pone el modelo: no se envía ninguna credencial.
-            const r = await fetch("api/seccion", {
-              method: "POST",
-              headers: { "content-type": "application/json" },
-              body: JSON.stringify({ numero, titulo, seccion: s, total, indicaciones, anteriores: trozos.join("\n\n") }),
-            });
-            const d = await r.json();
-            if (!r.ok) throw new Error(d.error || `HTTP ${r.status}`);
-            texto = d.texto;
-          }
-          if (!texto.trim()) throw new Error("el modelo devolvió vacío");
-          trozos.push(texto.trim());
+          const r = await fetch("api/seccion", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ numero, titulo, seccion: s, total, indicaciones, anteriores: trozos.join("\n\n") }),
+          });
+          const d = await r.json();
+          if (!r.ok) throw new Error(d.error || `HTTP ${r.status}`);
+          if (!d.texto || !d.texto.trim()) throw new Error("el modelo devolvió vacío");
+          trozos.push(d.texto.trim());
           $("salida").value =
             `# Capítulo ${numero}. ${titulo || "(sin título)"}\n\n<!-- presupuesto: 3025 palabras (±20 %) -->\n\n` +
             trozos.join("\n\n");
