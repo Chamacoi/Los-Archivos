@@ -34,15 +34,19 @@
   </p>
 
   <p class="nota">
-    <strong>Tu clave, tu cuenta.</strong> La clave que pongas aquí se queda en tu navegador
+    <strong>Quien paga.</strong> Por defecto el modelo lo pone el sitio (Vercel AI Gateway o una clave
+    del proyecto), así que no tienes que pegar ninguna clave. En las opciones avanzadas puedes usar la
+    tuya: entonces viaja <strong>directo al proveedor</strong> y no pasa por aquí. Si usas un modelo
+    gratuito, suele entrenar con lo que se le envía: no pegues material privado.
+    <br><br><strong>Antes:</strong> La clave que pongas aquí se queda en tu navegador
     (<code>sessionStorage</code>) y viaja <strong>directo al proveedor</strong>: no pasa por este sitio ni
     se guarda en ningún servidor. Muchos modelos gratuitos usan lo que se les envía para entrenar: no
     pegues material privado.
   </p>
 
-  <fieldset>
-    <legend>Con qué escribir</legend>
-    <div class="fila">
+  <details id="cajaByok" style="margin:1.5rem 0">
+    <summary style="cursor:pointer">Opciones avanzadas: usar mi propia clave en vez de la del sitio</summary>
+    <div class="fila" style="margin-top:.8rem">
       <div>
         <label for="proveedor">Proveedor</label>
         <select id="proveedor">
@@ -59,8 +63,9 @@
         <input id="modelo" type="text" value="deepseek/deepseek-chat-v3.1:free">
       </div>
     </div>
+    <p style="margin:.5rem 0 0"><label style="display:inline"><input id="usarByok" type="checkbox" style="width:auto"> Usar mi clave y no la del sitio</label></p>
     <p style="margin:.5rem 0 0"><button id="listar" type="button">Ver modelos gratuitos de OpenRouter</button> <span id="estadoModelos" style="font-size:.85rem;color:#555"></span></p>
-  </fieldset>
+  </details>
 
   <fieldset>
     <legend>Qué capítulo</legend>
@@ -278,32 +283,48 @@
       const boton = $("generar");
       const prog = $("progreso");
 
-      if (!clave) { prog.textContent = "Falta tu API key."; return; }
-      if (!modelo) { prog.textContent = "Falta el modelo."; return; }
+      const byok = $("usarByok") && $("usarByok").checked;
+      if (byok && !clave) { prog.textContent = "Marcaste «usar mi clave» pero no la has puesto."; return; }
+      if (byok && !modelo) { prog.textContent = "Falta el modelo."; return; }
 
       boton.disabled = true;
       $("salida").value = "";
       $("informe").textContent = "";
       const trozos = [];
 
-      prog.textContent = "Descargando el material del capítulo…";
-      let ctx;
-      try {
-        ctx = await contexto(numero);
-      } catch (e) {
-        prog.textContent = `No se pudo leer el repositorio: ${e.message}`;
-        boton.disabled = false;
-        return;
+      let ctx = null, sistema = null;
+      if (byok) {
+        prog.textContent = "Descargando el material del capítulo…";
+        try {
+          ctx = await contexto(numero);
+        } catch (e) {
+          prog.textContent = `No se pudo leer el repositorio: ${e.message}`;
+          boton.disabled = false;
+          return;
+        }
+        sistema = sistemaDe(ctx);
       }
-      const sistema = sistemaDe(ctx);
 
       for (let s = 1; s <= total; s++) {
         prog.textContent = `Sección ${s} de ${total}…`;
         try {
-          const texto = await pide(
-            proveedor, clave, modelo, sistema,
-            usuarioDe(ctx, numero, titulo, s, total, indicaciones, trozos.join("\n\n"))
-          );
+          let texto;
+          if (byok) {
+            texto = await pide(
+              proveedor, clave, modelo, sistema,
+              usuarioDe(ctx, numero, titulo, s, total, indicaciones, trozos.join("\n\n"))
+            );
+          } else {
+            // El sitio pone el modelo: no se envía ninguna credencial.
+            const r = await fetch("api/seccion", {
+              method: "POST",
+              headers: { "content-type": "application/json" },
+              body: JSON.stringify({ numero, titulo, seccion: s, total, indicaciones, anteriores: trozos.join("\n\n") }),
+            });
+            const d = await r.json();
+            if (!r.ok) throw new Error(d.error || `HTTP ${r.status}`);
+            texto = d.texto;
+          }
           if (!texto.trim()) throw new Error("el modelo devolvió vacío");
           trozos.push(texto.trim());
           $("salida").value =

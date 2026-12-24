@@ -3,26 +3,71 @@
 
 const REPO = "https://raw.githubusercontent.com/Chamacoi/Los-Archivos/main";
 
-const PROVEEDORES = {
-  openrouter: {
-    url: "https://openrouter.ai/api/v1/chat/completions",
-    env: "OPENROUTER_API_KEY",
-    modelo: "deepseek/deepseek-chat",
-    cabeceras: {},
-  },
-  openai: {
-    url: "https://api.openai.com/v1/chat/completions",
-    env: "OPENAI_API_KEY",
-    modelo: "gpt-4o-mini",
-    cabeceras: {},
-  },
-  anthropic: {
-    url: "https://api.anthropic.com/v1/messages",
-    env: "ANTHROPIC_API_KEY",
-    modelo: "claude-sonnet-4-5",
-    cabeceras: { "anthropic-version": "2023-06-01" },
-  },
-};
+// Model routing, in order of preference:
+//   1. Vercel AI Gateway with the project's own OIDC token (no provider key at all).
+//   2. A provider key in the project env (OpenRouter).
+// Nothing is ever pasted into the page.
+const GATEWAY_URL = "https://ai-gateway.vercel.sh/v1/chat/completions";
+const CUOTA = { global: [], porIp: {} };
+
+async function llamaModelo(sistema, usuario) {
+  const intentos = [];
+
+  if (process.env.VERCEL_OIDC_TOKEN) {
+    intentos.push({
+      via: "vercel-ai-gateway",
+      url: GATEWAY_URL,
+      cabeceras: { authorization: `Bearer ${process.env.VERCEL_OIDC_TOKEN}` },
+      modelo: process.env.AGENTE_MODELO || "openai/gpt-4o-mini",
+    });
+  }
+  if (process.env.OPENROUTER_API_KEY) {
+    intentos.push({
+      via: "openrouter",
+      url: "https://openrouter.ai/api/v1/chat/completions",
+      cabeceras: { authorization: `Bearer ${process.env.OPENROUTER_API_KEY}` },
+      modelo: process.env.AGENTE_MODELO || "deepseek/deepseek-chat-v3.1:free",
+    });
+  }
+  if (!intentos.length) {
+    return { error: "el sitio no tiene modelo configurado (ni AI Gateway ni clave de proveedor)", estado: 501 };
+  }
+
+  let ultimo = null;
+  for (const i of intentos) {
+    try {
+      const r = await fetch(i.url, {
+        method: "POST",
+        headers: { "content-type": "application/json", ...i.cabeceras },
+        body: JSON.stringify({
+          model: i.modelo,
+          temperature: 0.7,
+          max_tokens: 2048,
+          messages: [
+            { role: "system", content: sistema },
+            { role: "user", content: usuario },
+          ],
+        }),
+      });
+      const datos = await r.json().catch(() => ({}));
+      if (!r.ok) {
+        const msg = datos?.error?.message || `HTTP ${r.status}`;
+        ultimo = { error: msg, estado: 502, via: i.via };
+        // 403 del Gateway sin tarjeta: no insiste, prueba el siguiente camino
+        continue;
+      }
+      return {
+        texto: (datos.choices?.[0]?.message?.content || "").trim(),
+        via: i.via,
+        modelo: i.modelo,
+        uso: datos.usage || null,
+      };
+    } catch (e) {
+      ultimo = { error: `no se pudo hablar con ${i.via}: ${e.message}`, estado: 502 };
+    }
+  }
+  return ultimo || { error: "sin respuesta del modelo", estado: 502 };
+}
 
 async function trae(ruta) {
   const r = await fetch(`${REPO}/${ruta}`);
@@ -62,17 +107,18 @@ export default async function handler(req, res) {
     res.status(405).json({ error: "usa POST" });
     return;
   }
-  const clave = process.env.AGENTE_CLAVE;
-  const recibida =
-    (req.headers.authorization || "").replace(/^Bearer\s+/i, "") || req.headers["x-clave"];
-  if (!clave) {
-    res.status(501).json({
-      error: "falta AGENTE_CLAVE en el proyecto: nadie debe poder gastar tu clave de modelo",
-    });
+  // Best-effort quota: the site may be paying for these calls, and the page is
+  // public. Per-instance memory only; good enough to stop casual abuse.
+  const ip = (req.headers["x-forwarded-for"] || "").split(",")[0].trim() || "anon";
+  const ahora = Date.now();
+  CUOTA.global = CUOTA.global.filter((s) => ahora - s < 86400_000);
+  CUOTA.porIp[ip] = (CUOTA.porIp[ip] || []).filter((s) => ahora - s < 3600_000);
+  if (CUOTA.global.length >= 200) {
+    res.status(429).json({ error: "el sitio ha agotado su cuota diaria de generación" });
     return;
   }
-  if (recibida !== clave) {
-    res.status(401).json({ error: "clave incorrecta" });
+  if (CUOTA.porIp[ip].length >= 15) {
+    res.status(429).json({ error: "demasiadas secciones seguidas desde tu conexión; prueba en una hora" });
     return;
   }
 
@@ -89,94 +135,19 @@ export default async function handler(req, res) {
     return;
   }
 
-  const prov = PROVEEDORES[process.env.AGENTE_PROVEEDOR || "openrouter"];
-  const apiKey = process.env[prov.env];
-  if (!apiKey) {
-    res.status(501).json({ error: `falta ${prov.env} en el proyecto` });
+  CUOTA.global.push(ahora);
+  CUOTA.porIp[ip].push(ahora);
+  const salida = await llamaModelo(sistema, usuario);
+  if (salida.error) {
+    res.status(salida.estado || 502).json({ error: salida.error, via: salida.via || null });
     return;
   }
-  const modelo = process.env.AGENTE_MODELO || prov.modelo;
-
-  const ctx = await contexto(numero);
-
-  const sistema = [
-    "Escribes el capítulo de una obra en castellano que ya tiene 33 capítulos.",
-    "El libro es un ensayo con archivo: se prueba con papeles, no se predica.",
-    "Devuelves SOLO el texto de la sección pedida, en Markdown, empezando por '## <n>. '.",
-    "",
-    "REGLAS QUE NO SE NEGOCIAN",
-    "- Tercera persona. Cero primera persona del narrador. No hay «yo», ni «nosotros» del autor.",
-    "- El narrador no valora, no explica la tesis y no pone moraleja.",
-    "- Cifras y hechos: solo los que constan en el dossier y en el capítulo anterior. Lo que no consta se escribe «no consta».",
-    "- Nombres propios: solo los de PERSONAS (Alfa, Boomer, Equis, Milenial, Zeta y sus oficios) y El Servidor.",
-    "- Documentos citados en bloque «> », con sus faltas sin corregir.",
-    "- Prohibidas las palabras «religión» y «fiesta».",
-    "- El Servidor habla en todos los capítulos: mínimo una frase, techo ocho, y no usa la primera persona.",
-    "- Cierre en imagen u objeto, nunca en tesis.",
-    "",
-    "RÉGIMEN VIGENTE DEL TEXTO (del propio repo):",
-    ctx.regimen,
-    "",
-    "MÉTODO DE CAPÍTULO (del propio repo):",
-    ctx.plantilla,
-    "",
-    "PERSONAS Y OFICIOS:",
-    ctx.personas,
-  ].join("\n");
-
-  const usuario = [
-    `Capítulo I.${numero}${titulo ? ` «${titulo}»` : ""}. Escribe la sección ${seccion} de ${total}.`,
-    indicaciones ? `\nIndicaciones del autor:\n${indicaciones}` : "",
-    ctx.dossier ? `\nDossier de este capítulo (material fijado, no se contradice):\n${ctx.dossier}` : "\nNo hay dossier para este capítulo: no inventes hechos nuevos; usa lo que ya está fijado.",
-    ctx.cierrePrevio ? `\nAsí termina el capítulo anterior (continuidad de voz y de estado):\n${ctx.cierrePrevio}` : "",
-    anteriores ? `\nLlevas escrito esto del capítulo:\n${anteriores}` : "",
-    "\nDevuelve solo la sección, sin comentarios ni títulos adicionales.",
-  ].join("\n");
-
-  const peticion =
-    prov.url.includes("anthropic")
-      ? { model: modelo, max_tokens: 2000, system: sistema, messages: [{ role: "user", content: usuario }] }
-      : {
-          model: modelo,
-          max_tokens: 2000,
-          temperature: 0.7,
-          messages: [
-            { role: "system", content: sistema },
-            { role: "user", content: usuario },
-          ],
-        };
-
-  let r;
-  try {
-    r = await fetch(prov.url, {
-      method: "POST",
-      headers: {
-        "content-type": "application/json",
-        ...(prov.url.includes("anthropic")
-          ? { "x-api-key": apiKey }
-          : { authorization: `Bearer ${apiKey}` }),
-        ...prov.cabeceras,
-      },
-      body: JSON.stringify(peticion),
-    });
-  } catch (e) {
-    res.status(502).json({ error: `no se pudo hablar con el proveedor: ${e.message}` });
-    return;
-  }
-  const datos = await r.json().catch(() => ({}));
-  if (!r.ok) {
-    res.status(502).json({ error: datos?.error?.message || `proveedor HTTP ${r.status}` });
-    return;
-  }
-  const texto = prov.url.includes("anthropic")
-    ? (datos.content || []).map((c) => c.text || "").join("")
-    : datos.choices?.[0]?.message?.content || "";
-
   res.status(200).json({
-    texto: texto.trim(),
-    modelo,
+    texto: salida.texto,
+    modelo: salida.modelo,
+    via: salida.via,
     seccion,
     total,
-    uso: datos.usage || null,
+    uso: salida.uso,
   });
 }
