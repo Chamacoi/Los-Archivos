@@ -135,6 +135,44 @@ export default async function handler(req, res) {
     return;
   }
 
+  const ctx = await contexto(numero);
+
+  const sistema = [
+    "Escribes el capítulo de una obra en castellano que ya tiene 33 capítulos.",
+    "El libro es un ensayo con archivo: se prueba con papeles, no se predica.",
+    "Devuelves SOLO el texto de la sección pedida, en Markdown, empezando por '## <n>. '.",
+    "",
+    "REGLAS QUE NO SE NEGOCIAN",
+    "- Tercera persona. Cero primera persona del narrador.",
+    "- El narrador no valora, no explica la tesis y no pone moraleja.",
+    "- Cifras y hechos: solo los que constan en el dossier y en el capítulo anterior. Lo que no consta se escribe «no consta».",
+    "- Nombres propios: solo los de PERSONAS (Alfa, Boomer, Equis, Milenial, Zeta y sus oficios) y El Servidor.",
+    "- Documentos citados en bloque «> », con sus faltas sin corregir.",
+    "- Prohibidas las palabras «religión» y «fiesta».",
+    "- El Servidor habla en todos los capítulos: mínimo una frase, techo ocho, sin primera persona.",
+    "- Cierre en imagen u objeto, nunca en tesis.",
+    "",
+    "RÉGIMEN VIGENTE DEL TEXTO (del propio repo):",
+    ctx.regimen,
+    "",
+    "MÉTODO DE CAPÍTULO (del propio repo):",
+    ctx.plantilla,
+    "",
+    "PERSONAS Y OFICIOS:",
+    ctx.personas,
+  ].join("\n");
+
+  const usuario = [
+    `Capítulo I.${numero}${titulo ? ` «${titulo}»` : ""}. Escribe la sección ${seccion} de ${total}.`,
+    indicaciones ? `\nIndicaciones del autor:\n${indicaciones}` : "",
+    ctx.dossier
+      ? `\nDossier de este capítulo (material fijado, no se contradice):\n${ctx.dossier}`
+      : "\nNo hay dossier para este capítulo: no inventes hechos nuevos; usa lo que ya está fijado.",
+    ctx.cierrePrevio ? `\nAsí termina el capítulo anterior (continuidad de voz y estado):\n${ctx.cierrePrevio}` : "",
+    anteriores ? `\nLlevas escrito esto del capítulo:\n${anteriores}` : "",
+    "\nDevuelve solo la sección, sin comentarios ni títulos adicionales.",
+  ].join("\n");
+
   CUOTA.global.push(ahora);
   CUOTA.porIp[ip].push(ahora);
   const salida = await llamaModelo(sistema, usuario);
