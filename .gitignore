@@ -24,3 +24,8 @@ __pycache__/
 
 # Artefactos del kit (se regeneran con `escritura/bin/nk paquete`)
 escritura/dist/
+.vercel
+
+# Enlace local al proyecto de Vercel (ids de equipo y proyecto, no secretos)
+.vercel/
+.env*

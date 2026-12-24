@@ -21,3 +21,6 @@ __pycache__/
 # Historial y metadatos del repositorio
 .git/
 .github/
+
+# Enlace local de la CLI
+.vercel/
