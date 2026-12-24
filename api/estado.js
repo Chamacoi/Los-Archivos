@@ -14,6 +14,7 @@ export default async function handler(req, res) {
   const vias = [];
   if (oidc) vias.push("vercel-ai-gateway (token OIDC por invocación)");
   if (process.env.OPENROUTER_API_KEY) vias.push("openrouter (clave del proyecto)");
+  if (process.env.AGENTE_DEMO_SIN_CLAVE === "1") vias.push("pollinations-demo (público, sin clave: solo para probar)");
 
   res.status(200).json({
     repo,

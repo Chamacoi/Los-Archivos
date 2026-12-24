@@ -29,6 +29,15 @@ async function llamaModelo(sistema, usuario, oidc) {
       modelo: process.env.AGENTE_MODELO || "deepseek/deepseek-chat-v3.1:free",
     });
   }
+  if (process.env.AGENTE_DEMO_SIN_CLAVE === "1") {
+    intentos.push({
+      via: "pollinations-demo",
+      url: "https://text.pollinations.ai/openai",
+      cabeceras: {},
+      modelo: "openai",
+      esDemo: true,
+    });
+  }
   if (!intentos.length) {
     return { error: "el sitio no tiene modelo configurado (ni AI Gateway ni clave de proveedor)", estado: 501 };
   }
@@ -42,7 +51,7 @@ async function llamaModelo(sistema, usuario, oidc) {
         body: JSON.stringify({
           model: i.modelo,
           temperature: 0.7,
-          max_tokens: 2048,
+          max_tokens: i.esDemo ? 2048 : 2048,
           messages: [
             { role: "system", content: sistema },
             { role: "user", content: usuario },
@@ -59,6 +68,7 @@ async function llamaModelo(sistema, usuario, oidc) {
       return {
         texto: (datos.choices?.[0]?.message?.content || "").trim(),
         via: i.via,
+        demo: Boolean(i.esDemo),
         modelo: i.modelo,
         uso: datos.usage || null,
       };
