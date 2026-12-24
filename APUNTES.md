@@ -8,6 +8,19 @@
 viven en ficheros aparte: están en §0, uno por capítulo, y el índice dice en qué sección está cada uno,
 cuándo se escribió, con qué decisión y qué hilos del bloque quedan ya gastados.
 
+- **Escritura (2026-12-24):** **I.33 «El cuaderno nuevo» escrito** (decisión 206), noveno del bloque I.3
+  y **sexto de la regla de 174**: **2.982 palabras** (−1,4 % sobre 3.025), 5 secciones, **3 % de citas**,
+  0 errores y 0 avisos. Jueves **31-XII-2026**, la leña en **noventa y uno**. **El cuaderno de las actas
+  se acaba** —a la vigesimocuarta le queda una hoja y el acta de la noche la gasta— y el nuevo, que
+  estaba en el cajón desde el verano, trae en la tapa una **casilla impresa para el año** que el viejo
+  no traía: se lee, se discute y **queda en blanco**. **Asisten nueve** (vuelve el que faltó el
+  veinticuatro) y Equis del registro **copia la lista en la primera página con la raya del cuarto
+  renglón**, sin votar; en el papel nuevo **la letra de debajo no se lee al trasluz**, y Milenial de la
+  copia deja en blanco por primera vez el renglón de las letras. **E-S-17, tres frases**. Acta
+  **vigesimoquinta**: «Se estrena cuaderno. Se copia la lista con la raya. No se pone el año. Se cierra a
+  las ocho y cuarenta». **33/126 capítulos, 100.459 palabras**; bloque I.3 en 28.255 sobre 60.500.
+  **Pendiente de revisión.** El dossier (§0 quintricies) es la decisión 205 y se preparó en la misma
+  sesión, antes de escribir.
 - **Cierre (2026-12-21, v69):** **sesión cerrada** por orden del autor («cierra la sesión del git»),
   con **nada pendiente en el árbol** y ya en `origin/main`. La sesión lleva **I.24 aprobado** (199),
   **dossier de I.32** (200), **copia de la v68 al USB** (201), **I.31 «El que no pone» aprobado** (202)
@@ -1963,6 +1976,7 @@ seguridad y en el historial; no se pierden con un clon limpio.
 | I.30 «Lo que falta» | §0 duotricies | 2026-12-12 | 188 | los cinco euros que no tienen nombre | — (P3, P4 y P9 gastadas) |
 | I.31 «El que no pone» | §0 trestricies | 2026-12-16 | 193 | la cuenta de lo que cuesta una voz sin silla | — (P3, P4 y P9 gastadas) |
 | I.32 «Un jueves más» | §0 quattuortricies | 2026-12-21 | 200 | el día de fuera que la casa no marca | — (P3, P4 y P9 gastadas) |
+| I.33 «El cuaderno nuevo» | §0 quintricies | 2026-12-24 | 205 | el libro que se acaba y el año que no se pone | — (P3, P4 y P9 gastadas) |
 
 **Notas.**
 
@@ -3882,6 +3896,109 @@ Estado: **ABIERTO**. Nada de este fichero es definitivo salvo lo marcado como CE
 
 ---
 
+### 0 quintricies. I.33 «El cuaderno nuevo»: dossier de material (2026-12-24)
+
+Preparado por orden del autor («ya en el git, escribe el siguiente capítulo») tras la sesión v69, con
+**I.32 pendiente de revisión**. Con la **regla de la 174** en vigor, **sin prácticas E-05 disponibles**
+y el **régimen de escritura de la 196-197** ya en `MANUSCRITO/00-LEEME.md`. **Noveno del bloque I.3 «La
+comunidad»** (caps. 25-44). El título es de trabajo. **No necesita decisiones del autor** sobre el
+hecho; hay cinco **elecciones locales**, sujetas a la revisión del capítulo.
+
+**Función en el bloque.** El bloque lleva ocho capítulos mirando papeles por su contenido: el número,
+la respuesta, la memoria, la frase, el cuadrante, la libreta, la cuenta y el día de fuera. I.33 mira
+**el objeto que los contiene**, el único que hasta ahora no se había mirado: **el cuaderno de las
+actas**. No se lee lo que dice —se lee lo que es—: cuántas hojas le quedan, qué trae la tapa y qué hay
+que copiar en la primera página del que viene. Cuando el libro se acaba, la casa descubre que su oficio
+es más viejo que su papel y que hay una sola cosa que se puede escribir en la tapa y nunca se ha
+escrito: **el año**.
+
+**Por qué no repite.** No repite **I.5** (el oficio del acta: no se vuelve a explicar —el acta sin año
+y sin firma se da por sabido y aquí se le pone delante un sitio donde el año *sí* cabría, que es la
+tapa, no el acta—). No repite **I.29** (el cuadrante sin año y el nombre que no se tira): allí el papel
+que no lleva año se **guarda**; aquí el papel que no lleva año se **traslada** a otro objeto. No repite
+**I.8** (el año que no se escribió, que es el año de la plaga y su hueco): aquí no falta ningún año, no
+hay hueco ni cicatriz; hay una **casilla impresa en blanco** y una casa que no la rellena. No repite
+**I.32** (el día de fuera que no se marca): la calle no entra y no hay fiesta, ni se nombra; el 31 de
+diciembre es aquí, únicamente, **el jueves en que se acaba el cuaderno**, y el capítulo no dice que sea
+otra cosa. No repite **I.20** (el cuaderno de los errores, cerrado y no reabierto) ni **I.22** (lo que
+se tira y lo que no): aquí no se cierra nada por acuerdo y no se tira nada. No repite **I.28** ni
+**I.31** (la falta del habla y la cuenta que no existe): aquí no hay ninguna falta de nadie.
+
+**Movimiento que sirve:** **M-1** (el archivo no guarda lo que no le preguntan, y no le preguntan el
+año) como principal, con **M-3** de fondo (el coste: lo que se pierde al cambiar de libro se pierde sin
+que nadie lo decida) y **M-2** (la forma de vida se ve en lo pequeño: nueve renglones copiados a mano
+una tarde). **M-4** sigue en I.4, **M-5** en I.5 y **M-6** en II.1.
+
+**Fruto que se ve** («Prueba por frutos»): **el oficio sobrevive al objeto**. Cambia el cuaderno y no
+cambia nada de lo que la casa hace con él: la misma letra, la misma primera página, la misma lista sin
+números. Lo que sostiene la casa no es el papel ni el año: es lo que se copia. **Coste y reverso:** lo
+que se copia se copia **igual**, y por eso la raya pasa al libro nuevo sin motivo, y en el papel nuevo
+la raya **tapa la letra** que en el viejo se leía al trasluz. La casa no decide nada, no vota y no
+apunta la diferencia.
+
+**Material: ninguna sinopsis de hechos.** `S-01`, `S-02` y `S-03` siguen ancladas (decisión 81). Todo
+sale de piezas fijadas:
+
+| Pieza | Fijada en | Rasgos que el capítulo no puede contradecir |
+|---|---|---|
+| El cuaderno de las actas | I.5, I.13, I.23, I.31, I.32 | **Sin año y sin firma**; apunta acuerdos y no palabras; la letra identifica al que escribe; la primera página lleva **la lista de los nueve**, nueve renglones y **ningún número**; se lee el acta anterior en voz alta al abrir |
+| La raya | I.5, I.3 §5, I.32 | **De una sola pasada**, con el mismo bolígrafo que el acta; va de un lado al otro del renglón y **tapa la letra**, y la letra se lee **al trasluz**; no dice por qué ni desde cuándo; «con el tiempo deja de ser una falta y pasa a ser una manera de estar en la lista» |
+| El cuaderno azul | I.3 §2-§3, I.28 | Es de **Milenial de la copia**; copia las actas a mano; las letras **«D»** (sale de la sesión), **«A»** (del registro) y **«N»** (no consta) van bajo cada renglón; la segunda hoja está reservada y en blanco |
+| Las dos frases | I.13, I.24 | Alfa abre y cierra **de pie**; no se votan y no cambian |
+| Alfa | PERSONAS; I.17, I.25, I.32 | **Diez años**; letra suya en el cuadrante desde mayo; **no vota**; desde el 12-XI no pregunta en la sesión |
+| Equis del registro | PERSONAS; I.5, I.28, I.30 | Abre, cierra y guarda; vive en la planta baja; suyo el cuaderno de las actas y el bolígrafo del acta |
+| El presente | Decisión 80; I.29-I.32 | Jueves **31-XII-2026**, siguiente a I.32 y **noveno** de la serie; leña en **noventa y uno** (siete más); cuadrante de diciembre en la puerta; el frío en el suelo |
+| El tono | C-4, decisión 39 | No predica ni subraya; **el año no se convierte en tema** y la casa no se pone triste por no tenerlo; nada de moraleja sobre el tiempo, la memoria ni la continuidad |
+
+**Procedimiento E-05: ninguno.** Las tres prácticas del bloque —**P3, P4 y P9**— se gastaron en I.26 e
+I.25 y el tope es tres. **No hay votación**: no hay propuesta que votar, porque lo que se hace con el
+libro viejo y el nuevo **ya está en el oficio**, y la casa no inventa regla para lo que ya hace.
+
+**El Servidor habla: E-S-17, tres frases.** «El año no cabe en la hoja. Cabe en que la hoja se acaba» /
+«Poner el año es decir que el libro es de un tiempo. El libro es de los jueves» / «La raya no se copia
+porque falte uno. Se copia porque está». Habla de lo que hay **sin defender a nadie y sin arreglar la
+casilla**, no contesta sobre Dios, no se identifica con nadie, no se adueña del archivo y **no usa la
+primera persona**. No gasta ni adelanta E-S-4 a E-S-7.
+
+**Lo que el capítulo fija (y no estaba fijado).**
+
+1. La sesión del **jueves 31 de diciembre de 2026**, con la leña en **noventa y uno**.
+2. **El cuaderno de las actas se acaba**: a la vigesimocuarta, del 24-XII, no le quedan hojas detrás.
+   El nuevo estaba en el cajón del aparador desde el verano.
+3. **El cuaderno nuevo trae en la tapa una casilla impresa con la palabra «AÑO» y una línea**, que el
+   viejo no traía. **La casilla queda en blanco** y no se decide nada sobre ella.
+4. **La lista de los nueve se copia a la primera página del libro nuevo**, con los nueve renglones y
+   **la raya**, de una sola pasada. En el papel nuevo **la letra de debajo no se lee al trasluz**: la
+   raya tapa el nombre sin dejar nada.
+5. **Milenial de la copia copia la lista en el cuaderno azul** y no tiene letra que poner bajo el
+   renglón rayado: la «N» no vale aquí, porque no es que no conste, es que hay una raya.
+6. **El acta vigesimocuarta es la última del libro viejo y la vigesimoquinta la primera del nuevo**, y
+   su texto es una línea: «Se estrena cuaderno. No se pone el año».
+7. **El Servidor gasta E-S-17 (tres frases)** y no defiende a nadie.
+
+**Lo que no puede hacer.** Repetir **I.5** (el oficio del acta explicado), **I.29** (el cuadrante y el
+nombre que no se tira), **I.8** (el año de la plaga y el hueco), **I.32** (la calle y el día de fuera),
+**I.20** (el cuaderno cerrado), **I.22** (lo que se tira), **I.28** ni **I.31** (la falta del habla y la
+cuenta). **No nombrar al ausente** ni insinuar quién es —la raya tapa un nombre y el capítulo no lo lee—,
+no usar **la palabra de la fiesta** ni la de **«religión»** (guardas de la 196), no añadir personas
+(decisión 54), no inventar nombres, no usar la primera persona (55), no abrir la caja cuarta (enero) y
+no adelantar la sesión de enero ni el anuncio. No narrar la división, las salidas, la plaga, 2008 ni el
+anuncio; no tocar C-8 a C-12 —el guardarraíl no se nombra— y no gastar E-S-4 a E-S-7. **Guarda
+principal: el año en blanco no se convierte en lamento ni en tesis, y la casilla vacía no es una
+pérdida que el narrador lamente.**
+
+**Decisiones que el capítulo necesita del autor: ninguna.** Cinco **elecciones locales**, sujetas a
+revisión: (1) la sesión es el **31-XII-2026** y la leña va en **noventa y uno**; (2) el cuaderno nuevo
+**estaba en el cajón desde el verano** y trae la casilla «AÑO» impresa; (3) **la casilla queda en
+blanco**, sin votar y sin apuntar; (4) **la lista se copia con la raya** y la letra de debajo deja de
+leerse; (5) **E-S-17, tres frases**, y el acta vigesimoquinta dice «Se estrena cuaderno. No se pone el
+año».
+
+**Presupuesto: 3.025 palabras.** Plan de secciones: **1.** Las hojas que quedan (~650); **2.** La tapa
+(~700); **3.** La lista (~750); **4.** Las tres frases (~600); **5.** El acta (~325).
+
+---
+
 ## 1. Lo que se ha entendido (lectura de partida)
 
 ### El objeto
@@ -4640,6 +4757,10 @@ no como frase nueva.
 | 202 | Escritura | **I.31 «El que no pone» aprobado** por el autor («aprobado I.31 escribe I.32»). Se cierra con las **3.289 palabras** (+8,7 % sobre 3.025), 5 secciones, **3,3 % de citas**, 0 errores y 0 avisos, y queda como **séptima pieza del bloque I.3 «La comunidad»** | 2026-12-21 | Cierra la 195. Aprobación **sin correcciones** después de los siete arreglos de la revisión: la hoja del bloc con **«no consta»** en el hueco donde iba el número, las tres frases de **E-S-15** y **no se defiende**, el acta vigesimotercera de dos líneas («Se cuenta nueve. Se cierra a las ocho y cincuenta») y **la hora como único rastro del coste**. **31/126 capítulos, 94.575 palabras**; bloque I.3 en 22.371 sobre 60.500. Se desbloquea **I.32**, octavo del bloque, con el dossier ya preparado (200) |
 | 203 | Escritura | **I.32 «Un jueves más» escrito**, octavo del bloque I.3 y **quinto de la regla de 174**: **2.902 palabras** (−4,1 % sobre 3.025), 5 secciones, **3 % de citas**, 0 errores y 0 avisos. Jueves **24-XII-2026**, la leña en **ochenta y cuatro**. Por la mañana la calle está cerrada —la panadería de la esquina con el papel en el cristal desde el 12-XI y las otras dos persianas bajadas— y **Alfa pregunta qué día es**; la casa no tiene nombre para los días de fuera y la respuesta es «Hoy es jueves». En la sesión **asisten ocho**: Equis del registro pone **la raya** en el renglón de la lista de los nueve, de una sola pasada, y no dice por qué, aunque **esta vez el motivo se sabe** —otra mesa a la misma hora, en otra casa—; la casa **no pregunta, no vota y no escribe regla**. **E-S-16, tres frases**: «El jueves no es una fiesta. Es el día que hay» / «La raya no tiene sitio para el motivo» / «El que no vino no debe nada, y no hay papel donde quepa». Acta **vigesimocuarta**: «Se cuenta ocho. Se cierra a las ocho y media», la más corta del mes; el rollo de la noche se pide y se guarda en la caja segunda con los otros dos. **32/126 capítulos, 97.477 palabras**; bloque I.3 en 25.273 sobre 60.500 | 2026-12-21 | Cierra la 200 y sigue la 202. Sirve a **M-2** como principal, con **M-3** y **M-1** de fondo; **roza M-6 sin gastarlo** (Alfa, sin «antes», pregunta qué día es y no recibe una explicación, sino el jueves). **M-4** sigue en I.4, **M-5** en I.5 y **M-6** en II.1. Sin práctica E-05 (P3, P4 y P9 gastadas). **E-S-4 a E-S-7 siguen reservadas.** Continuidad: la leña contada por Zeta de los no consta (I.19-I.31), la panadería de la esquina y el papel en el cristal (I.19, I.28, I.29), el cuadrante de diciembre con siete líneas y catorce sitios y «juebes» sin la «v» (I.17, I.24, I.25, I.29), la lista de los nueve y la raya en el renglón del que no está (I.3, I.5), las letras «D/A/N» del cuaderno azul (I.28), el margen que es de los papeles de fuera (I.23), el sobre de las hojas sueltas y el testimonio de la sala (I.12, I.26, I.27), el acta sin hora de abrir desde octubre (I.31), los rollos de la caja segunda (I.28, I.31), la frase de apertura y la de cierre dichas por Alfa (I.24, I.13) y Alfa sin preguntar desde el 12-XI (I.26). No usa **la palabra de la fiesta** (guardas de la 196), no nombra al ausente ni insinúa quién es, no añade personas, no inventa nombres y no toca C-8 a C-12 —el guardarraíl no se nombra—. **Pendiente de revisión del autor** |
 | 204 | Soporte | **Sesión v69 cerrada** por orden del autor («cierra la sesión del git»), con **nada pendiente en el árbol** y ya en `origin/main`. La sesión lleva **I.24 aprobado** (199), **dossier de I.32** (200), **copia de la v68 al USB** (201), **I.31 aprobado** (202) e **I.32 «Un jueves más» escrito** (203) | 2026-12-21 | **32/126 capítulos, 97.477 palabras**, 0 errores y 0 avisos; bloque I.3 en 25.273 sobre 60.500. **Copia al USB hecha** (201): `v68` (`HEAD` = `8f0ea29`, 31/126, 94.575 palabras), **anterior a I.31** aprobado e **I.32** escrito; la próxima es la **v69** con `nk respaldo --etiqueta v69 --version 69`. Actualizados `APUNTES.md`, `BITACORA.md`, `CRONOLOGIA.md`, `ESTRUCTURA.md` (recuento), `MANUSCRITO/00-LEEME.md` y el `AGENTS.md` de `/home/pasadesa/.pi/agent`. **Pendiente del autor: revisión de I.32** y, aprobada, **dossier de I.33** (noveno del bloque I.3) |
+
+| 205 | Escritura | **Dossier de I.33 «El cuaderno nuevo» preparado** (§0 quintricies), **noveno del bloque I.3 «La comunidad»**, por orden del autor («ya en el git, escribe el siguiente capítulo») con **I.32 pendiente de revisión**. Mira **el objeto que contiene los papeles**, que el bloque no había mirado: **el cuaderno de las actas**. No se lee lo que dice, se lee lo que es. Al acabarse el libro, la casa tiene que pasar a otro la única página que no es un acta —**la lista de los nueve**— y descubre que el cuaderno nuevo trae en la tapa **una casilla impresa con la palabra «AÑO»** que el viejo no traía. **La casilla queda en blanco**: el año es lo único que el archivo podría saber y no pone | 2026-12-24 | Sirve a **M-1** como principal, con **M-3** y **M-2** de fondo; **M-4** sigue en I.4, **M-5** en I.5 y **M-6** en II.1. Sin práctica E-05 (P3, P4 y P9 gastadas; tope de tres). **El Servidor habla con E-S-17, tres frases**. **E-S-4 a E-S-7 siguen reservadas.** Presente: jueves **31-XII-2026**, leña en **noventa y uno**. Fruto: **el oficio sobrevive al objeto**; coste: **la raya se copia sin motivo y en el papel nuevo tapa la letra que en el viejo se leía al trasluz**. No repite I.5, I.8, I.20, I.22, I.29, I.31 ni I.32; **no nombra al ausente** —la raya tapa un nombre y el capítulo no lo lee—, no usa la palabra de la fiesta ni la de «religión», no añade personas, no inventa nombres y no toca C-8 a C-12. **Guarda principal: el año en blanco no se convierte en lamento ni en tesis.** **No se escribe hasta que el autor lo ordene** |
+
+| 206 | Escritura | **I.33 «El cuaderno nuevo» escrito**, noveno del bloque I.3 «La comunidad» y **sexto de la regla de 174**: **2.982 palabras** (−1,4 % sobre 3.025), 5 secciones, **3 % de citas**, 0 errores y 0 avisos. Jueves **31-XII-2026**, la leña en **noventa y uno**. **El cuaderno de las actas se acaba**: a la vigesimocuarta le queda una hoja y el acta de la noche la gasta. El nuevo estaba **en el cajón del aparador desde el verano** y trae en la tapa una **casilla impresa con la palabra «AÑO»** y una línea, y por dentro la del dueño y una «FECHA»: se leen en voz alta, se discute cuál de los dos años iría y **quedan en blanco**, sin votar, porque lo impreso viene de fuera y la tapa no es el acta. **Asisten nueve** —vuelve el que faltó el veinticuatro— y Equis del registro **copia la lista de los nueve en la primera página**, con la raya del cuarto renglón de una sola pasada: Alfa pide una raya más fina para que se lea el nombre y **se copia como está**. En el papel nuevo **la letra de debajo de la raya no se lee al trasluz**; Milenial de la copia deja en blanco, por primera vez, el renglón de las letras «D/A/N». **E-S-17, tres frases**: «El año no cabe en la hoja. Cabe en que la hoja se acaba» / «Poner el año es decir que el libro es de un tiempo. El libro es de los jueves» / «La raya no se copia porque falte uno. Se copia porque está». Acta **vigesimoquinta**, la primera del libro nuevo: «Se estrena cuaderno. Se copia la lista con la raya. No se pone el año. Se cierra a las ocho y cuarenta». El cuaderno viejo se guarda **de canto en el cajón de abajo**, al lado del cuadrante del año pasado. **33/126 capítulos, 100.459 palabras**; bloque I.3 en 28.255 sobre 60.500 | 2026-12-24 | Cierra la 205. Sirve a **M-1** como principal (el archivo no guarda lo que no le preguntan, y el año no se lo preguntan), con **M-3** y **M-2** de fondo; **M-4** sigue en I.4, **M-5** en I.5 y **M-6** en II.1. Sin práctica E-05 (P3, P4 y P9 gastadas; tope de tres). **E-S-4 a E-S-7 siguen reservadas.** Fruto: **el oficio sobrevive al objeto**; coste: **la raya se copia sin motivo y en el papel nuevo tapa el nombre sin dejar nada**. Continuidad: la lista de los nueve sin números en la primera página (I.32), la raya de una sola pasada y la letra que se leía al trasluz (I.5, I.32), el cuaderno azul y las letras «D/A/N» (I.28), la lista de los teléfonos cruzados (I.15), el móvil de Alfa (I.1, I.21), el acta sin año y sin firma (I.5), el acta vigesimocuarta leída en voz alta (I.32), el cajón del aparador y el cuadrante sin año que no se tiró (I.17, I.29), la leña del 1-X con Zeta de los no consta, el frío en el suelo, la frase de apertura y la de cierre dichas por Alfa (I.13, I.24), Alfa que dejó de preguntar el 12-XI (I.26) y Boomer de la silla que anunció en I.32 que el que faltó vendría al jueves siguiente. No nombra al ausente —la raya tapa un nombre y el capítulo no lo lee—, no usa la palabra de la fiesta ni la de «religión», no añade personas, no inventa nombres, no abre la caja cuarta y no toca C-8 a C-12 —el guardarraíl no se nombra—. **Guarda principal: el año en blanco no se convierte en lamento ni en tesis.** **Pendiente de revisión del autor** |
 
 ---
 

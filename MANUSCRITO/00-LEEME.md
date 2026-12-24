@@ -180,6 +180,13 @@ la calle cerrada, **Alfa pregunta qué día es** y la casa no tiene nombre para 
 **asisten ocho**, la raya en el renglón del que no está y **E-S-16 en tres frases**. **Pendiente de
 revisión del autor.** Dossier en `../APUNTES.md` §0 quattuortricies.
 
+Sigue I.33: «Capítulo 33. El cuaderno nuevo», **2.982 palabras**, escrito el 2026-12-24 (decisión 206).
+Noveno del bloque I.3 y sexto de la regla del habla. Jueves 31-XII-2026, la leña en noventa y uno; el
+cuaderno de las actas se acaba y el nuevo trae en la tapa una **casilla impresa para el año** que queda
+en blanco; la lista de los nueve se copia en la primera página **con la raya** y en el papel nuevo la
+letra de debajo no se lee al trasluz; **E-S-17 en tres frases**; acta vigesimoquinta, la primera del
+libro nuevo. **Pendiente de revisión del autor.** Dossier en `../APUNTES.md` §0 quintricies.
+
 *Nota del 2026-12-17:* el puntero de `../APUNTES.md` §0 da por aprobados I.1 a I.29, pero el registro
 de decisiones no tiene fila de aprobación de **I.24** (escrita en la 154). Se deja como estaba hasta que
 el autor lo diga; la falta está anotada aquí y no se silencia.

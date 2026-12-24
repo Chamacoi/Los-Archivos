@@ -4,8 +4,8 @@
   "objetivo_palabras": 381104,
   "objetivo_tipo": "referencia",
   "capitulos": 126,
-  "escritos": 32,
-  "palabras": 97477,
+  "escritos": 33,
+  "palabras": 100459,
   "metodo_conteo": "palabras",
   "tolerancia": 0.2,
   "partes": [
@@ -14,8 +14,8 @@
       "titulo": "Los que oyeron",
       "capitulos": 63,
       "presupuesto": 190552,
-      "escritos": 32,
-      "palabras": 97477
+      "escritos": 33,
+      "palabras": 100459
     },
     {
       "id": "II",
@@ -349,11 +349,11 @@
     },
     {
       "id": "I.33",
-      "titulo": "",
-      "escrito": false,
-      "palabras": 0,
+      "titulo": "El cuaderno nuevo",
+      "escrito": true,
+      "palabras": 2982,
       "presupuesto": 3025,
-      "desviacion": -1.0,
+      "desviacion": -0.0142,
       "fuera_de_tolerancia": false,
       "fichero": "MANUSCRITO/01-parte-I/33-capitulo.md"
     },
