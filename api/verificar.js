@@ -61,7 +61,7 @@ function auditar(texto, numero, presupuesto) {
   const yo = (narracion.match(PRIMERA_PERSONA) || []).length;
   if (yo > 0) {
     const ejemplos = [...new Set((narracion.match(PRIMERA_PERSONA) || []).map((s) => s.toLowerCase()))].slice(0, 4);
-    avisos.push(`${yo} marcas de primera persona en la narración (máximo 0): ${ejemplos.join(", ")}`);
+    avisos.push(`${yo} ${yo === 1 ? "marca" : "marcas"} de primera persona en la narración (máximo 0): ${ejemplos.join(", ")}`);
   }
 
   // 6. Adverbios de valoración y cierre con tesis
@@ -80,7 +80,11 @@ function auditar(texto, numero, presupuesto) {
 
   // 8. Nombres propios: no se puede completar sin el canon; se avisa si aparece un nombre nuevo probable
   const permitidos = ["alfa", "boomer", "equis", "milenial", "zeta", "servidor", "token", "insight", "chamacoi"];
-  const nombres = [...new Set((texto.match(/\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}\b/g) || []).map((n) => n.toLowerCase()))];
+  // Solo palabras capitalizadas en mitad de frase: al principio de línea o tras
+  // punto se capitaliza por norma, y eso no dice nada de un nombre.
+  const nombres = [...new Set(
+    (texto.match(/(?<=[^\n.!?;:>«—\s]\s)[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}\b/g) || []).map((n) => n.trim().toLowerCase())
+  )];
   const sospechosos = nombres.filter(
     (n) => !permitidos.includes(n) && !permitidos.some((p) => n.startsWith(p))
   );
