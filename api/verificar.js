@@ -115,12 +115,8 @@ export default async function handler(req, res) {
     res.status(405).json({ error: "usa POST" });
     return;
   }
-  const clave = process.env.AGENTE_CLAVE;
-  const recibida = (req.headers.authorization || "").replace(/^Bearer\s+/i, "") || req.headers["x-clave"];
-  if (clave && recibida !== clave) {
-    res.status(401).json({ error: "clave incorrecta" });
-    return;
-  }
+  // Public on purpose: this endpoint never calls a model and spends nothing.
+  // The access key only guards /api/seccion, which does spend tokens.
   const cuerpo = typeof req.body === "string" ? JSON.parse(req.body || "{}") : req.body || {};
   const numero = Number(cuerpo.numero) || 0;
   const texto = (cuerpo.texto || "").toString();

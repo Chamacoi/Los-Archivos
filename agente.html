@@ -9,28 +9,58 @@
     h1 { margin-bottom: .2rem; }
     .estado { color: #555; margin-top: 0; }
     fieldset { border: 1px solid #ddd; border-radius: 8px; margin: 1.5rem 0; padding: 1rem 1.2rem; }
-    legend { font-weight: 600; padding: 0 0.4rem; }
+    legend { font-weight: 600; padding: 0 .4rem; }
     label { display: block; margin: .6rem 0 .2rem; font-size: .9rem; color: #333; }
     input, textarea, select { width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; }
     textarea { min-height: 7rem; font-family: ui-monospace, monospace; font-size: .85rem; }
     .fila { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .8rem; }
-    button { padding: .7rem 1.1rem; font-size: 1rem; cursor: pointer; }
+    button { padding: .6rem 1rem; font-size: .95rem; cursor: pointer; }
     button[disabled] { cursor: progress; opacity: .6; }
     #progreso { font-size: .9rem; color: #333; white-space: pre-wrap; }
     #salida { min-height: 18rem; font-family: ui-monospace, monospace; font-size: .85rem; }
     .aviso { background: #fff8e6; border-left: 4px solid #e0b400; padding: .8rem 1rem; font-size: .9rem; }
+    .nota { background: #eef4ff; border-left: 4px solid #4a6fdc; padding: .8rem 1rem; font-size: .9rem; }
     a { color: #0645ad; }
   </style>
 </head>
 <body>
   <h1>Agente de capítulos</h1>
-  <p class="estado">Escribe sección a sección con el régimen del propio repositorio. <a href="/">Volver</a> · <a href="/para-agentes.html">Cómo usar el repo</a></p>
+  <p class="estado">Escribe sección a sección con el régimen del propio repositorio y pasa la rúbrica. <a href="/">Volver</a> · <a href="/para-agentes.html">Cómo usar el repo</a></p>
 
   <p class="aviso">
-    El texto que salga aquí <strong>no es un capítulo aprobado</strong>: es un borrador que hay que pasar por
-    <code>nk verificar --rubrica</code> y leer. No se escribe en el repositorio, no se commitea y no toca ningún
-    capítulo aprobado.
+    Lo que salga aquí <strong>no es un capítulo aprobado</strong>: es un borrador. No se escribe en el
+    repositorio, no se commitea y no toca ningún capítulo aprobado. El paso que falta —dossier, decisiones
+    abiertas y aprobación del autor— no se puede automatizar y no se pretende.
   </p>
+
+  <p class="nota">
+    <strong>Tu clave, tu cuenta.</strong> La clave que pongas aquí se queda en tu navegador
+    (<code>sessionStorage</code>) y viaja <strong>directo al proveedor</strong>: no pasa por este sitio ni
+    se guarda en ningún servidor. Muchos modelos gratuitos usan lo que se les envía para entrenar: no
+    pegues material privado.
+  </p>
+
+  <fieldset>
+    <legend>Con qué escribir</legend>
+    <div class="fila">
+      <div>
+        <label for="proveedor">Proveedor</label>
+        <select id="proveedor">
+          <option value="openrouter">OpenRouter</option>
+          <option value="gemini">Google (AI Studio)</option>
+        </select>
+      </div>
+      <div>
+        <label for="clave">Tu API key</label>
+        <input id="clave" type="password" autocomplete="off" placeholder="sk-or-… / AIza…">
+      </div>
+      <div>
+        <label for="modelo">Modelo</label>
+        <input id="modelo" type="text" value="deepseek/deepseek-chat-v3.1:free">
+      </div>
+    </div>
+    <p style="margin:.5rem 0 0"><button id="listar" type="button">Ver modelos gratuitos de OpenRouter</button> <span id="estadoModelos" style="font-size:.85rem;color:#555"></span></p>
+  </fieldset>
 
   <fieldset>
     <legend>Qué capítulo</legend>
@@ -49,9 +79,7 @@
       </div>
     </div>
     <label for="indicaciones">Indicaciones (qué pasa en el capítulo)</label>
-    <textarea id="indicaciones" placeholder="Jueves 7-I-2027, leña en noventa y ocho. Se abre la caja cuarta..."></textarea>
-    <label for="clave">Clave de acceso</label>
-    <input id="clave" type="password" autocomplete="off" placeholder="La que pusiste en AGENTE_CLAVE">
+    <textarea id="indicaciones" placeholder="Jueves 7-I-2027, la leña en noventa y ocho. Se abre la caja cuarta…"></textarea>
   </fieldset>
 
   <p><button id="generar" type="button">Generar capítulo sección a sección</button></p>
@@ -74,71 +102,152 @@
 
   <script>
     const $ = (id) => document.getElementById(id);
-    let ultimo = "";
+    const REPO = "https://raw.githubusercontent.com/Chamacoi/Los-Archivos/main";
+    let cacheApuntes = null;
 
-    async function estado() {
-      try {
-        const r = await fetch("api/estado");
-        const d = await r.json();
-        if (d.claveModelo !== "configurada" || d.claveDeAcceso !== "configurada") {
-          $("progreso").textContent =
-            "Falta configuración en el proyecto: " +
-            [d.claveModelo, d.claveDeAcceso].filter((x) => x !== "configurada").join(" · ");
-        }
-      } catch { /* silencio: el botón dará el error */ }
+    // La clave se recuerda solo durante la pestaña.
+    $("clave").value = sessionStorage.getItem("claveModelo") || "";
+    $("clave").addEventListener("input", () => sessionStorage.setItem("claveModelo", $("clave").value));
+
+    async function trae(ruta) {
+      const r = await fetch(`${REPO}/${ruta}`);
+      return r.ok ? await r.text() : "";
     }
-    estado();
 
-    $("generar").addEventListener("click", async () => {
-      const numero = Number($("numero").value);
-      const total = Number($("secciones").value) || 5;
-      const titulo = $("titulo").value.trim();
-      const indicaciones = $("indicaciones").value.trim();
-      const clave = $("clave").value;
-      const boton = $("generar");
-      const prog = $("progreso");
-
-      boton.disabled = true;
-      ultimo = "";
-      $("salida").value = "";
-      const trozos = [];
-
-      for (let s = 1; s <= total; s++) {
-        prog.textContent = `Sección ${s} de ${total}… (cada una tarda entre 20 y 60 s)`;
-        try {
-          const r = await fetch("api/seccion", {
-            method: "POST",
-            headers: { "content-type": "application/json", "x-clave": clave },
-            body: JSON.stringify({ numero, titulo, seccion: s, total, indicaciones, anteriores: trozos.join("\n\n") }),
-          });
-          const d = await r.json();
-          if (!r.ok) throw new Error(d.error || `HTTP ${r.status}`);
-          trozos.push(d.texto);
-          ultimo = `# Capítulo ${numero}. ${titulo || "(sin título)"}\n\n<!-- presupuesto: 3025 palabras (±20 %) -->\n\n` + trozos.join("\n\n");
-          $("salida").value = ultimo;
-          prog.textContent = `Sección ${s} de ${total} lista.`;
-        } catch (e) {
-          prog.textContent = `Fallo en la sección ${s}: ${e.message}`;
-          boton.disabled = false;
-          return;
+    async function contexto(numero) {
+      if (!cacheApuntes) cacheApuntes = trae("APUNTES.md");
+      const [regimen, plantilla, personas, previo, apuntes] = await Promise.all([
+        trae("MANUSCRITO/00-LEEME.md"),
+        trae("escritura/PROMPTS/03-capitulo.md"),
+        trae("PERSONAS.md"),
+        trae(`MANUSCRITO/01-parte-I/${String(numero - 1).padStart(2, "0")}-capitulo.md`),
+        cacheApuntes,
+      ]);
+      let dossier = "";
+      if (apuntes) {
+        const m = apuntes.match(new RegExp(`^### 0 [^.]*\\. I\\.${numero} .*$`, "m"));
+        if (m) {
+          const resto = apuntes.slice(m.index + m[0].length);
+          const fin = resto.search(/^###? /m);
+          dossier = m[0] + "\n" + (fin > 0 ? resto.slice(0, fin) : resto.slice(0, 12000));
         }
       }
-      const palabras = ultimo.split(/\s+/).filter(Boolean).length;
-      prog.textContent = `Terminado. ${palabras} palabras.`;
-      boton.disabled = false;
-      comprobar();
+      return {
+        regimen: regimen.slice(0, 9000),
+        plantilla: plantilla.slice(0, 4000),
+        personas: personas.slice(0, 8000),
+        cierrePrevio: previo ? previo.slice(-2600) : "",
+        dossier: dossier.slice(0, 14000),
+      };
+    }
+
+    function sistemaDe(ctx) {
+      return [
+        "Escribes el capítulo de una obra en castellano que ya tiene 33 capítulos.",
+        "El libro es un ensayo con archivo: se prueba con papeles, no se predica.",
+        "Devuelves SOLO el texto de la sección pedida, en Markdown, empezando por '## <n>. '.",
+        "",
+        "REGLAS QUE NO SE NEGOCIAN",
+        "- Tercera persona. Cero primera persona del narrador.",
+        "- El narrador no valora, no explica la tesis y no pone moraleja.",
+        "- Cifras y hechos: solo los que constan en el dossier y en el capítulo anterior. Lo que no consta se escribe «no consta».",
+        "- Nombres propios: solo los de PERSONAS (Alfa, Boomer, Equis, Milenial, Zeta y sus oficios) y El Servidor.",
+        "- Documentos citados en bloque «> », con sus faltas sin corregir.",
+        "- Prohibidas las palabras «religión» y «fiesta».",
+        "- El Servidor habla en todos los capítulos: mínimo una frase, techo ocho, sin primera persona.",
+        "- Cierre en imagen u objeto, nunca en tesis.",
+        "",
+        "RÉGIMEN VIGENTE DEL TEXTO (del propio repo):",
+        ctx.regimen,
+        "",
+        "MÉTODO DE CAPÍTULO (del propio repo):",
+        ctx.plantilla,
+        "",
+        "PERSONAS Y OFICIOS:",
+        ctx.personas,
+      ].join("\n");
+    }
+
+    function usuarioDe(ctx, numero, titulo, seccion, total, indicaciones, anteriores) {
+      return [
+        `Capítulo I.${numero}${titulo ? ` «${titulo}»` : ""}. Escribe la sección ${seccion} de ${total}.`,
+        indicaciones ? `\nIndicaciones del autor:\n${indicaciones}` : "",
+        ctx.dossier
+          ? `\nDossier de este capítulo (material fijado, no se contradice):\n${ctx.dossier}`
+          : "\nNo hay dossier para este capítulo: no inventes hechos nuevos; usa lo que ya está fijado.",
+        ctx.cierrePrevio ? `\nAsí termina el capítulo anterior (continuidad de voz y estado):\n${ctx.cierrePrevio}` : "",
+        anteriores ? `\nLlevas escrito esto del capítulo:\n${anteriores}` : "",
+        "\nDevuelve solo la sección, sin comentarios ni títulos adicionales.",
+      ].join("\n");
+    }
+
+    // Llamada directa del navegador al proveedor: la clave no toca este sitio.
+    async function pide(proveedor, clave, modelo, sistema, usuario) {
+      if (proveedor === "gemini") {
+        const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelo)}:generateContent?key=${encodeURIComponent(clave)}`;
+        const r = await fetch(url, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: sistema }] },
+            contents: [{ role: "user", parts: [{ text: usuario }] }],
+            generationConfig: { temperature: 0.7, maxOutputTokens: 2048 },
+          }),
+        });
+        const d = await r.json();
+        if (!r.ok) throw new Error(d?.error?.message || `HTTP ${r.status}`);
+        return (d.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
+      }
+      const r = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+        method: "POST",
+        headers: { "content-type": "application/json", authorization: `Bearer ${clave}` },
+        body: JSON.stringify({
+          model: modelo,
+          temperature: 0.7,
+          max_tokens: 2048,
+          messages: [
+            { role: "system", content: sistema },
+            { role: "user", content: usuario },
+          ],
+        }),
+      });
+      const d = await r.json();
+      if (!r.ok) throw new Error(d?.error?.message || `HTTP ${r.status}`);
+      return d.choices?.[0]?.message?.content || "";
+    }
+
+    $("listar").addEventListener("click", async () => {
+      const e = $("estadoModelos");
+      e.textContent = "consultando…";
+      try {
+        const r = await fetch("https://openrouter.ai/api/v1/models");
+        const d = await r.json();
+        const gratis = (d.data || []).filter((m) => m.id.endsWith(":free")).map((m) => m.id);
+        e.textContent = `${gratis.length} modelos gratuitos. Ejemplos: ${gratis.slice(0, 4).join(", ")}`;
+        localStorage.setItem("modelosGratis", JSON.stringify(gratis));
+        $("modelo").setAttribute("list", "listaModelos");
+        if (!$("listaModelos")) {
+          const dl = document.createElement("datalist");
+          dl.id = "listaModelos";
+          dl.innerHTML = gratis.map((m) => `<option>${m}</option>`).join("");
+          document.body.appendChild(dl);
+        } else {
+          $("listaModelos").innerHTML = gratis.map((m) => `<option>${m}</option>`).join("");
+        }
+      } catch (err) {
+        e.textContent = `no se pudo listar: ${err.message}`;
+      }
     });
 
     async function comprobar() {
       const numero = Number($("numero").value);
       const texto = $("salida").value;
-      const clave = $("clave").value;
       if (!texto.trim()) { $("informe").textContent = "No hay texto que comprobar."; return; }
       $("informe").textContent = "Comprobando…";
       try {
         const r = await fetch("api/verificar", {
           method: "POST",
-          headers: { "content-type": "application/json", "x-clave": clave },
+          headers: { "content-type": "application/json" },
           body: JSON.stringify({ numero, texto }),
         });
         const d = await r.json();
@@ -147,9 +256,9 @@
           `Veredicto: ${d.veredicto}`,
           `${d.palabras} palabras · ${d.secciones} secciones · ${d.citasPct} % de citas · ${d.primeraPersona} marcas de primera persona`,
         ];
-        if (d.errores.length) lineas.push("", "Errores:", ...d.errores.map((e) => `  · ${e}`));
-        if (d.avisos.length) lineas.push("", "Avisos:", ...d.avisos.map((a) => `  · ${a}`));
-        if (!d.errores.length && !d.avisos.length) lineas.push("", "Sin incidencias en las comprobaciones que se pueden hacer sin el kit.");
+        if (d.errores.length) lineas.push("", "Errores:", ...d.errores.map((x) => `  · ${x}`));
+        if (d.avisos.length) lineas.push("", "Avisos:", ...d.avisos.map((x) => `  · ${x}`));
+        if (!d.errores.length && !d.avisos.length) lineas.push("", "Sin incidencias en lo que se puede comprobar sin el kit.");
         lineas.push("", d.nota || "");
         $("informe").textContent = lineas.join("\n");
       } catch (e) {
@@ -157,6 +266,61 @@
       }
     }
     $("comprobar").addEventListener("click", comprobar);
+
+    $("generar").addEventListener("click", async () => {
+      const numero = Number($("numero").value);
+      const total = Number($("secciones").value) || 5;
+      const titulo = $("titulo").value.trim();
+      const indicaciones = $("indicaciones").value.trim();
+      const proveedor = $("proveedor").value;
+      const clave = $("clave").value.trim();
+      const modelo = $("modelo").value.trim();
+      const boton = $("generar");
+      const prog = $("progreso");
+
+      if (!clave) { prog.textContent = "Falta tu API key."; return; }
+      if (!modelo) { prog.textContent = "Falta el modelo."; return; }
+
+      boton.disabled = true;
+      $("salida").value = "";
+      $("informe").textContent = "";
+      const trozos = [];
+
+      prog.textContent = "Descargando el material del capítulo…";
+      let ctx;
+      try {
+        ctx = await contexto(numero);
+      } catch (e) {
+        prog.textContent = `No se pudo leer el repositorio: ${e.message}`;
+        boton.disabled = false;
+        return;
+      }
+      const sistema = sistemaDe(ctx);
+
+      for (let s = 1; s <= total; s++) {
+        prog.textContent = `Sección ${s} de ${total}…`;
+        try {
+          const texto = await pide(
+            proveedor, clave, modelo, sistema,
+            usuarioDe(ctx, numero, titulo, s, total, indicaciones, trozos.join("\n\n"))
+          );
+          if (!texto.trim()) throw new Error("el modelo devolvió vacío");
+          trozos.push(texto.trim());
+          $("salida").value =
+            `# Capítulo ${numero}. ${titulo || "(sin título)"}\n\n<!-- presupuesto: 3025 palabras (±20 %) -->\n\n` +
+            trozos.join("\n\n");
+          prog.textContent = `Sección ${s} de ${total} lista.`;
+        } catch (e) {
+          prog.textContent = `Fallo en la sección ${s}: ${e.message}`;
+          boton.disabled = false;
+          return;
+        }
+      }
+      const palabras = $("salida").value.split(/\s+/).filter(Boolean).length;
+      prog.textContent = `Terminado. ${palabras} palabras.`;
+      boton.disabled = false;
+      comprobar();
+    });
 
     $("copiar").addEventListener("click", async () => {
       await navigator.clipboard.writeText($("salida").value);
