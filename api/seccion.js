@@ -10,7 +10,7 @@ const REPO = "https://raw.githubusercontent.com/Chamacoi/Los-Archivos/main";
 const GATEWAY_URL = "https://ai-gateway.vercel.sh/v1/chat/completions";
 const CUOTA = { global: [], porIp: {} };
 
-async function llamaModelo(sistema, usuario, oidc) {
+async function llamaModelo(sistema, usuario, oidc, compacto) {
   const intentos = [];
 
   if (oidc) {
@@ -58,9 +58,37 @@ async function llamaModelo(sistema, usuario, oidc) {
           ],
         }),
       });
-      const datos = await r.json().catch(() => ({}));
+      let datos = await r.json().catch(() => ({}));
       if (!r.ok) {
         const msg = datos?.error?.message || `HTTP ${r.status}`;
+        // Free endpoints cap the prompt length: retry this route once, compact.
+        if (compacto && /too long|16[.,]?000|4[.,]?000 tokens/i.test(String(msg))) {
+          const r2 = await fetch(i.url, {
+            method: "POST",
+            headers: { "content-type": "application/json", ...i.cabeceras },
+            body: JSON.stringify({
+              model: i.modelo,
+              temperature: 0.7,
+              max_tokens: 2048,
+              messages: [
+                { role: "system", content: compacto.sistema },
+                { role: "user", content: compacto.usuario },
+              ],
+            }),
+          });
+          const d2 = await r2.json().catch(() => ({}));
+          if (r2.ok) {
+            return {
+              texto: (d2.choices?.[0]?.message?.content || "").trim(),
+              via: `${i.via} (prompt compacto)`,
+              modelo: i.modelo,
+              demo: Boolean(i.esDemo),
+              uso: d2.usage || null,
+            };
+          }
+          ultimo = { error: d2?.error?.message || `HTTP ${r2.status}`, estado: 502, via: i.via };
+          continue;
+        }
         ultimo = { error: msg, estado: 502, via: i.via };
         // 403 del Gateway sin tarjeta: no insiste, prueba el siguiente camino
         continue;
@@ -188,7 +216,22 @@ export default async function handler(req, res) {
   // On Vercel the OIDC token arrives in a per-request header, not as an env
   // var; locally it comes from VERCEL_OIDC_TOKEN (via `vercel env pull`).
   const oidc = req.headers["x-vercel-oidc-token"] || process.env.VERCEL_OIDC_TOKEN || "";
-  const salida = await llamaModelo(sistema, usuario, oidc);
+  // Same material, cut down: free endpoints cap the prompt length.
+  const compacto = {
+    sistema: [
+      sistema.split("RÉGIMEN VIGENTE DEL TEXTO")[0],
+      "RÉGIMEN VIGENTE DEL TEXTO (resumen):",
+      ctx.regimen.slice(0, 2600),
+      "",
+      "PERSONAS:",
+      ctx.personas.slice(0, 2200),
+    ].join("\n"),
+    usuario: usuario
+      .replace(ctx.dossier, ctx.dossier.slice(0, 4200))
+      .replace(ctx.cierrePrevio, ctx.cierrePrevio.slice(0, 1200))
+      .replace(anteriores, anteriores.slice(-1500)),
+  };
+  const salida = await llamaModelo(sistema, usuario, oidc, compacto);
   if (salida.error) {
     res.status(salida.estado || 502).json({ error: salida.error, via: salida.via || null });
     return;
