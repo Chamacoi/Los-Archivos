@@ -83,11 +83,13 @@ El viejo era de tela, de un verde que había sido más verde, y no tenía una so
 había caído la etiqueta de la papelería hacía años y debajo de la etiqueta no había nada. La casa lo
 sabía porque lo había mirado muchas veces, pero hasta aquella mañana no lo había comparado con nada.
 
-El nuevo era de cartón y traía letras. En la primera página, por dentro, traía otra:
+El nuevo era de cartón y traía letras. En la primera página, por dentro, traía dos:
 
 > FECHA\_\_\_\_\_\_\_\_\_\_
-
+>
 > Este cuaderno pertenece a \_\_\_\_\_\_\_\_\_\_
+>
+> Hojas\_\_\_\_\_\_\_\_\_\_
 
 Boomer de la tapa se puso las gafas y lo leyó en voz alta, despacio, como se lee lo impreso:
 
@@ -275,19 +277,14 @@ porque no había ningún renglón sin sitio de donde salir.
 
 —Entonces una raya.
 
-Milenial de la copia no puso raya en el cuaderno azul. Dejó el renglón de debajo en blanco, y fue el
-primero en blanco de su libro. Los otros ocho quedaron así:
+Milenial de la copia no puso raya en el cuaderno azul y dejó el renglón de debajo en blanco, y fue el
+primero en blanco de su libro. En su hoja escribió, con la letra con que escribía las cosas de la
+semana, sin número de página y sin letra debajo:
 
-> D
-> A
-> D
-> A
-> D
-> A
-> D
-> A
+> 31-XII. LA CUARTA NO LLEVA LETRA.
 
-Se quedó mirándolo como se mira una cuenta que no sale.
+La cuarta no llevaba letra porque las letras decían de dónde salía el renglón, y aquel renglón no salía
+de ninguna parte: salía de un renglón. Se quedó mirándolo como se mira una cuenta que no sale.
 
 Boomer de la tapa, que estaba al otro lado de la mesa, dijo que en el cuaderno viejo la raya había
 llegado a ser una manera de estar en la lista, y que en el nuevo iba a llegar sin haber estado.
@@ -364,7 +361,7 @@ Escribió con la misma letra de la lista y lo leyó en voz alta antes de dejar q
 ya sabía lo que ponía:
 
 > Sesion del 31 de diciembre. Se cuenta nueve. Se estrena cuaderno. Se copia la lista con la raya. No
-> se pone el año. Se cierra a las ocho y cuarenta.
+> se pone el año. No se pone el nombre. Se cierra a las ocho y cuarenta.
 
 —No pone que la raya pasó —dijo Boomer de la silla.
 

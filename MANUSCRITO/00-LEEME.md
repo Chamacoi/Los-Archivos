@@ -180,7 +180,7 @@ la calle cerrada, **Alfa pregunta qué día es** y la casa no tiene nombre para 
 **asisten ocho**, la raya en el renglón del que no está y **E-S-16 en tres frases**. **Pendiente de
 revisión del autor.** Dossier en `../APUNTES.md` §0 quattuortricies.
 
-Sigue I.33: «Capítulo 33. El cuaderno nuevo», **2.982 palabras**, escrito el 2026-12-24 (decisión 206).
+Sigue I.33: «Capítulo 33. El cuaderno nuevo», **3.031 palabras**, escrito el 2026-12-24 (decisión 206).
 Noveno del bloque I.3 y sexto de la regla del habla. Jueves 31-XII-2026, la leña en noventa y uno; el
 cuaderno de las actas se acaba y el nuevo trae en la tapa una **casilla impresa para el año** que queda
 en blanco; la lista de los nueve se copia en la primera página **con la raya** y en el papel nuevo la

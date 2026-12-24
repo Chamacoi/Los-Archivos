@@ -1665,10 +1665,10 @@ su dossier.
   autor («ya en el git, escribe el siguiente capítulo») con I.32 pendiente de revisión: mira **el objeto
   que contiene los papeles**, el cuaderno de las actas, no lo que dice. Sin decisiones del autor; cinco
   elecciones locales.
-- **I.33 «El cuaderno nuevo» escrito** (decisión 206): **2.982 palabras** (−1,4 %), 5 secciones, **3 % de
+- **I.33 «El cuaderno nuevo» escrito** (decisión 206): **3.031 palabras** (+0,2 %), 5 secciones, **3 % de
   citas**, 0 errores y 0 avisos. Jueves **31-XII-2026**, leña en **noventa y uno**. El cuaderno de las
   actas se acaba; el nuevo trae en la tapa una **casilla impresa para el año** que **queda en blanco**;
   **asisten nueve** (vuelve el que faltó el veinticuatro) y la lista se copia en la primera página **con
   la raya**, que en el papel nuevo **tapa la letra sin dejar nada al trasluz**. **E-S-17, tres frases**;
-  acta vigesimoquinta, la primera del libro nuevo. **33/126 capítulos, 100.459 palabras**; bloque I.3 en
-  28.255 sobre 60.500. **Pendiente de revisión.**
+  acta vigesimoquinta, la primera del libro nuevo. **33/126 capítulos, 100.508 palabras**; bloque I.3 en
+  28.304 sobre 60.500. **Pendiente de revisión.**
