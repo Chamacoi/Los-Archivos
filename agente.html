@@ -27,6 +27,8 @@
   <h1>Agente de capítulos</h1>
   <p class="estado">Escribe sección a sección con el régimen del propio repositorio y pasa la rúbrica. <a href="/">Volver</a> · <a href="/para-agentes.html">Cómo usar el repo</a></p>
 
+  <p id="entorno" class="aviso" style="display:none"></p>
+
   <p class="aviso">
     Lo que salga aquí <strong>no es un capítulo aprobado</strong>: es un borrador. No se escribe en el
     repositorio, no se commitea y no toca ningún capítulo aprobado. El paso que falta —dossier, decisiones
@@ -81,6 +83,25 @@
     const $ = (id) => document.getElementById(id);
     const REPO = "https://raw.githubusercontent.com/Chamacoi/Los-Archivos/main";
     let cacheApuntes = null;
+
+    // GitHub Pages sirve esta página pero no las funciones: avisa en vez de fallar.
+    (async () => {
+      let ok = false;
+      try {
+        const r = await fetch("api/estado");
+        const d = await r.json();
+        ok = Boolean(d && d.repo);
+      } catch { ok = false; }
+      if (!ok) {
+        const caja = $("entorno");
+        caja.style.display = "block";
+        caja.innerHTML =
+          "Esta copia de la página está en un sitio <strong>sin funciones</strong> (GitHub Pages), " +
+          "así que no puede generar. La versión que funciona está en " +
+          '<a href="https://losarchivosvercel.vercel.app/agente.html">losarchivosvercel.vercel.app/agente.html</a>.';
+        $("generar").disabled = true;
+      }
+    })();
 
     async function comprobar() {
       const numero = Number($("numero").value);
