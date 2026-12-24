@@ -1,0 +1,23 @@
+# Material que no se publica (ver .gitignore y escritura/AGENTS.md)
+# La CLI de Vercel NO lee .gitignore: sin este fichero, `vercel deploy` subiría
+# SINOPSIS/ y MATERIALES/ al despliegue público.
+SINOPSIS/
+MATERIALES/
+privado/
+
+# Artefactos y temporales
+*.epub
+*.mobi
+*.pdf
+out/
+tmp/
+*.tmp
+escritura/dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Historial y metadatos del repositorio
+.git/
+.github/
