@@ -10,14 +10,14 @@ const REPO = "https://raw.githubusercontent.com/Chamacoi/Los-Archivos/main";
 const GATEWAY_URL = "https://ai-gateway.vercel.sh/v1/chat/completions";
 const CUOTA = { global: [], porIp: {} };
 
-async function llamaModelo(sistema, usuario) {
+async function llamaModelo(sistema, usuario, oidc) {
   const intentos = [];
 
-  if (process.env.VERCEL_OIDC_TOKEN) {
+  if (oidc) {
     intentos.push({
       via: "vercel-ai-gateway",
       url: GATEWAY_URL,
-      cabeceras: { authorization: `Bearer ${process.env.VERCEL_OIDC_TOKEN}` },
+      cabeceras: { authorization: `Bearer ${oidc}` },
       modelo: process.env.AGENTE_MODELO || "openai/gpt-4o-mini",
     });
   }
@@ -175,7 +175,10 @@ export default async function handler(req, res) {
 
   CUOTA.global.push(ahora);
   CUOTA.porIp[ip].push(ahora);
-  const salida = await llamaModelo(sistema, usuario);
+  // On Vercel the OIDC token arrives in a per-request header, not as an env
+  // var; locally it comes from VERCEL_OIDC_TOKEN (via `vercel env pull`).
+  const oidc = req.headers["x-vercel-oidc-token"] || process.env.VERCEL_OIDC_TOKEN || "";
+  const salida = await llamaModelo(sistema, usuario, oidc);
   if (salida.error) {
     res.status(salida.estado || 502).json({ error: salida.error, via: salida.via || null });
     return;

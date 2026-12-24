@@ -10,8 +10,9 @@ export default async function handler(req, res) {
     repo = `error: ${e.message}`;
   }
 
+  const oidc = req.headers["x-vercel-oidc-token"] || process.env.VERCEL_OIDC_TOKEN || "";
   const vias = [];
-  if (process.env.VERCEL_OIDC_TOKEN) vias.push("vercel-ai-gateway (token OIDC del proyecto)");
+  if (oidc) vias.push("vercel-ai-gateway (token OIDC por invocación)");
   if (process.env.OPENROUTER_API_KEY) vias.push("openrouter (clave del proyecto)");
 
   res.status(200).json({
