@@ -83,7 +83,7 @@ El viejo era de tela, de un verde que había sido más verde, y no tenía una so
 había caído la etiqueta de la papelería hacía años y debajo de la etiqueta no había nada. La casa lo
 sabía porque lo había mirado muchas veces, pero hasta aquella mañana no lo había comparado con nada.
 
-El nuevo era de cartón y traía letras. En la primera página, por dentro, traía dos:
+El nuevo era de cartón y traía letras. En la primera página, por dentro, traía tres:
 
 > FECHA\_\_\_\_\_\_\_\_\_\_
 >
