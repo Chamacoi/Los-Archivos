@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Los Archivos — Agente de capítulos</title>
+  <style>
+    body { max-width: 900px; margin: 3rem auto; padding: 0 1rem; font-family: system-ui, sans-serif; line-height: 1.5; }
+    h1 { margin-bottom: .2rem; }
+    .estado { color: #555; margin-top: 0; }
+    fieldset { border: 1px solid #ddd; border-radius: 8px; margin: 1.5rem 0; padding: 1rem 1.2rem; }
+    legend { font-weight: 600; padding: 0 0.4rem; }
+    label { display: block; margin: .6rem 0 .2rem; font-size: .9rem; color: #333; }
+    input, textarea, select { width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; }
+    textarea { min-height: 7rem; font-family: ui-monospace, monospace; font-size: .85rem; }
+    .fila { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .8rem; }
+    button { padding: .7rem 1.1rem; font-size: 1rem; cursor: pointer; }
+    button[disabled] { cursor: progress; opacity: .6; }
+    #progreso { font-size: .9rem; color: #333; white-space: pre-wrap; }
+    #salida { min-height: 18rem; font-family: ui-monospace, monospace; font-size: .85rem; }
+    .aviso { background: #fff8e6; border-left: 4px solid #e0b400; padding: .8rem 1rem; font-size: .9rem; }
+    a { color: #0645ad; }
+  </style>
+</head>
+<body>
+  <h1>Agente de capítulos</h1>
+  <p class="estado">Escribe sección a sección con el régimen del propio repositorio. <a href="/">Volver</a> · <a href="/para-agentes.html">Cómo usar el repo</a></p>
+
+  <p class="aviso">
+    El texto que salga aquí <strong>no es un capítulo aprobado</strong>: es un borrador que hay que pasar por
+    <code>nk verificar --rubrica</code> y leer. No se escribe en el repositorio, no se commitea y no toca ningún
+    capítulo aprobado.
+  </p>
+
+  <fieldset>
+    <legend>Qué capítulo</legend>
+    <div class="fila">
+      <div>
+        <label for="numero">Número (I.34 = 34)</label>
+        <input id="numero" type="number" min="1" max="126" value="34">
+      </div>
+      <div>
+        <label for="titulo">Título de trabajo</label>
+        <input id="titulo" type="text" placeholder="(opcional)">
+      </div>
+      <div>
+        <label for="secciones">Secciones</label>
+        <input id="secciones" type="number" min="1" max="6" value="5">
+      </div>
+    </div>
+    <label for="indicaciones">Indicaciones (qué pasa en el capítulo)</label>
+    <textarea id="indicaciones" placeholder="Jueves 7-I-2027, leña en noventa y ocho. Se abre la caja cuarta..."></textarea>
+    <label for="clave">Clave de acceso</label>
+    <input id="clave" type="password" autocomplete="off" placeholder="La que pusiste en AGENTE_CLAVE">
+  </fieldset>
+
+  <p><button id="generar" type="button">Generar capítulo sección a sección</button></p>
+  <p id="progreso"></p>
+
+  <fieldset>
+    <legend>Borrador</legend>
+    <textarea id="salida" spellcheck="false"></textarea>
+    <p>
+      <button id="copiar" type="button">Copiar</button>
+      <button id="descargar" type="button">Descargar .md</button>
+    </p>
+  </fieldset>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let ultimo = "";
+
+    async function estado() {
+      try {
+        const r = await fetch("api/estado");
+        const d = await r.json();
+        if (d.claveModelo !== "configurada" || d.claveDeAcceso !== "configurada") {
+          $("progreso").textContent =
+            "Falta configuración en el proyecto: " +
+            [d.claveModelo, d.claveDeAcceso].filter((x) => x !== "configurada").join(" · ");
+        }
+      } catch { /* silencio: el botón dará el error */ }
+    }
+    estado();
+
+    $("generar").addEventListener("click", async () => {
+      const numero = Number($("numero").value);
+      const total = Number($("secciones").value) || 5;
+      const titulo = $("titulo").value.trim();
+      const indicaciones = $("indicaciones").value.trim();
+      const clave = $("clave").value;
+      const boton = $("generar");
+      const prog = $("progreso");
+
+      boton.disabled = true;
+      ultimo = "";
+      $("salida").value = "";
+      const trozos = [];
+
+      for (let s = 1; s <= total; s++) {
+        prog.textContent = `Sección ${s} de ${total}… (cada una tarda entre 20 y 60 s)`;
+        try {
+          const r = await fetch("api/seccion", {
+            method: "POST",
+            headers: { "content-type": "application/json", "x-clave": clave },
+            body: JSON.stringify({ numero, titulo, seccion: s, total, indicaciones, anteriores: trozos.join("\n\n") }),
+          });
+          const d = await r.json();
+          if (!r.ok) throw new Error(d.error || `HTTP ${r.status}`);
+          trozos.push(d.texto);
+          ultimo = `# Capítulo ${numero}. ${titulo || "(sin título)"}\n\n<!-- presupuesto: 3025 palabras (±20 %) -->\n\n` + trozos.join("\n\n");
+          $("salida").value = ultimo;
+          prog.textContent = `Sección ${s} de ${total} lista.`;
+        } catch (e) {
+          prog.textContent = `Fallo en la sección ${s}: ${e.message}`;
+          boton.disabled = false;
+          return;
+        }
+      }
+      const palabras = ultimo.split(/\s+/).filter(Boolean).length;
+      prog.textContent = `Terminado. ${palabras} palabras. Pásalo por nk verificar --rubrica antes de dar nada por bueno.`;
+      boton.disabled = false;
+    });
+
+    $("copiar").addEventListener("click", async () => {
+      await navigator.clipboard.writeText($("salida").value);
+    });
+
+    $("descargar").addEventListener("click", () => {
+      const numero = Number($("numero").value);
+      const blob = new Blob([$("salida").value], { type: "text/markdown" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `${String(numero).padStart(2, "0")}-capitulo.md`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  </script>
+</body>
+</html>
